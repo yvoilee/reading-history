@@ -2,7 +2,7 @@
 
 ## Purpose and Layout
 
-This workspace publishes historical readings, beginning with *Zizhi Tongjian* (《資治通鑑》). Keep one Markdown file per volume at the root, such as `juan-001.md` for 卷一. Add section links to `index.md`. The shared layout lives in `template.html`, and reading styles live in `docs/style.css`.
+This workspace publishes historical readings, beginning with *Zizhi Tongjian* (《資治通鑑》). Keep one complete volume per Markdown file at the root, such as `juan-001.md` for 卷一. Link once to the whole volume from `index.md`. Preserve the annals, historical commentary and edition notes, and identify the source revision. The shared layout lives in `template.html`, and reading styles live in `docs/style.css`.
 
 ## Writing and Naming
 

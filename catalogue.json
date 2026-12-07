@@ -1,0 +1,12 @@
+[
+  {
+    "category": "史部 · 编年类",
+    "books": [
+      {
+        "title": "资治通鉴",
+        "opening": "tongjian",
+        "volumes": [{ "title": "卷一 · 周纪一", "file": "juan-001" }]
+      }
+    ]
+  }
+]

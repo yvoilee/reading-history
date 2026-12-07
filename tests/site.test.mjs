@@ -5,13 +5,37 @@ import test from 'node:test';
 const catalogue = new URL('../docs/index.html', import.meta.url);
 const volume = new URL('juan-001.html', catalogue);
 
-test('each catalogue entry leads to a section of the volume', async () => {
+test('the catalogue lists volume one once as a complete reading', async () => {
   const index = await readFile(catalogue, 'utf8');
+  const article = index.match(/<article>([\s\S]*?)<\/article>/)[1];
+  assert.deepEqual(article.match(/href="juan-001\.html[^"]*"/g), ['href="juan-001.html"']);
+});
+
+test('all reading pages share a classified menu with an opening and every dated chapter', async () => {
+  const chapter = await readFile(volume, 'utf8');
+  const menuPages = [catalogue, new URL('tongjian.html', catalogue), volume];
+  for (const page of menuPages) {
+    const html = await readFile(page, 'utf8');
+    const menu = html.match(/<nav aria-label="书目分类">([\s\S]*?)<\/nav>/)?.[1];
+    assert.ok(menu);
+    assert.match(menu, /史部[\s\S]*编年类[\s\S]*资治通鉴[\s\S]*开卷[\s\S]*卷一/);
+    const years = [...menu.matchAll(/href="juan-001.html#(year-\d+)"/g)];
+    assert.equal(years.length, 31);
+    for (const [, id] of years) assert.ok(chapter.includes(`id="${id}"`));
+  }
+});
+
+test('the volume preserves old reading links', async () => {
   const chapter = await readFile(volume, 'utf8');
   for (const section of ['appointment', 'names', 'succession']) {
-    assert.ok(index.includes(`href="juan-001.html#${section}"`));
     assert.ok(chapter.includes(`id="${section}"`));
   }
+});
+
+test('the complete volume includes every dated heading and the closing judgement', async () => {
+  const chapter = await readFile(volume, 'utf8');
+  assert.equal(chapter.match(/<h4\b/g)?.length, 31);
+  assert.match(chapter, /君終，無適子，其國可破也。/);
 });
 
 test('the volume cites its source and can return to the catalogue', async () => {

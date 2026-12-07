@@ -1,14 +1,16 @@
 VOLUMES := $(wildcard juan-*.md)
-PANDOC := pandoc --from=markdown --to=html5 --standalone --template=template.html --wrap=none
+MENU := .build/navigation.html
+PANDOC := pandoc --from=markdown --to=html5 --standalone --template=template.html --include-before-body=$(MENU) --wrap=none
 
 .PHONY: build test
-build: docs/index.html $(VOLUMES:%.md=docs/%.html)
+build: docs/index.html docs/tongjian.html $(VOLUMES:%.md=docs/%.html)
 
-docs/index.html: index.md template.html
+$(MENU): scripts/navigation.mjs catalogue.json $(VOLUMES)
+	@mkdir -p .build
+	node scripts/navigation.mjs > $@.tmp && mv $@.tmp $@
+
+docs/%.html: %.md template.html $(MENU)
 	$(PANDOC) $< -o $@
-
-docs/%.html: %.md template.html
-	$(PANDOC) -V volume=true $< -o $@
 
 test: build
 	node --test tests/*.test.mjs
