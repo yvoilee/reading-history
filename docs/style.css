@@ -52,6 +52,23 @@ footer { border-top: 1px solid var(--line); }
 .layout nav li { padding: .12rem 0; }
 .layout main { min-width: 0; }
 article h4 { margin: 1.7rem 0 .4rem; }
+.note-toggle {
+  min-width: 1.55rem; min-height: 1.5rem; padding: 0 .2rem;
+  vertical-align: .2em; font-weight: 600;
+  font-family: inherit; font-size: .76rem; line-height: 1;
+  border: 1px solid var(--line); border-radius: .2rem;
+  color: var(--red); background: transparent; cursor: pointer;
+}
+.note-toggle[aria-expanded="true"] { background: var(--red); color: white; }
+.note-toggle:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.note-text {
+  margin-inline: .25em; padding: .12em .3em; box-decoration-break: clone;
+  -webkit-box-decoration-break: clone; border-radius: .2em;
+  color: #514335; background: #eee6d6; font-size: .9em;
+}
+@media print {
+  .note-text[hidden] { display: inline; }
+}
 @media (max-width: 48rem) {
   .layout { display: block; }
   .layout nav { position: static; max-height: none; padding: .5rem 0; }

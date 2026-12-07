@@ -5,6 +5,17 @@ import test from 'node:test';
 const catalogue = new URL('../docs/index.html', import.meta.url);
 const volume = new URL('juan-001.html', catalogue);
 
+test('all 33 edition notes are available beside their reference in the original text', async () => {
+  const chapter = await readFile(volume, 'utf8');
+  const original = chapter.split('<div lang="zh-Hant">')[1].split('</div>')[0];
+  for (let n = 1; n <= 33; n++) {
+    assert.ok(original.includes(`aria-controls="note-${n}"`));
+    assert.ok(original.includes(`id="note-${n}"`));
+  }
+  assert.match(original, /據《史記·周本紀》及《六國年表》增補。/);
+  assert.doesNotMatch(chapter, /role="doc-endnotes"/);
+});
+
 test('each reading page offers both scripts and loads conversion locally', async () => {
   for (const page of ['index.html', 'tongjian.html', 'juan-001.html']) {
     const html = await readFile(new URL(page, catalogue), 'utf8');

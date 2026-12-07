@@ -313,7 +313,7 @@ kicker: 资治通鉴 · 卷一
 
 ## 底本说明 {#source}
 
-原文与校刊记据维基文库《資治通鑑》卷一固定修订版。保留底本的纪年、分条、异文标记和夹入的史家评论；校刊记移作页末脚注，点编号可往返正文。本站另撰卷前导读、卷后解读和笔记问题。与手中纸本对读时，可按纪年和条首定位。[卷一底本及修订记录](https://zh.wikisource.org/w/index.php?oldid=14058296) · [维基文库编者署名与版本历史](https://zh.wikisource.org/w/index.php?title=資治通鑑/卷001&action=history) · [转录内容共享许可 CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+原文与校刊记据维基文库《資治通鑑》卷一固定修订版。保留底本的纪年、分条、异文标记和夹入的史家评论；点正文中的注号可就地展开或收起校刊记。本站另撰卷前导读、卷后解读和笔记问题。与手中纸本对读时，可按纪年和条首定位。[卷一底本及修订记录](https://zh.wikisource.org/w/index.php?oldid=14058296) · [维基文库编者署名与版本历史](https://zh.wikisource.org/w/index.php?title=資治通鑑/卷001&action=history) · [转录内容共享许可 CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 [^v1-1]: 〔九鼎震〕　據《史記·周本紀》及《六國年表》增補。
 
