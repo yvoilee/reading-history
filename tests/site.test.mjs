@@ -5,6 +5,15 @@ import test from 'node:test';
 const catalogue = new URL('../docs/index.html', import.meta.url);
 const volume = new URL('juan-001.html', catalogue);
 
+test('each reading page offers both scripts and loads conversion locally', async () => {
+  for (const page of ['index.html', 'tongjian.html', 'juan-001.html']) {
+    const html = await readFile(new URL(page, catalogue), 'utf8');
+    assert.match(html, /<button[^>]+data-script="zh-Hans"[^>]*>简体<\/button>/);
+    assert.match(html, /<button[^>]+data-script="zh-Hant"[^>]*>繁體<\/button>/);
+    assert.match(html, /src="vendor\/opencc\/full.js"/);
+  }
+});
+
 test('the catalogue lists volume one once as a complete reading', async () => {
   const index = await readFile(catalogue, 'utf8');
   const article = index.match(/<article>([\s\S]*?)<\/article>/)[1];

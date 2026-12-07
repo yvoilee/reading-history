@@ -5,10 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>$title$$if(home)$$else$ · 史籍共读$endif$</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/opencc/full.js"></script>
+  <script defer src="reading-script.js"></script>
 </head>
 <body>
   <a class="skip" href="#reading">跳到正文</a>
-  <header><a href="index.html" class="brand">史籍共读</a><span>文献阅读室</span></header>
+  <header><a href="index.html" class="brand">史籍共读</a>
+    <div class="script-switch" role="group" aria-label="简繁切换" hidden>
+      <button type="button" data-script="zh-Hans" lang="zh-Hans" aria-pressed="false">简体</button>
+      <button type="button" data-script="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體</button>
+    </div>
+  </header>
   <div class="layout">
   $for(include-before)$$include-before$$endfor$
   <main id="reading">
