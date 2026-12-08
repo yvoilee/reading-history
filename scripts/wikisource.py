@@ -3,6 +3,8 @@
 
     python3 scripts/wikisource.py skeleton volume.wiki --volume 2 --title 周纪二 \
         --kicker '资治通鉴 · 卷二' --reign 顯王=xianwang --paragraphs paragraphs.md > skeleton.md
+    python3 scripts/wikisource.py skeleton volume.wiki --book shiji --volume 1 --title 五帝本纪 \
+        --kicker '史记 · 卷一' --paragraphs paragraphs.md > skeleton.md
     python3 scripts/wikisource.py merge skeleton.md translations.md > juan-002.md
 
 `skeleton` copies the annals and the collation notes exactly as the revision has them and
@@ -15,6 +17,7 @@ import re
 import sys
 
 DIGITS = str.maketrans('〇一二三四五六七八九', '0123456789')
+NUMERALS = str.maketrans('0123456789', '〇一二三四五六七八九')
 TRANSLATION = '''<details class="translation">
 <summary aria-label="本段译文">译</summary>
 
@@ -24,9 +27,10 @@ TRANSLATION = '''<details class="translation">
 '''
 YEAR_WITH_NOTE = re.compile(r'^==\s*(.+?)\{\{\*\|(.+?)\}\}\s*==\s*$')
 YEAR_PLAIN = re.compile(r'^===\s*(.+?)\s*===\s*$')
+YEAR_LEVEL_TWO = re.compile(r'^==\s*(.+?[元一二三四五六七八九十]+年)（(.+?)）\s*==\s*$')
 REIGN = re.compile(r'^==\s*(.+?)\s*==\s*$')
 NUMBERED = re.compile(r"^'''(\d+)'''　(.*)$")
-YEAR_IN_LABEL = re.compile(r'^(.+?)(?:[一二三四五六七八九十]+|元)年$')
+YEAR_IN_LABEL = re.compile(r'^(.+?)((?:[一二三四五六七八九十]+|元)年)$')
 
 
 def unmark(text):
@@ -36,16 +40,18 @@ def unmark(text):
 
 def year_heading(label, note):
     """顯王元年 + 癸丑，西元前三六八年 -> a heading anchored to the BC year."""
-    year = re.search(r'前([〇一二三四五六七八九]+)年', note)
+    year = re.search(r'前([〇一二三四五六七八九\d]+)年?', note)
     if not year:
         raise SystemExit(f'No 西元前 year in heading: {label}')
-    note = re.sub(r'(?<!西元)前', '西元前', unmark(note))
+    note = re.sub(r'(?<!西元)前', '西元前', unmark(note)).translate(NUMERALS)
+    if not note.endswith('年'):
+        note += '年'
     return f'#### {label}（{note}） {{#year-{year.group(1).translate(DIGITS)}}}'
 
 
 def skeleton(wikitext, args):
     body = wikitext.split('}}', 1)[1]
-    body = re.split(r'^={1,2}\s*校刊記\s*={1,2}\s*$', body, flags=re.M)[0]
+    body = re.split(r'^={1,2}\s*校[刊改]?記\s*={1,2}\s*$', body, flags=re.M)[0]
     out = ['---', f'title: {args.title}', f'kicker: {args.kicker}', '---', '', '%%INTRO%%', '',
            '## 全卷原文 {#original}', '', '::: {lang="zh-Hant"}', '']
     paragraphs, notes, reign = [], [], None
@@ -61,9 +67,20 @@ def skeleton(wikitext, args):
 
     def start_reign(name):
         nonlocal reign
-        if name != reign:
-            reign = name
-            out.extend([f'### {name} {{#{args.reign[name]}}}', ''])
+        # 赧王中 / 赧王下 and 秦昭襄王 / 昭襄王 all name one reign; keep the first form.
+        name = re.sub(r'[上中下]$', '', name)
+        if reign and (name.endswith(reign) or reign.endswith(name)):
+            return
+        reign = name
+        out.extend([f'### {name} {{#{args.reign[name]}}}', ''])
+
+    def year_heading_line(label, note_text):
+        # Some headings read 王四十年, having lost the ruler's name; borrow the reigning one.
+        ruler, year = YEAR_IN_LABEL.match(label).groups()
+        start_reign(ruler if ruler != '王' or not reign else reign)
+        if ruler == '王' and reign:
+            label = reign + year
+        out.extend([year_heading(label, note_text), ''])
 
     for line in body.split('\n'):
         line = line.strip()
@@ -73,12 +90,14 @@ def skeleton(wikitext, args):
             paragraph(re.sub(r"^'''(.*)'''$", r'**\1**', line))
         elif YEAR_WITH_NOTE.match(line):
             label, note_text = YEAR_WITH_NOTE.match(line).groups()
-            start_reign(YEAR_IN_LABEL.match(label).group(1))
-            out.extend([year_heading(label, note_text), ''])
+            year_heading_line(label, note_text)
+        elif YEAR_LEVEL_TWO.match(line):
+            label, note_text = YEAR_LEVEL_TWO.match(line).groups()
+            year_heading_line(label, note_text)
         elif YEAR_PLAIN.match(line):
             label = YEAR_PLAIN.match(line).group(1)
             name, note_text = label.split('（', 1)
-            out.extend([year_heading(name, note_text.rstrip('）')), ''])
+            year_heading_line(name, note_text.rstrip('）'))
         elif REIGN.match(line):
             start_reign(REIGN.match(line).group(1))
         elif NUMBERED.match(line):
@@ -88,6 +107,69 @@ def skeleton(wikitext, args):
             paragraph(line.lstrip(':').strip())
         else:
             paragraph(line)
+
+    out.extend([':::', '', '## 专题解读 {#guide}', '', '%%GUIDE%%', '',
+                '## 底本说明 {#source}', '', '%%SOURCE%%', ''])
+    out.extend(f'[^v{args.volume}-{n}]: {text}' for n, text in enumerate(notes, 1))
+    if args.paragraphs:
+        with open(args.paragraphs, 'w') as dump:
+            dump.write(''.join(f'@@ {n}\n{text}\n\n' for n, text in enumerate(paragraphs)))
+    return '\n'.join(out) + '\n', len(paragraphs), len(notes)
+
+
+def shiji_skeleton(wikitext, args):
+    """The proofread Shiji on Wikisource: the editors' section headings, {{專|…}} style templates,
+    and collation notes as <ref>. The notes section at the end is later work, not the text."""
+    body = re.sub(r'\{\{header2.*?\}\}', '', wikitext, count=1, flags=re.S)
+    body = re.split(r'^==\s*校勘記\s*==\s*$', body, flags=re.M)[0]
+    body = re.sub(r'<div style="user-select: none;">.*?</div>', '', body, flags=re.S)
+    body = re.sub(r'\{\{(?:textquality|wikipedia|reflist|注意)\|?[^{}]*\}\}', '', body, flags=re.S)
+
+    template = r'\{\{(?:專|書|標|!)\|([^{}|]*)[^{}]*\}\}'
+
+    def variant(match):
+        # -{zh:筴;zh-hans:策;zh-hant:筴}- keeps the traditional form, as the site does.
+        found = re.search(r'zh-hant:([^;}]*)', match.group(1)) or re.match(r'(?:zh:)?([^;}]*)', match.group(1))
+        return found.group(1)
+
+    def clean(text):
+        # Templates nest inside one another, so keep resolving the innermost until none is left.
+        while True:
+            text, variants = re.subn(r'-\{([^{}]*)\}-', variant, text)
+            text, templates = re.subn(template, r'\1', text)
+            if not variants and not templates:
+                return text
+
+    body = clean(body)
+    out = ['---', f'title: {args.title}', f'kicker: {args.kicker}', '---', '', '%%INTRO%%', '',
+           '## 全卷原文 {#original}', '', '::: {lang="zh-Hant"}', '']
+    paragraphs, notes, sections = [], [], 0
+
+    def note(match):
+        notes.append(clean(match.group(1)))
+        return f'[^v{args.volume}-{len(notes)}]'
+
+    def plain(text):
+        text = re.sub(r'\[\[[^]|]*\|([^\]]*)\]\]', r'\1', text)
+        text = re.sub(r'\[\[([^\]]*)\]\]', r'\1', text).replace("'''", '**')
+        return re.sub(r'\s+', '', text)
+
+    for block in re.split(r'\n\s*\n', body):
+        block = block.strip()
+        while block:
+            # A heading may share its line with the paragraph that follows it.
+            heading = re.match(r'=+\s*(.+?)\s*=+\s*', block)
+            if heading:
+                sections += 1
+                out.extend([f'### {heading.group(1)} {{#section-{sections}}}', ''])
+                block = block[heading.end():]
+                continue
+            rest = re.search(r'\n=+[^=\n]+=+', block)
+            text, block = (block, '') if not rest else (block[:rest.start()], block[rest.start():])
+            text = plain(re.sub(r'<ref>(.*?)</ref>', note, text))
+            if text:
+                paragraphs.append(text)
+                out.extend([text, '', TRANSLATION.format(n=len(paragraphs) - 1)])
 
     out.extend([':::', '', '## 专题解读 {#guide}', '', '%%GUIDE%%', '',
                 '## 底本说明 {#source}', '', '%%SOURCE%%', ''])
@@ -115,6 +197,7 @@ def main():
     build.add_argument('--volume', type=int, required=True)
     build.add_argument('--title', required=True)
     build.add_argument('--kicker', required=True)
+    build.add_argument('--book', choices=['tongjian', 'shiji'], default='tongjian')
     build.add_argument('--reign', action='append', default=[], metavar='顯王=xianwang')
     build.add_argument('--paragraphs')
     fill = commands.add_parser('merge')
@@ -123,7 +206,8 @@ def main():
     args = parser.parse_args()
     if args.command == 'skeleton':
         args.reign = dict(item.split('=') for item in args.reign)
-        text, paragraphs, notes = skeleton(args.wikitext.read(), args)
+        write = shiji_skeleton if args.book == 'shiji' else skeleton
+        text, paragraphs, notes = write(args.wikitext.read(), args)
         sys.stdout.write(text)
         print(f'{paragraphs} paragraphs, {notes} collation notes', file=sys.stderr)
     else:
