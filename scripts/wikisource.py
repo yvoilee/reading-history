@@ -84,7 +84,7 @@ def skeleton(wikitext, args):
 
     for line in body.split('\n'):
         line = line.strip()
-        if not line or re.fullmatch(r'=[^=].*[^=]=', line):
+        if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line):
             continue
         if line.startswith("'''起"):
             paragraph(re.sub(r"^'''(.*)'''$", r'**\1**', line))
