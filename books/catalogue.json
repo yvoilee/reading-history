@@ -5,7 +5,7 @@
       {
         "title": "资治通鉴",
         "opening": "tongjian",
-        "volumes": [{ "title": "卷一 · 周纪一", "file": "juan-001" }]
+        "volumes": [{ "title": "卷一 · 周纪一", "file": "juan-001" }, { "title": "卷二 · 周纪二", "file": "juan-002" }]
       }
     ]
   }
