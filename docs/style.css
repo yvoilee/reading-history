@@ -52,11 +52,22 @@ footer { border-top: 1px solid var(--line); }
 .layout nav li { padding: .12rem 0; }
 .layout main { min-width: 0; }
 article h4 { margin: 1.7rem 0 .4rem; }
-.translation { margin: -.45rem 0 1rem; font-size: .95em; }
-.translation summary { width: fit-content; padding: .12rem .35rem; color: var(--red); font-size: .88rem; cursor: pointer; }
+p:has(+ .translation) { margin-bottom: 0; }
+.translation { position: relative; margin: 0; font-size: .95em; }
+.translation summary {
+  position: absolute; inset-block-end: 100%; inset-inline-start: 100%;
+  width: 1.6rem; min-height: 1.6rem; text-align: center; line-height: 1.6rem;
+  font-size: .8rem; color: #706252; cursor: pointer; list-style: none;
+}
+.translation summary::-webkit-details-marker { display: none; }
 .translation summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-.translation[open] { border-left: 2px solid var(--line); padding: .4rem .9rem; background: #f3eee3; }
+.translation[open] { padding: .4rem .9rem; background: #f3eee3; box-shadow: inset 2px 0 var(--line); }
+.translation[open] summary { color: var(--red); }
 .translation p { margin: .5rem 0; }
+@media (hover: hover) and (pointer: fine) {
+  .translation:not([open]) summary { opacity: 0; }
+  p:hover + .translation summary, .translation:not([open]) summary:is(:hover, :focus-visible) { opacity: 1; }
+}
 .note-toggle {
   min-width: 1.55rem; min-height: 1.5rem; padding: 0 .2rem;
   vertical-align: .2em; font-weight: 600;
@@ -76,5 +87,6 @@ article h4 { margin: 1.7rem 0 .4rem; }
 }
 @media (max-width: 48rem) {
   .layout { display: block; }
+  article:has(.translation) { margin-inline-end: .5rem; }
   .layout nav { position: static; max-height: none; padding: .5rem 0; }
 }

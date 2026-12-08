@@ -8,7 +8,7 @@ const volume = new URL('juan-001.html', catalogue);
 test('every original paragraph has its own initially collapsed translation', async () => {
   const chapter = await readFile(volume, 'utf8');
   const source = chapter.split('<div lang="zh-Hant">')[1].split('</div>')[0];
-  const pair = /<p>[^\n]+?<\/p>\s*<details class="translation">\s*<summary>\s*译文\s*<\/summary>\s*<p>[^<]+<\/p>[\s\S]*?<\/details>/g;
+  const pair = /<p>[^\n]+?<\/p>\s*<details class="translation">\s*<summary aria-label="本段译文">\s*译\s*<\/summary>\s*<p>[^<]+<\/p>[\s\S]*?<\/details>/g;
   assert.equal([...source.matchAll(pair)].length, 91);
   assert.doesNotMatch(source.replace(pair, ''), /<p>|<details/);
 });
