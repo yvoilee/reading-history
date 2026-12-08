@@ -1,6 +1,20 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
-const catalogue = JSON.parse(readFileSync('catalogue.json', 'utf8'));
+const catalogue = JSON.parse(readFileSync('books/catalogue.json', 'utf8'));
+
+// Volume manuscripts are found by filename wherever they sit under books/.
+function find(name, dir = 'books') {
+  return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const path = `${dir}/${entry.name}`;
+    return entry.isDirectory() ? find(name, path) : path.endsWith(`/${name}`) ? [path] : [];
+  });
+}
+
+function manuscript(name) {
+  const found = find(name);
+  if (found.length !== 1) throw new Error(`Expected one ${name} under books/, found ${found.length}`);
+  return found[0];
+}
 
 function escape(value) {
   return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
@@ -18,7 +32,7 @@ function group(title, items, open = false) {
 
 function volumeMenu({ title, file }) {
   const page = file + '.html';
-  const markdown = readFileSync(file + '.md', 'utf8');
+  const markdown = readFileSync(manuscript(file + '.md'), 'utf8');
   const original = markdown.match(/^## .*?\{#original\}$([\s\S]*?)^## .*?\{#guide\}$/m);
   if (!original) throw new Error(`Missing original or guide heading in ${file}.md`);
   const reigns = [];

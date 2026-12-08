@@ -5,6 +5,15 @@ import test from 'node:test';
 const catalogue = new URL('../docs/index.html', import.meta.url);
 const volume = new URL('juan-001.html', catalogue);
 
+test('the build includes its stylesheet and all locally served scripts', async () => {
+  const page = await readFile(volume, 'utf8');
+  const assets = [...page.matchAll(/(?:src|href)="([^"]+\.(?:css|js))"/g)];
+  assert.ok(assets.length > 0);
+  for (const [, href] of assets) {
+    assert.ok((await readFile(new URL(href, catalogue))).length > 0);
+  }
+});
+
 test('the end-of-volume guide opens two sourced articles with working return links', async () => {
   const chapter = await readFile(volume, 'utf8');
   const guide = chapter.match(/<h2 id="guide">专题解读<\/h2>([\s\S]+?)<h2 id="source">/);
