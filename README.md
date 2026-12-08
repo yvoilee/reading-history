@@ -35,6 +35,4 @@
 
 本地需要 Make、Pandoc 和 Node.js。执行 `make test` 生成网页，并运行全部检查。直接用浏览器打开 `docs/index.html` 即可预览。
 
-各书分目录之前发布的网址（如 `juan-001.html`）在原位置留有跳转页，旧链接仍然有效。
-
 内容和布局先在本地预览，等读者确认后再推送。推送更新至 `main` 后，GitHub Actions 从 Markdown 重新生成站点，测试通过即发布到 GitHub Pages。构建和发布记录见仓库 Actions 页的 “Publish reading site”。

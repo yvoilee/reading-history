@@ -115,14 +115,3 @@ test('a volume opens its own chapters in the menu, no other page does, and the h
   }
   assert.doesNotMatch(await readFile(new URL('index.html', root), 'utf8'), /href="[^"]*juan-\d+\.html/);
 });
-
-test('every address published before books got their own directory still reaches its page', async () => {
-  const names = (await readFile(new URL('../Makefile', import.meta.url), 'utf8')).match(/^LEGACY :=([\s\S]*?)\nASSETS/m)[1].replace(/\\\n/g, ' ').split(/\s+/).filter(Boolean);
-  assert.ok(names.length > 0);
-  for (const name of names) {
-    const stub = await readFile(new URL(`${name}.html`, root), 'utf8');
-    const target = stub.match(/http-equiv="refresh" content="0; url=([^"]+)"/)[1];
-    assert.ok(target.startsWith('tongjian/'), `${name} moved into its book`);
-    assert.ok((await readFile(new URL(target, root), 'utf8')).includes('<article>'), `${name} redirects to an existing page`);
-  }
-});
