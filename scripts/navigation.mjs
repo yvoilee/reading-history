@@ -31,7 +31,7 @@ function volumeMenu({ title, file }) {
     }
   }
   const chapters = reigns.map(reign => group(reign.title, reign.years));
-  return group(title, [link(page, '全卷原文'), ...chapters, link(page + '#guide', '卷末解读')], true);
+  return group(title, [link(page, '全卷原文'), ...chapters, link(page + '#guide', '专题解读')], true);
 }
 
 console.log('<nav aria-label="书目分类"><details class="bookcase" open><summary>书目分类</summary>');

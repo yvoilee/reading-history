@@ -5,6 +5,22 @@ import test from 'node:test';
 const catalogue = new URL('../docs/index.html', import.meta.url);
 const volume = new URL('juan-001.html', catalogue);
 
+test('the end-of-volume guide opens two sourced articles with working return links', async () => {
+  const chapter = await readFile(volume, 'utf8');
+  const guide = chapter.match(/<h2 id="guide">专题解读<\/h2>([\s\S]+?)<h2 id="source">/);
+  assert.ok(guide);
+  const links = [...guide[1].matchAll(/href="(feature-[\w-]+\.html)"/g)];
+  assert.equal(new Set(links.map(match => match[1])).size, 2);
+  for (const [, href] of links) {
+    const page = await readFile(new URL(href, volume), 'utf8');
+    const article = page.match(/<article>([\s\S]*?)<\/article>/)[1];
+    assert.match(article, /href="https:/);
+    const returns = [...article.matchAll(/href="juan-001\.html#([\w-]+)"/g)];
+    assert.ok(returns.some(([, id]) => id.startsWith('year-')));
+    for (const [, id] of returns) assert.ok(chapter.includes(`id="${id}"`));
+  }
+});
+
 test('every original paragraph has its own initially collapsed translation', async () => {
   const chapter = await readFile(volume, 'utf8');
   const source = chapter.split('<div lang="zh-Hant">')[1].split('</div>')[0];

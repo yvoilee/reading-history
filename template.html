@@ -19,7 +19,7 @@
   </header>
   <div class="layout">
   $for(include-before)$$include-before$$endfor$
-  <main id="reading">
+  <main id="reading"$if(feature)$ class="feature"$endif$>
     <div class="mast"><div><p class="kicker">$kicker$</p><h1>$title$</h1></div><span class="seal" aria-hidden="true">史<br>籍</span></div>
     <article>
     $body$
