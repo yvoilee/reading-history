@@ -1,164 +1,128 @@
 import assert from 'node:assert/strict';
-import { readFile, readdir } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-const catalogue = new URL('../docs/index.html', import.meta.url);
-const volume = new URL('juan-001.html', catalogue);
-const volumes = JSON.parse(await readFile(new URL('../books/catalogue.json', import.meta.url), 'utf8'))
-  .flatMap(section => section.books.flatMap(book => book.volumes.map(entry => entry.file)));
-const page = name => readFile(new URL(`${name}.html`, catalogue), 'utf8');
+// Checks that hold for every book in the catalogue. Checks specific to one book live beside this file.
+const root = new URL('../docs/', import.meta.url);
+const catalogue = JSON.parse(await readFile(new URL('../books/catalogue.json', import.meta.url), 'utf8'));
+const books = catalogue.flatMap(section => section.books);
+const volumes = books.flatMap(book => book.volumes.map(volume => ({ book, volume })));
+const page = (book, name) => readFile(new URL(`${book.id}/${name}.html`, root), 'utf8');
 const originalText = chapter => chapter.split('<div lang="zh-Hant">')[1].split('</div>')[0];
 const translation = /<p>[^\n]+?<\/p>\s*<details class="translation">\s*<summary aria-label="本段译文">\s*译\s*<\/summary>\s*<p>[^<]+<\/p>[\s\S]*?<\/details>/g;
 
-test('the build includes its stylesheet and all locally served scripts', async () => {
-  const html = await page('juan-001');
-  const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:css|js))"/g)];
-  assert.ok(assets.length > 0);
-  for (const [, href] of assets) {
-    assert.ok((await readFile(new URL(href, catalogue))).length > 0);
-  }
-});
-
-test('the end-of-volume guide lists each sourced article once, with working return links', async () => {
-  const chapter = await page('juan-001');
-  const guide = chapter.match(/<h2 id="guide">专题解读<\/h2>([\s\S]+?)<h2 id="source">/);
-  assert.ok(guide);
-  const links = [...guide[1].matchAll(/href="(feature-[\w-]+\.html)"/g)];
-  assert.ok(links.length > 1);
-  assert.equal(new Set(links.map(match => match[1])).size, links.length);
-  for (const [, href] of links) {
-    const article = (await page(href.replace('.html', ''))).match(/<article>([\s\S]*?)<\/article>/)[1];
-    assert.match(article, /href="https:/);
-    const returns = [...article.matchAll(/href="juan-001\.html#([\w-]+)"/g)];
-    assert.ok(returns.some(([, id]) => id.startsWith('year-')));
-    for (const [, id] of returns) assert.ok(chapter.includes(`id="${id}"`));
-  }
-});
-
-test('every original paragraph has its own initially collapsed translation', async () => {
-  const source = originalText(await page('juan-001'));
-  assert.equal([...source.matchAll(translation)].length, 91);
-  assert.doesNotMatch(source.replace(translation, ''), /<p>|<details/);
-});
-
-test('all 33 edition notes are available beside their reference in the original text', async () => {
-  const chapter = await page('juan-001');
-  const original = originalText(chapter);
-  for (let n = 1; n <= 33; n++) {
-    assert.ok(original.includes(`aria-controls="note-${n}"`));
-    assert.ok(original.includes(`id="note-${n}"`));
-  }
-  assert.match(original, /據《史記·周本紀》及《六國年表》增補。/);
-  assert.doesNotMatch(chapter, /role="doc-endnotes"/);
-});
-
-test('each reading page offers both scripts and loads conversion locally', async () => {
-  for (const name of ['index', 'tongjian', ...volumes]) {
-    const html = await page(name);
+test('every page offers both scripts, loads conversion locally, and resolves its assets', async () => {
+  const urls = [new URL('index.html', root), ...books.flatMap(book => [new URL(`${book.id}/index.html`, root), ...book.volumes.map(volume => new URL(`${book.id}/${volume.file}.html`, root))])];
+  for (const url of urls) {
+    const html = await readFile(url, 'utf8');
     assert.match(html, /<button[^>]+data-script="zh-Hans"[^>]*>简体<\/button>/);
     assert.match(html, /<button[^>]+data-script="zh-Hant"[^>]*>繁體<\/button>/);
-    assert.match(html, /src="vendor\/opencc\/full.js"/);
+    const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:css|js))"/g)];
+    assert.ok(assets.length > 0);
+    for (const [, href] of assets) assert.ok((await readFile(new URL(href, url))).length > 0, `${url} loads ${href}`);
   }
 });
 
-test('the catalogue lists volume one once as a complete reading', async () => {
-  const article = (await page('index')).match(/<article>([\s\S]*?)<\/article>/)[1];
-  assert.deepEqual(article.match(/href="juan-001\.html[^"]*"/g), ['href="juan-001.html"']);
-});
-
-test('all reading pages share a classified menu with an opening and every dated chapter', async () => {
-  const chapter = await page('juan-001');
-  for (const name of ['index', 'tongjian', 'juan-001']) {
-    const menu = (await page(name)).match(/<nav aria-label="书目分类">([\s\S]*?)<\/nav>/)?.[1];
-    assert.ok(menu);
-    assert.match(menu, /史部[\s\S]*编年类[\s\S]*资治通鉴[\s\S]*开卷[\s\S]*卷一/);
-    const years = [...menu.matchAll(/href="juan-001.html#(year-\d+)"/g)];
-    assert.equal(years.length, 31);
-    for (const [, id] of years) assert.ok(chapter.includes(`id="${id}"`));
+test('the home page lists every book, and inside a book the menu shows that book alone', async () => {
+  const home = await readFile(new URL('index.html', root), 'utf8');
+  const article = home.match(/<article>([\s\S]*?)<\/article>/)[1];
+  const categories = home.match(/<nav aria-label="书目分类">([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(categories, 'the home page has the catalogue menu');
+  for (const book of books) {
+    assert.equal(article.match(new RegExp(`href="${book.id}/${book.opening}\\.html"`, 'g'))?.length, 1, `${book.title} opens once from the home page`);
+    assert.equal(article.match(new RegExp(`href="${book.id}/index\\.html"`, 'g'))?.length, 1, `${book.title} is listed once`);
+    assert.equal(categories.match(new RegExp(`href="${book.id}/index\\.html"`, 'g'))?.length, 1, `the home page menu lists ${book.title} once`);
   }
-});
-
-test('the volume preserves old reading links', async () => {
-  const chapter = await page('juan-001');
-  for (const section of ['appointment', 'names', 'succession']) {
-    assert.ok(chapter.includes(`id="${section}"`));
+  for (const book of books) {
+    const others = books.filter(other => other !== book);
+    const urls = [new URL(`${book.id}/index.html`, root), new URL(`${book.id}/${book.opening}.html`, root),
+      ...book.volumes.map(volume => new URL(`${book.id}/${volume.file}.html`, root))];
+    for (const url of urls) {
+      const menu = (await readFile(url, 'utf8')).match(new RegExp(`<nav aria-label="${book.title}目录">([\\s\\S]*?)</nav>`))?.[1];
+      assert.ok(menu, `${url} shows the menu of ${book.title}`);
+      assert.equal(menu.match(new RegExp(`href="${book.opening}\\.html"`, 'g'))?.length, 1, `${url} links to the opening page once`);
+      for (const volume of book.volumes) assert.equal(menu.match(new RegExp(`href="${volume.file}\\.html"`, 'g'))?.length, 1, `${url} lists ${volume.title} once`);
+      for (const other of others) assert.ok(!menu.includes(other.title), `${url} does not list ${other.title}`);
+    }
   }
-});
-
-test('the complete volume includes every dated heading and the closing judgement', async () => {
-  const chapter = await page('juan-001');
-  assert.equal(chapter.match(/<h4\b/g)?.length, 31);
-  assert.match(chapter, /君終，無適子，其國可破也。/);
-});
-
-test('the volume cites its source and can return to the catalogue', async () => {
-  const chapter = await page('juan-001');
-  assert.match(chapter, /href="https:\/\/zh\.wikisource\.org\/[^"]+"/);
-  assert.match(chapter, /href="index.html"/);
-  assert.match(chapter, /初命晉大夫魏斯、趙籍、韓虔為諸侯/);
 });
 
 test('every catalogued volume is published once, with its original text, guide and source note', async () => {
-  const article = (await page('index')).match(/<article>([\s\S]*?)<\/article>/)[1];
-  for (const file of volumes) {
-    const chapter = await page(file);
-    assert.deepEqual(article.match(new RegExp(`href="${file}\\.html[^"]*"`, 'g')), [`href="${file}.html"`]);
+  for (const { book, volume } of volumes) {
+    const contents = (await page(book, 'index')).match(/<article>([\s\S]*?)<\/article>/)[1];
+    assert.deepEqual(contents.match(new RegExp(`href="${volume.file}\\.html[^"]*"`, 'g')), [`href="${volume.file}.html"`], `${book.title} lists ${volume.title} once`);
+    const chapter = await page(book, volume.file);
     for (const section of ['original', 'guide', 'source']) assert.match(chapter, new RegExp(`<h2 id="${section}">`));
-    assert.match(chapter, /href="https:\/\/zh\.wikisource\.org\/w\/index\.php\?oldid=\d+/);
-    assert.match(chapter, /href="index\.html"/);
+    assert.match(chapter, /href="https:\/\/zh\.wikisource\.org\/[^"]+"/);
+    assert.match(chapter, /href="\.\.\/index\.html"/);
   }
 });
 
 test('every original paragraph of every volume has its own translation', async () => {
-  for (const file of volumes) {
-    const source = originalText(await page(file));
-    assert.ok([...source.matchAll(translation)].length > 0, `${file} has translations`);
-    assert.doesNotMatch(source.replace(translation, ''), /<p>|<details/, `${file} has a paragraph without its translation`);
+  for (const { book, volume } of volumes) {
+    const source = originalText(await page(book, volume.file));
+    assert.ok([...source.matchAll(translation)].length > 0, `${volume.title} has translations`);
+    assert.doesNotMatch(source.replace(translation, ''), /<p>|<details/, `${volume.title} has a paragraph without its translation`);
   }
 });
 
 test('every edition note of every volume opens beside its reference', async () => {
-  for (const file of volumes) {
-    const chapter = await page(file);
+  for (const { book, volume } of volumes) {
+    const chapter = await page(book, volume.file);
     const original = originalText(chapter);
     const references = [...original.matchAll(/aria-controls="(note-\d+)"/g)].map(([, id]) => id);
-    assert.ok(references.length > 0, `${file} has notes`);
-    for (const id of references) assert.ok(original.includes(`id="${id}"`), `${file} opens ${id}`);
+    assert.ok(references.length > 0, `${volume.title} has notes`);
+    for (const id of references) assert.ok(original.includes(`id="${id}"`), `${volume.title} opens ${id}`);
     assert.doesNotMatch(chapter, /role="doc-endnotes"/);
   }
 });
 
-test('every feature is listed in its volume guide, sourced, and returns to a passage of that volume', async () => {
-  const built = (await readdir(new URL('.', catalogue))).filter(name => /^feature-\d+-[\w-]+\.html$/.test(name));
-  assert.ok(built.length > 0);
-  for (const file of volumes) {
-    const chapter = await page(file);
+test('every feature is listed in one volume guide, is sourced, and returns to a passage of that volume', async () => {
+  // A volume may have no features yet; what the guide lists must exist, and nothing may be left unlisted.
+  const listed = new Map();
+  for (const { book, volume } of volumes) {
+    const chapter = await page(book, volume.file);
     const guide = chapter.match(/<h2 id="guide">专题解读<\/h2>([\s\S]+?)<h2 id="source">/);
-    assert.ok(guide, `${file} has a guide`);
-    const links = [...guide[1].matchAll(/href="(feature-[\w-]+\.html)"/g)];
-    assert.ok(links.length > 0, `${file} lists features`);
-    for (const feature of built.filter(name => name.startsWith(`feature-${file.slice(-3)}-`))) {
-      assert.equal(links.filter(([, href]) => href === feature).length, 1, `${file} lists ${feature} once`);
+    assert.ok(guide, `${volume.title} has a guide`);
+    for (const [, href] of guide[1].matchAll(/href="(feature-[\w-]+\.html)"/g)) {
+      assert.equal(listed.get(href), undefined, `${href} is listed once`);
+      listed.set(href, { book, volume, chapter });
     }
-    for (const [, href] of links) {
-      const article = (await page(href.replace('.html', ''))).match(/<article>([\s\S]*?)<\/article>/)[1];
-      assert.match(article, /href="https:/, `${href} cites a source`);
-      const returns = [...article.matchAll(new RegExp(`href="${file}\\.html#([\\w-]+)"`, 'g'))];
-      assert.ok(returns.some(([, id]) => id.startsWith('year-')), `${href} returns to a dated passage`);
-      for (const [, id] of returns) assert.ok(chapter.includes(`id="${id}"`), `${href} links to missing #${id}`);
-    }
+  }
+  for (const book of books) {
+    const built = (await readdir(new URL(`${book.id}/`, root))).filter(name => /^feature-[\w-]+\.html$/.test(name));
+    for (const href of built) assert.ok(listed.has(href), `${book.title} lists ${href} in a volume guide`);
+  }
+  for (const [href, { book, volume, chapter }] of listed) {
+    const article = (await page(book, href.replace('.html', ''))).match(/<article>([\s\S]*?)<\/article>/)[1];
+    assert.match(article, /href="https:/, `${href} cites a source`);
+    const returns = [...article.matchAll(new RegExp(`href="${volume.file}\\.html#([\\w-]+)"`, 'g'))];
+    assert.ok(returns.length > 0, `${href} returns to its volume`);
+    for (const [, id] of returns) assert.ok(chapter.includes(`id="${id}"`), `${href} links to missing #${id}`);
   }
 });
 
-test('the menu of every reading page opens every dated chapter of every volume', async () => {
-  for (const name of ['index', 'tongjian', ...volumes]) {
-    const menu = (await page(name)).match(/<nav aria-label="书目分类">([\s\S]*?)<\/nav>/)?.[1];
-    assert.ok(menu, `${name} has a menu`);
-    for (const file of volumes) {
-      const chapter = await page(file);
-      const years = [...menu.matchAll(new RegExp(`href="${file}\\.html#(year-\\d+)"`, 'g'))];
-      assert.equal(years.length, chapter.match(/<h4\b/g)?.length, `${name} lists every year of ${file}`);
-      for (const [, id] of years) assert.ok(chapter.includes(`id="${id}"`), `${name} links to missing ${file}#${id}`);
-    }
+test('a volume opens its own chapters in the menu, no other page does, and the home page leaves volumes to each book', async () => {
+  for (const { book, volume } of volumes) {
+    const chapter = await page(book, volume.file);
+    const menu = chapter.match(new RegExp(`<nav aria-label="${book.title}目录">([\\s\\S]*?)</nav>`))?.[1];
+    assert.ok(menu, `${volume.title} has the menu of its book`);
+    const years = [...menu.matchAll(new RegExp(`href="${volume.file}\\.html#(year-\\d+)"`, 'g'))];
+    assert.equal(years.length, (chapter.match(/<h4\b/g) || []).length, `${volume.title} lists every year`);
+    for (const [, id] of years) assert.ok(chapter.includes(`id="${id}"`), `${volume.title} links to missing #${id}`);
+    const others = (await readFile(new URL(`${book.id}/index.html`, root), 'utf8')).match(/<nav aria-label="[^"]+目录">([\s\S]*?)<\/nav>/)?.[1];
+    assert.ok(others && !/#year-\d+/.test(others), `the table of contents of ${book.title} leaves chapters to each volume`);
+  }
+  assert.doesNotMatch(await readFile(new URL('index.html', root), 'utf8'), /href="[^"]*juan-\d+\.html/);
+});
+
+test('every address published before books got their own directory still reaches its page', async () => {
+  const names = (await readFile(new URL('../Makefile', import.meta.url), 'utf8')).match(/^LEGACY :=([\s\S]*?)\nASSETS/m)[1].replace(/\\\n/g, ' ').split(/\s+/).filter(Boolean);
+  assert.ok(names.length > 0);
+  for (const name of names) {
+    const stub = await readFile(new URL(`${name}.html`, root), 'utf8');
+    const target = stub.match(/http-equiv="refresh" content="0; url=([^"]+)"/)[1];
+    assert.ok(target.startsWith('tongjian/'), `${name} moved into its book`);
+    assert.ok((await readFile(new URL(target, root), 'utf8')).includes('<article>'), `${name} redirects to an existing page`);
   }
 });

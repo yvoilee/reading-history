@@ -1,20 +1,10 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
 
+// Reads books/catalogue.json and writes into .build/: the menu of the home page, the home page
+// itself, each book's table of contents, and each book's own menu. Inside a book the side column
+// shows that book alone; the home page alone lists every book. Nothing here is edited by hand.
 const catalogue = JSON.parse(readFileSync('books/catalogue.json', 'utf8'));
-
-// Volume manuscripts are found by filename wherever they sit under books/.
-function find(name, dir = 'books') {
-  return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
-    const path = `${dir}/${entry.name}`;
-    return entry.isDirectory() ? find(name, path) : path.endsWith(`/${name}`) ? [path] : [];
-  });
-}
-
-function manuscript(name) {
-  const found = find(name);
-  if (found.length !== 1) throw new Error(`Expected one ${name} under books/, found ${found.length}`);
-  return found[0];
-}
 
 function escape(value) {
   return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
@@ -30,29 +20,69 @@ function group(title, items, open = false) {
   return `<details${open ? ' open' : ''}><summary>${escape(title)}</summary><ul>${list}</ul></details>`;
 }
 
-function volumeMenu({ title, file }) {
-  const page = file + '.html';
-  const markdown = readFileSync(manuscript(file + '.md'), 'utf8');
+function write(path, text) {
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, text);
+}
+
+// The home page names categories and books only; volumes belong to each book's own menu.
+function menu(prefix) {
+  const categories = catalogue.map(({ category, books }) =>
+    group(category, books.map(book => link(`${prefix}${book.id}/index.html`, book.title)), true));
+  return '<nav aria-label="书目分类"><details class="bookcase" open><summary>书目分类</summary>\n'
+    + categories.join('\n') + '\n</details></nav>';
+}
+write('.build/menu-root.html', menu(''));
+
+// A volume's chapters come from the ### and #### headings between its original text and its guide.
+function chapters(book, volume) {
+  const markdown = readFileSync(`books/${book.id}/${volume.file}/${volume.file}.md`, 'utf8');
   const original = markdown.match(/^## .*?\{#original\}$([\s\S]*?)^## .*?\{#guide\}$/m);
-  if (!original) throw new Error(`Missing original or guide heading in ${file}.md`);
+  if (!original) throw new Error(`Missing original or guide heading in ${volume.file}.md`);
+  const page = `${volume.file}.html`;
   const reigns = [];
   for (const [, level, label, id] of original[1].matchAll(/^(#{3,4}) (.+?) \{#([\w-]+)\}$/gm)) {
     if (level === '###') {
-      reigns.push({ title: label, years: [] });
+      reigns.push({ title: label, id, years: [] });
     } else {
-      if (!reigns.length) throw new Error(`Year before reign in ${file}.md: ${label}`);
-      reigns.at(-1).years.push(link(page + '#' + id, label.split('（')[0]));
+      if (!reigns.length) throw new Error(`Year before reign in ${volume.file}.md: ${label}`);
+      reigns.at(-1).years.push(link(`${page}#${id}`, label.split('（')[0]));
     }
   }
-  const chapters = reigns.map(reign => group(reign.title, reign.years));
-  return group(title, [link(page, '全卷原文'), ...chapters, link(page + '#guide', '专题解读')], true);
+  if (!reigns.length) return '';
+  // A section with no dated chapters, as in the Shiji, is linked by its own title.
+  const list = reigns.map(reign => reign.years.length
+    ? group(reign.title, reign.years)
+    : link(`${page}#${reign.id}`, reign.title));
+  // The volume's own entry in the menu already leads to its text, so the list holds only its chapters.
+  return `<ul>\n${list.join('\n')}\n<li>${link(`${page}#guide`, '专题解读')}</li></ul>`;
 }
 
-console.log('<nav aria-label="书目分类"><details class="bookcase" open><summary>书目分类</summary>');
-for (const { category, books } of catalogue) {
-  const entries = books.map(book => group(book.title, [
-    link(book.opening + '.html', '开卷'), ...book.volumes.map(volumeMenu),
-  ], true));
-  console.log(group(category, entries, true));
+// The menu of one book lists its volumes by part. On a volume's own page that volume opens up.
+function bookMenu(book, current) {
+  const parts = [...new Set(book.volumes.map(volume => volume.part))];
+  const items = parts.map(part => group(part, book.volumes.filter(volume => volume.part === part)
+    .map(volume => link(`${volume.file}.html`, volume.title) + (volume.file === current ? chapters(book, volume) : '')), true));
+  return `<nav aria-label="${escape(book.title)}目录"><details class="bookcase" open><summary>${escape(book.title)}</summary><ul><li>${link(`${book.opening}.html`, '开卷')}</li>\n`
+    + items.join('\n') + '\n</ul></details></nav>';
 }
-console.log('</details></nav>');
+
+let home = '---\ntitle: 史籍共读\nhome: true\nkicker: 历史文献阅读书目\n---\n\n';
+for (const { category, books } of catalogue) {
+  home += `## ${category}\n\n`;
+  for (const book of books) {
+    home += `### ${book.title}\n\n${book.author}　[开卷](${book.id}/${book.opening}.html) · [全部卷次](${book.id}/index.html)\n\n${book.blurb}\n\n`;
+    const parts = [...new Set(book.volumes.map(volume => volume.part))];
+    let contents = `---\ntitle: ${book.title} · 目录\nkicker: ${category}\n---\n\n[开卷](${book.opening}.html)\n\n`;
+    for (const part of parts) {
+      contents += `## ${part}\n\n`;
+      for (const volume of book.volumes.filter(volume => volume.part === part)) {
+        contents += `**[${volume.title}](${volume.file}.html)**\n\n${volume.blurb}\n\n`;
+        write(`.build/${book.id}/menu-${volume.file}.html`, bookMenu(book, volume.file));
+      }
+    }
+    write(`.build/${book.id}/index.md`, contents);
+    write(`.build/${book.id}/menu.html`, bookMenu(book));
+  }
+}
+write('.build/index.md', home);
