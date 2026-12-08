@@ -31,6 +31,7 @@ $(CATALOGUE): scripts/navigation.mjs books/catalogue.json $(wildcard books/*/*/*
 # The generated files are not listed as prerequisites: make cannot build them one by one,
 # so every page depends on the stamp that is touched after they have all been written.
 $(OUT)/index.html: site/template.html $(CATALOGUE)
+	@mkdir -p $(dir $@)
 	$(PANDOC) --include-before-body=$(BUILD)/menu-root.html $(BUILD)/index.md -o $@
 
 $(OUT)/%/index.html: site/template.html $(CATALOGUE)
