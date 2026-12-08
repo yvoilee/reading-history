@@ -28,7 +28,8 @@ const fs = require('fs'), vm = require('vm');
 const ctx = { console }; ctx.window = ctx; ctx.self = ctx; ctx.globalThis = ctx;
 vm.createContext(ctx); vm.runInContext(fs.readFileSync(process.argv[1], 'utf8'), ctx);
 const convert = ctx.OpenCC.Converter({ from: 't', to: 'cn' });
-let data = ''; process.stdin.on('data', d => data += d).on('end', () => process.stdout.write(convert(data)));
+let data = []; process.stdin.on('data', d => data.push(d)).on('end', () =>
+    process.stdout.write(convert(Buffer.concat(data).toString('utf8'))));
 """
     return subprocess.run(['node', '-e', script, str(OPENCC)], input=text, capture_output=True, text=True).stdout
 
@@ -40,10 +41,12 @@ def han(text):
 def skeleton_text(path):
     """Return the skeleton's reading and a flag per character marking emended characters.
 
-    〔補〕(原) keeps 補 and drops 原; footnote references and anchors are removed.
+    〔補〕(原) keeps 補 and drops 原; a bare (字) is a deletion and is dropped too. Footnote
+    references and anchors are removed. Emended characters are wrapped in markers that
+    survive the script conversion, so a one-character emendment is flagged where it stands.
     """
     body = Path(path).read_text(encoding='utf-8').split('::: {lang="zh-Hant"}')[1].split('\n:::')[0]
-    plain, emended = [], []
+    marked = []
     for line in body.split('\n'):
         if not line.strip() or line.startswith(('<', '#', '%')):
             continue
@@ -53,33 +56,37 @@ def skeleton_text(path):
         while i < len(line):
             if line[i] == '〔':
                 end = line.index('〕', i)
-                pieces.append(line[i + 1:end])
-                emended.append(line[i + 1:end])
+                pieces.append('\x01' + line[i + 1:end] + '\x02')
                 i = end + 1
-                if i < len(line) and line[i] == '(':
-                    i = line.index(')', i) + 1
+            elif line[i] == '(' and re.match(r'\([\u4e00-\u9fff]{1,6}\)', line[i:]):
+                i = line.index(')', i) + 1
             else:
                 pieces.append(line[i])
                 i += 1
-        plain.append(''.join(pieces))
-    text = han(to_simplified(''.join(plain)))
-    flags = [False] * len(text)
-    for piece in emended:
-        piece = han(to_simplified(piece))
-        start = 0
-        while piece and (at := text.find(piece, start)) >= 0:
-            flags[at:at + len(piece)] = [True] * len(piece)
-            start = at + 1
-    return text, flags
+        marked.append(''.join(pieces))
+    text, flags, emended = [], [], False
+    for char in to_simplified(''.join(marked)):
+        if char == '\x01':
+            emended = True
+        elif char == '\x02':
+            emended = False
+        elif HAN.match(char):
+            continue
+        else:
+            text.append(char)
+            flags.append(emended)
+    return ''.join(text), flags
 
 
 def differing(text, flags, reference):
-    """Yield (offset, skeleton reading, reference reading) for unexplained substitutions."""
+    """Yield (offset, skeleton reading, reference reading) for unexplained differences.
+
+    A reading is empty when one side has characters the other lacks: an inserted or
+    omitted character is as much a reading as a substituted one.
+    """
     matcher = difflib.SequenceMatcher(None, text, reference, autojunk=False)
     for tag, i1, i2, j1, j2 in matcher.get_opcodes():
-        if tag == 'equal' or not text[i1:i2] or not reference[j1:j2]:
-            continue
-        if any(flags[max(0, i1 - 2):min(len(text), i2 + 2)]):
+        if tag == 'equal' or any(flags[max(0, i1 - 2):min(len(text), i2 + 2)]):
             continue
         yield i1, text[i1:i2], reference[j1:j2]
 
@@ -99,7 +106,8 @@ def main():
     print('| --- | --- | --- |')
     for (offset, ours), theirs in sorted(readings.items()):
         if len(theirs) == len(args.references) and len(set(theirs)) == 1:
-            print(f'| …{text[max(0, offset - 10):offset]} | {ours} | {theirs[0]} |')
+            ours, theirs = ours or '（无）', theirs[0] or '（无）'
+            print(f'| …{text[max(0, offset - 10):offset]} | {ours} | {theirs} |')
 
 
 if __name__ == '__main__':
