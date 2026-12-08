@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import test from 'node:test';
 
 const catalogue = new URL('../docs/index.html', import.meta.url);
@@ -19,12 +19,13 @@ test('the build includes its stylesheet and all locally served scripts', async (
   }
 });
 
-test('the end-of-volume guide opens two sourced articles with working return links', async () => {
+test('the end-of-volume guide lists each sourced article once, with working return links', async () => {
   const chapter = await page('juan-001');
   const guide = chapter.match(/<h2 id="guide">专题解读<\/h2>([\s\S]+?)<h2 id="source">/);
   assert.ok(guide);
   const links = [...guide[1].matchAll(/href="(feature-[\w-]+\.html)"/g)];
-  assert.equal(new Set(links.map(match => match[1])).size, 2);
+  assert.ok(links.length > 1);
+  assert.equal(new Set(links.map(match => match[1])).size, links.length);
   for (const [, href] of links) {
     const article = (await page(href.replace('.html', ''))).match(/<article>([\s\S]*?)<\/article>/)[1];
     assert.match(article, /href="https:/);
@@ -127,13 +128,18 @@ test('every edition note of every volume opens beside its reference', async () =
   }
 });
 
-test('every feature linked from a volume guide is sourced and returns to a passage of that volume', async () => {
+test('every feature is listed in its volume guide, sourced, and returns to a passage of that volume', async () => {
+  const built = (await readdir(new URL('.', catalogue))).filter(name => /^feature-\d+-[\w-]+\.html$/.test(name));
+  assert.ok(built.length > 0);
   for (const file of volumes) {
     const chapter = await page(file);
     const guide = chapter.match(/<h2 id="guide">专题解读<\/h2>([\s\S]+?)<h2 id="source">/);
     assert.ok(guide, `${file} has a guide`);
     const links = [...guide[1].matchAll(/href="(feature-[\w-]+\.html)"/g)];
     assert.ok(links.length > 0, `${file} lists features`);
+    for (const feature of built.filter(name => name.startsWith(`feature-${file.slice(-3)}-`))) {
+      assert.equal(links.filter(([, href]) => href === feature).length, 1, `${file} lists ${feature} once`);
+    }
     for (const [, href] of links) {
       const article = (await page(href.replace('.html', ''))).match(/<article>([\s\S]*?)<\/article>/)[1];
       assert.match(article, /href="https:/, `${href} cites a source`);
