@@ -6,6 +6,8 @@ This workspace publishes historical readings, beginning with *Zizhi Tongjian* (ã
 
 ## Writing and Naming
 
+Follow the [editorial guide](EDITORIAL.md) when proposing or drafting end-of-volume features. Its volume-one shortlist records why each topic was chosen and which passages support it.
+
 Use three digits in volume filenames so they sort in reading order. Write notes in the readerâ€™s preferred language and preserve traditional characters in quotations from the printed edition. Identify a passage by volume, reign year, and a few opening words. Include the printed page number when known.
 
 Use a dated heading for each session, for example:

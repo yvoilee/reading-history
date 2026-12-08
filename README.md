@@ -8,10 +8,12 @@
 
 ## 增补篇目
 
+开卷简介、逐段译注和卷末专题各有用途。选题方法、史料引用原则与卷一候选题见[史籍共读编写指南](EDITORIAL.md)。
+
 书目按分类、书名、开卷、卷次组织，登记在 `catalogue.json`。每卷使用独立文件，例如 `juan-001.md`。在正文 `{#original}` 和解读 `{#guide}` 之间，用三级标题标记君王、四级标题标记纪年，为标题设置稳定标识，如 `{#year-403}`。构建时从这些标题生成全站导航。核对整卷后，将卷登记到书目，在 `index.md` 添加整卷入口。
 
 ## 生成与发布
 
 本地需要 Make、Pandoc 和 Node.js。执行 `make test` 生成网页并检查目录链接及首卷出处。直接用浏览器打开 `docs/index.html` 即可预览。
 
-推送更新至 `main` 后，GitHub Actions 从 Markdown 重新生成站点，测试通过即发布到 GitHub Pages。构建和发布记录见仓库 Actions 页的 “Publish reading site”。
+内容和布局先在本地预览，等读者确认后再推送。推送更新至 `main` 后，GitHub Actions 从 Markdown 重新生成站点，测试通过即发布到 GitHub Pages。构建和发布记录见仓库 Actions 页的 “Publish reading site”。
