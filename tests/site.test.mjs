@@ -5,6 +5,14 @@ import test from 'node:test';
 const catalogue = new URL('../docs/index.html', import.meta.url);
 const volume = new URL('juan-001.html', catalogue);
 
+test('every original paragraph has its own initially collapsed translation', async () => {
+  const chapter = await readFile(volume, 'utf8');
+  const source = chapter.split('<div lang="zh-Hant">')[1].split('</div>')[0];
+  const pair = /<p>[^\n]+?<\/p>\s*<details class="translation">\s*<summary>\s*译文\s*<\/summary>\s*<p>[^<]+<\/p>[\s\S]*?<\/details>/g;
+  assert.equal([...source.matchAll(pair)].length, 91);
+  assert.doesNotMatch(source.replace(pair, ''), /<p>|<details/);
+});
+
 test('all 33 edition notes are available beside their reference in the original text', async () => {
   const chapter = await readFile(volume, 'utf8');
   const original = chapter.split('<div lang="zh-Hant">')[1].split('</div>')[0];

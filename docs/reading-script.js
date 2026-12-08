@@ -16,7 +16,8 @@
     if (!/\p{Script=Han}/u.test(node.data) || parent.closest('script, style, .script-switch')) continue;
     entries.push({
       node, source: node.data,
-      verbatim: original?.contains(node) || Boolean(parent.closest('.note-text, blockquote')),
+      verbatim: (original?.contains(node) && !parent.closest('.translation')) ||
+        Boolean(parent.closest('.note-text, blockquote')),
     });
   }
   const labels = [...document.querySelectorAll('[aria-label]')].map(element => ({

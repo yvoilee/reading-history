@@ -52,6 +52,11 @@ footer { border-top: 1px solid var(--line); }
 .layout nav li { padding: .12rem 0; }
 .layout main { min-width: 0; }
 article h4 { margin: 1.7rem 0 .4rem; }
+.translation { margin: -.45rem 0 1rem; font-size: .95em; }
+.translation summary { width: fit-content; padding: .12rem .35rem; color: var(--red); font-size: .88rem; cursor: pointer; }
+.translation summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.translation[open] { border-left: 2px solid var(--line); padding: .4rem .9rem; background: #f3eee3; }
+.translation p { margin: .5rem 0; }
 .note-toggle {
   min-width: 1.55rem; min-height: 1.5rem; padding: 0 .2rem;
   vertical-align: .2em; font-weight: 600;
