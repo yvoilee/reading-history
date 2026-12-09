@@ -261,3 +261,22 @@
 | 已成稿 | **[贾谊为什么说礼的作用「难知」，又为什么主张优待大臣？](juan-014/feature-014-zhian-li.md)** 礼在事前禁止，法在事后禁止。大臣有罪可以赐死，不可加以戮辱。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048) |
 | 已成稿 | **[薄昭杀了汉使者，文帝为什么让群臣穿着丧服去哭他？](juan-014/feature-014-baozhao.md)** 文帝不忍诛杀薄昭，又不愿违背法令。司马光认为应当在一开始就谨慎。 | [《通鉴》卷十四，文帝前十年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉纪·孝文皇帝纪下》](https://zh.wikisource.org/wiki/前漢紀/孝文皇帝紀下卷第八) |
 | 已成稿 | **[季布为什么说「陛下以一人之誉而召臣」？](juan-014/feature-014-jibu.md)** 季布被召到长安又被打发回去。他说天下有识之士会由此窥探文帝的深浅。 | [《通鉴》卷十四，文帝前四年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
+
+## 卷十五《汉纪七》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[贾谊为什么建议扩大梁国和淮阳国？](juan-015/feature-015-liang.md)** 淮阳国小得像脸上的黑痣，足以成为大国的诱饵。贾谊建议扩大梁国、淮阳国来屏护朝廷。 | [《通鉴》卷十五，文帝前十一年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048) |
+| 已成稿 | **[晁错怎样比较匈奴与汉朝的长处？](juan-015/feature-015-bingshi.md)** 匈奴的长处有三项，中原的长处有五项。晁错建议用归附的胡人「以蛮夷攻蛮夷」。 | [《通鉴》卷十五，文帝前十一年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《汉书·晁错传》](https://zh.wikisource.org/wiki/漢書/卷049) |
+| 已成稿 | **[晁错为什么主张「徙民实边」？](juan-015/feature-015-ximin.md)** 远方的戍卒一年一轮换，不了解胡人。晁错建议招募百姓在边塞安家，给予爵位。 | [《通鉴》卷十五，文帝前十一年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《汉书·晁错传》](https://zh.wikisource.org/wiki/漢書/卷049) |
+| 已成稿 | **[晁错为什么主张「贵粟」，让百姓纳粟受爵？](juan-015/feature-015-guisu.md)** 农夫辛苦而贫穷，商人安逸而富有。晁错建议让百姓纳粟受爵，充实边塞。 | [《通鉴》卷十五，文帝前十二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[缇萦上书救父，文帝为什么废除肉刑？](juan-015/feature-015-tiying.md)** 缇萦说受刑的人不能再接上肢体。文帝下令废除肉刑，张苍、冯敬制定新律。 | [《通鉴》卷十五，文帝前十三年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010)；[《汉书·刑法志》](https://zh.wikisource.org/wiki/漢書/卷023)；[《史记·扁鹊仓公列传》](https://zh.wikisource.org/wiki/史記/卷105) |
+| 已成稿 | **[文帝为什么免除农田的租税？](juan-015/feature-015-tianzu.md)** 文帝说勤劳耕种的人却要交租税，是本末没有区别。景帝即位后重新征收一半。 | [《通鉴》卷十五，文帝前十三年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
+| 已成稿 | **[冯唐为什么说文帝「虽得廉颇、李牧，弗能用」？](juan-015/feature-015-fengtang.md)** 魏尚因为上报首虏差六级被削爵。冯唐说陛下赏太轻、罚太重。 | [《通鉴》卷十五，文帝前十四年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
+| 已成稿 | **[细柳营：文帝为什么说周亚夫是「真将军」？](juan-015/feature-015-xiliu.md)** 细柳军门「军中闻将军令，不闻天子之诏」。周亚夫以军礼见文帝。 | [《通鉴》卷十五，文帝後六年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·绛侯周勃世家》](https://zh.wikisource.org/wiki/史記/卷057) |
+| 已成稿 | **[文帝的遗诏为什么要求薄葬、缩短丧期？](juan-015/feature-015-yizhao.md)** 文帝说厚葬破产、久丧伤生，他都不赞成。霸陵山川保持原样。 | [《通鉴》卷十五，文帝後七年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
+| 已成稿 | **[文帝为什么「以德化民」，连露台也不肯修？](juan-015/feature-015-dehua.md)** 露台要花百金，相当于十户中等人家的产业。张武受贿，文帝反而加赏。 | [《通鉴》卷十五，文帝後七年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
+| 已成稿 | **[新垣平为什么能骗过文帝，又为什么被诛？](juan-015/feature-015-xinyuanping.md)** 新垣平以望气得宠，献玉杯、说日再中。有人告发他所说都是欺骗。 | [《通鉴》卷十五，文帝前十五年、十六年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
+| 已成稿 | **[丞相申屠嘉为什么敢传讯文帝的宠臣邓通？](juan-015/feature-015-dengtong.md)** 邓通在殿上有怠慢之礼。申屠嘉说朝廷是高帝的朝廷，邓通应当斩首。 | [《通鉴》卷十五，文帝後元年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096)；[《史记·佞幸列传》](https://zh.wikisource.org/wiki/史記/卷125) |
+| 已成稿 | **[丞相申屠嘉为什么想杀内史晁错？](juan-015/feature-015-cuocuo.md)** 晁错凿穿太上皇庙的外墙开门。景帝说晁错没有罪，申屠嘉退朝后吐血而死。 | [《通鉴》卷十五，景帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·袁盎晁错列传》](https://zh.wikisource.org/wiki/史記/卷101) |
+| 已成稿 | **[梁孝王为什么那样受宠？](juan-015/feature-015-liangxiaowang.md)** 梁孝王是窦太后的小儿子，有四十多座城。入朝时与景帝同车，射猎上林。 | [《通鉴》卷十五，景帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·梁孝王世家》](https://zh.wikisource.org/wiki/史記/卷058) |
