@@ -49,3 +49,13 @@ test('the opening page of the Zizhi Tongjian introduces the chronicle and leads 
   assert.match(opening, /href="\.\.\/index\.html"/);
   assert.match(opening, /href="juan-001\.html"/);
 });
+
+test('every year heading of the Zizhi Tongjian writes the BC year once', async () => {
+  const catalogue = JSON.parse(await readFile(new URL('../books/catalogue.json', import.meta.url), 'utf8'));
+  const volumes = catalogue.flatMap(section => section.books).find(book => book.id === 'tongjian').volumes;
+  for (const volume of volumes) {
+    const chapter = await page(volume.file);
+    assert.doesNotMatch(chapter, /公元西元/, `${volume.title} does not repeat the era prefix`);
+    assert.match(chapter, /西元前[〇零一二三四五六七八九]+年/, `${volume.title} dates its years`);
+  }
+});

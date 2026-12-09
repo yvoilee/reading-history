@@ -44,7 +44,8 @@ def year_heading(label, note):
     year = re.search(r'前([〇零一二三四五六七八九\d]+)年?', note)
     if not year:
         raise SystemExit(f'No 西元前 year in heading: {label}')
-    note = re.sub(r'(?<!西元)前', '西元前', unmark(note)).translate(NUMERALS)
+    # The raw volumes write 公元前199年; it becomes 西元前, not 公元西元前.
+    note = re.sub(r'(?<!西元)前', '西元前', unmark(note).replace('公元', '西元')).translate(NUMERALS)
     if not note.endswith('年'):
         note += '年'
     return f'#### {label}（{note}） {{#year-{year.group(1).translate(DIGITS)}}}'
