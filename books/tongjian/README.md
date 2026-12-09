@@ -223,3 +223,22 @@
 | 已成稿 | **[冒顿写信侮辱吕后，吕后为什么忍下了？](juan-012/feature-012-manshu.md)** 樊哙愿带十万军队横行匈奴，季布说樊哙应当斩首。吕后让张释谦逊地回信。 | [《通鉴》卷十二，惠帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
 | 已成稿 | **[周昌为什么敢说「期期不奉诏」？](juan-012/feature-012-zhouchang.md)** 周昌说话结巴，却在朝廷上力争不废太子。吕后跪谢，刘邦让他做赵王的相。 | [《通鉴》卷十二，高帝十年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096) |
 | 已成稿 | **[叔孙通说「人主无过举」，司马光为什么反对？](juan-012/feature-012-fudao.md)** 惠帝筑复道，叔孙通建议另建原庙。司马光说这是教君主文过饰非。 | [《通鉴》卷十二，惠帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
+
+## 卷十三《汉纪五》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[封诸吕为王时，王陵为什么反对，陈平、周勃为什么不反对？](juan-013/feature-013-wangling.md)** 王陵搬出高帝的白马盟。陈平、周勃说当面力争不如王陵，保全社稷王陵不如他们。 | [《通鉴》卷十三，高后元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
+| 已成稿 | **[吕后为什么废掉自己立的少帝？](juan-013/feature-013-shaodi.md)** 少帝长大后知道自己不是皇后的儿子，说长大后要作变。吕后把他幽禁在永巷。 | [《通鉴》卷十三，高后四年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
+| 已成稿 | **[赵王刘友为什么被饿死？](juan-013/feature-013-zhaoyou.md)** 赵王不爱吕氏王后，王后向吕后进谗。吕后把他围在官邸里，不给饭吃。 | [《通鉴》卷十三，高后七年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
+| 已成稿 | **[朱虚侯刘章的《耕田歌》为什么让吕后「默然」？](juan-013/feature-013-liuzhang.md)** 「非其種者，鋤而去之」。刘章又按军法斩了逃离酒席的诸吕。 | [《通鉴》卷十三，高后七年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·齐悼惠王世家》](https://zh.wikisource.org/wiki/史記/卷052) |
+| 已成稿 | **[陆贾为什么劝陈平交结周勃？](juan-013/feature-013-lujia.md)** 天下安注意相，天下危注意将。陈平与周勃结交以后，吕氏的图谋更加衰落。 | [《通鉴》卷十三，高后七年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[周勃怎样进入北军，让士兵「左袒」？](juan-013/feature-013-beijun.md)** 郦寄骗吕禄交出将印，纪通持节让周勃进入北军。军中都袒露左臂。 | [《通鉴》卷十三，高后八年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009)；[《史记·绛侯周勃世家》](https://zh.wikisource.org/wiki/史記/卷057) |
+| 已成稿 | **[诛灭诸吕：刘章为什么在未央宫杀死吕产？](juan-013/feature-013-zhulv.md)** 吕产进入未央宫想作乱，周勃派刘章入宫保卫皇帝。班固评论郦寄「卖友」。 | [《通鉴》卷十三，高后八年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009)；[《汉书·樊郦滕灌傅靳周传》](https://zh.wikisource.org/wiki/漢書/卷041) |
+| 已成稿 | **[代王为什么敢来长安即位？](juan-013/feature-013-daiwang.md)** 张武怀疑大臣有诈，宋昌说出三条理由。代王占卜得「大横」，辞让再三才即位。 | [《通鉴》卷十三，高后八年、文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
+| 已成稿 | **[文帝为什么废除「收孥相坐」的法令？](juan-013/feature-013-shounu.md)** 一人犯法，罪及无罪的父母妻子儿女。《史记》记有主管官员起初反对。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
+| 已成稿 | **[袁盎为什么说丞相周勃「骄主失礼」？](juan-013/feature-013-yuanang.md)** 周勃退朝时十分得意，文帝谦让。此后文帝更加庄重，周勃更加畏惧。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·袁盎晁错列传》](https://zh.wikisource.org/wiki/史記/卷101) |
+| 已成稿 | **[贾山为什么说君主的威势「非特雷霆」？](juan-013/feature-013-jiashan.md)** 君主的威势超过雷霆，士人因此不敢把心里话说尽。贾山劝文帝不要与臣下游猎。 | [《通鉴》卷十三，文帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《汉书·贾邹枚路传》](https://zh.wikisource.org/wiki/漢書/卷051) |
+| 已成稿 | **[贾谊为什么说「积贮者，天下之大命」？](juan-013/feature-013-jiayi.md)** 背弃农业的人多，奢侈的风俗日长。文帝因此下诏开辟籍田。 | [《通鉴》卷十三，文帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
+| 已成稿 | **[赵佗为什么第二次放弃帝号？](juan-013/feature-013-zhaotuo.md)** 文帝为赵佗修治祖坟、厚待他的兄弟，又派陆贾出使。赵佗说「不敢為帝矣」。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·南越列传》](https://zh.wikisource.org/wiki/史記/卷113)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[窦皇后的弟弟窦广国是怎样与姐姐相认的？](juan-013/feature-013-dou.md)** 窦广国小时候被卖，上书自陈。周勃、灌婴为窦氏兄弟选择师傅宾客。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·外戚世家》](https://zh.wikisource.org/wiki/史記/卷049) |
