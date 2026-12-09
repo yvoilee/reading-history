@@ -122,3 +122,23 @@
 | 已成稿 | **[大泽乡起义：“王侯将相宁有种乎”之前，陈胜为什么要先杀两名将尉？](juan-007/feature-007-chensheng.md)** 九百人误期当斩，这是起兵的起点。看陈胜、吴广怎样说服戍卒，再看张耳、陈馀为什么劝他不要称王。 | [《通鉴》卷七，二世皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷007)；[《史记·陈涉世家》](https://zh.wikisource.org/wiki/史記/卷048) |
 | 已成稿 | **[刘邦斩白蛇：这个故事是谁在讲？](juan-007/feature-007-liubang.md)** 斩蛇、异相等故事，《史记》没有交代来源。看它们在《通鉴》里怎样与刘邦起兵的经过放在一起。 | [《通鉴》卷七，二世皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷007)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
 | 已成稿 | **[项羽为什么要学“万人敌”？](juan-007/feature-007-xiangliang.md)** 项羽说剑只能抵挡一个人，要学万人敌。会稽起兵时，他做的正是持剑杀人的事。 | [《通鉴》卷七，二世皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷007)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+
+## 卷八《秦纪三》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[陈胜为什么败得这么快？](juan-008/feature-008-chensheng.md)** 陈王斩了来访的旧友，又用朱防、胡武苛察群臣。《通鉴》说这是他失败的原因。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·陈涉世家》](https://zh.wikisource.org/wiki/史記/卷048) |
+| 已成稿 | **[李斯为什么斗不过赵高？](juan-008/feature-008-lisi.md)** 赵高等到二世宴乐时才让李斯奏事，又派人假扮御史反复拷问。看李斯从督责之书到黄犬之叹。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·李斯列传》](https://zh.wikisource.org/wiki/史記/卷087) |
+| 已成稿 | **[指鹿为马：赵高想试探什么？](juan-008/feature-008-zhilu.md)** 二世自己知道那是鹿。赵高要分辨的是哪些人敢说实话。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·秦始皇本纪》](https://zh.wikisource.org/wiki/史記/卷006) |
+| 已成稿 | **[范增为什么劝项梁立楚王之后？](juan-008/feature-008-fanzeng.md)** 「楚雖三戶，亡秦必楚」。新立的楚怀王当时正在替人牧羊。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[项梁为什么在定陶战死？](juan-008/feature-008-dingtao.md)** 宋义警告将领骄傲、士兵怠惰必败，项梁不听。看路上的预言和定陶之战。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[项羽为什么杀宋义？](juan-008/feature-008-songyi.md)** 宋义在安阳停留四十六天，天寒大雨，士卒冻饥。看「承其敝」之策和帐中斩首。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[巨鹿之战：项羽为什么破釜沉舟？](juan-008/feature-008-julu.md)** 诸侯军作壁上观，楚军九战破秦。看两次渡河和辕门前的膝行。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[章邯为什么投降项羽？](juan-008/feature-008-zhanghan.md)** 司马欣说有功无功都是诛杀，陈馀来信劝他称王，项羽军粮少。看殷墟会盟。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[张耳、陈馀为什么从刎颈之交变成仇敌？](juan-008/feature-008-zhang-er.md)** 巨鹿解围后，张耳怀疑陈馀杀了张黡、陈泽。看解印与佩印。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·张耳陈馀列传》](https://zh.wikisource.org/wiki/史記/卷089) |
+| 已成稿 | **[刘邦为什么先打宛城再入关？](juan-008/feature-008-wancheng.md)** 张良指出宛在身后的危险，陈恢献约降之策。看回军围城和封南阳守为殷侯。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[郦食其为什么「长揖不拜」？](juan-008/feature-008-liyiji.md)** 刘邦踞床洗足见他，他反问刘邦是助秦还是破秦。看陈留之计。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[峣关之战：张良为什么劝刘邦不要接受秦将的讲和？](juan-008/feature-008-yaoguan.md)** 秦将想讲和，张良说想叛变的只是将领，士兵未必听从。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[望夷宫之变：赵高怎样逼死二世，又怎样死在子婴手里？](juan-008/feature-008-wangyi.md)** 二世求为一郡之王而不可得。子婴称病不出，等赵高自己前来。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·秦始皇本纪》](https://zh.wikisource.org/wiki/史記/卷006) |
+| 已成稿 | **[楚怀王为什么派刘邦而不是项羽西进？](juan-008/feature-008-huaiwang.md)** 老将们说项羽所过无不残灭，只有刘邦是宽大长者。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+
