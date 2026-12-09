@@ -23,6 +23,18 @@ test('every page offers both scripts, loads conversion locally, and resolves its
   }
 });
 
+test('every page but the home page returns to the catalogue from the header and carries the floating menu', async () => {
+  const urls = books.flatMap(book => [new URL(`${book.id}/index.html`, root), new URL(`${book.id}/${book.opening}.html`, root),
+    ...book.volumes.map(volume => new URL(`${book.id}/${volume.file}.html`, root))]);
+  for (const url of urls) {
+    const html = await readFile(url, 'utf8');
+    const header = html.match(/<header>([\s\S]*?)<\/header>/)[1];
+    assert.match(header, /<a class="to-catalogue" href="\.\.\/index\.html">返回书目<\/a>/, `${url} offers 返回书目 at the top`);
+    assert.match(html, /<button type="button" class="nav-toggle" aria-expanded="false" hidden>目录<\/button>/, `${url} has the menu tab`);
+  }
+  assert.doesNotMatch(await readFile(new URL('index.html', root), 'utf8'), /class="to-catalogue"/);
+});
+
 test('the home page lists every book, and inside a book the menu shows that book alone', async () => {
   const home = await readFile(new URL('index.html', root), 'utf8');
   const article = home.match(/<article>([\s\S]*?)<\/article>/)[1];

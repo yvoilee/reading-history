@@ -12,14 +12,20 @@
 <body>
   <a class="skip" href="#reading">跳到正文</a>
   <header><a href="$if(home)$$else$../$endif$index.html" class="brand">史籍共读</a>
-    <div class="script-switch" role="group" aria-label="简繁切换" hidden>
-      <button type="button" data-script="zh-Hans" lang="zh-Hans" aria-pressed="false">简体</button>
-      <button type="button" data-script="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體</button>
+    <div class="header-actions">
+      $if(home)$$else$<a class="to-catalogue" href="../index.html">返回书目</a>$endif$
+      <div class="script-switch" role="group" aria-label="简繁切换" hidden>
+        <button type="button" data-script="zh-Hans" lang="zh-Hans" aria-pressed="false">简体</button>
+        <button type="button" data-script="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體</button>
+      </div>
     </div>
   </header>
   <div class="layout">
-  <div class="side">
-  $for(include-before)$$include-before$$endfor$
+  <div class="side" id="site-menu">
+    <button type="button" class="nav-toggle" aria-expanded="false" hidden>目录</button>
+    <div class="menu">
+    $for(include-before)$$include-before$$endfor$
+    </div>
   </div>
   <main id="reading"$if(feature)$ class="feature"$endif$>
     <div class="mast"><div><p class="kicker">$kicker$</p><h1>$title$</h1></div><span class="seal" aria-hidden="true">史<br>籍</span></div>
@@ -31,12 +37,35 @@
   <script>
     const menus = document.querySelectorAll('.bookcase');
     const narrow = window.matchMedia('(max-width: 48rem)');
-    function fitMenus() { for (const menu of menus) menu.open = !narrow.matches; }
+    const side = document.querySelector('.side');
+    const toggle = document.querySelector('.nav-toggle');
+    // Wide screens keep the menu in a sticky column beside the text. Narrow screens float it:
+    // a tab on the left edge opens the menu over the text, and it closes after a choice,
+    // a click outside it or the Escape key.
+    function setMenu(open) {
+      side.classList.toggle('open', open);
+      document.documentElement.classList.toggle('nav-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+    function fitMenus() {
+      const floating = narrow.matches;
+      document.documentElement.classList.toggle('floating-nav', floating);
+      toggle.hidden = !floating;
+      if (!floating) setMenu(false);
+      for (const menu of menus) menu.open = true;
+    }
+    toggle.addEventListener('click', () => setMenu(!side.classList.contains('open')));
+    document.addEventListener('click', event => {
+      if (side.classList.contains('open') && !event.target.closest('.side')) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && side.classList.contains('open')) { setMenu(false); toggle.focus(); }
+    });
+    for (const menu of menus) menu.addEventListener('click', event => {
+      if (narrow.matches && event.target.closest('a')) setMenu(false);
+    });
     fitMenus();
     narrow.addEventListener('change', fitMenus);
-    for (const menu of menus) menu.addEventListener('click', event => {
-      if (narrow.matches && event.target.closest('a')) menu.open = false;
-    });
   </script>
   <footer><a href="$if(home)$$else$../$endif$index.html">返回书目</a><a href="#reading">回到页首 ↑</a></footer>
 </body>
