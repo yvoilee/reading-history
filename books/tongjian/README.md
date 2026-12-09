@@ -160,3 +160,22 @@
 | 已成稿 | **[刘邦为什么为义帝发丧？](juan-009/feature-009-fasang.md)** 三老董公说项羽放杀其主。陈馀提出杀张耳为出兵条件。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
 | 已成稿 | **[彭城之战：刘邦为什么把儿女推下车？](juan-009/feature-009-pengcheng.md)** 五十六万人败于三万精兵，睢水为之不流。滕公三次把孩子载回车上。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
 | 已成稿 | **[张良为什么说「捐之此三人」？](juan-009/feature-009-juange.md)** 黥布、彭越、韩信。看随何请使九江。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
+
+## 卷十《汉纪二》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[井陉之战：韩信为什么背水列阵？](juan-010/feature-010-jingxing.md)** 李左车的计策没有被采用，韩信才敢进军。看拔帜换旗和「陷之死地而後生」。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[韩信为什么拜败将李左车为师？](juan-010/feature-010-lizuoch.md)** 井陉战后，韩信悬赏求得李左车，向他请教攻燕伐齐的办法。看「先声后实」。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[随何怎样说动九江王黥布背楚归汉？](juan-010/feature-010-suihe.md)** 随何指出黥布两次该出兵而未出兵，又比较楚汉形势，最后逼他杀了楚使者。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·黥布列传》](https://zh.wikisource.org/wiki/史記/卷091) |
+| 已成稿 | **[张良为什么反对立六国的后代？](juan-010/feature-010-jiezhu.md)** 郦食其劝刘邦复立六国之后，印已刻好。张良借箸，一条一条说出八件做不到的事。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
+| 已成稿 | **[荀悦为什么用「形」「势」「情」比较张良和郦食其？](juan-010/feature-010-xunyue.md)** 同样劝人立六国，陈胜听了有益，刘邦听了有害。看三组「同事而异」。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《汉纪·高祖皇帝纪卷第二》](https://zh.wikisource.org/wiki/前漢紀/高祖皇帝紀卷第二)；[《通鉴》卷十](https://zh.wikisource.org/wiki/資治通鑑/卷010) |
+| 已成稿 | **[陈平的反间计为什么能赶走范增？](juan-010/feature-010-fanjian.md)** 刘邦拿出四万斤黄金，不问收支。楚使受到冷遇，项羽开始怀疑范增。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·陈丞相世家》](https://zh.wikisource.org/wiki/史記/卷056)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[纪信诳楚：刘邦怎样从荥阳脱身？](juan-010/feature-010-jixin.md)** 纪信乘黄屋车出东门，说汉王投降，刘邦带几十名骑兵出西门。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[郦食其已经说降了齐国，韩信为什么还要渡河攻齐？](juan-010/feature-010-kuai-che.md)** 蒯彻问韩信：难道有诏书叫将军停止吗？齐国因此烹了郦食其。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[郦食其为什么说「民以食为天」？](juan-010/feature-010-minshi.md)** 楚军攻下荥阳却不守敖仓。郦食其劝刘邦回军夺取敖仓。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[项羽要烹太公，刘邦为什么说「分我一杯羹」？](juan-010/feature-010-taigong.md)** 刘邦说两人约为兄弟，我的父亲就是你的父亲。项伯劝项羽不要杀。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[潍水之战：龙且为什么看轻韩信？](juan-010/feature-010-weishui.md)** 龙且说韩信容易对付，不肯坚守。韩信用沙袋堵住潍水，半渡诱敌。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[韩信请求封「假齐王」，刘邦为什么改口？](juan-010/feature-010-qiwang.md)** 张良、陈平踩刘邦的脚，附耳劝他立韩信为王。刘邦接着骂：做就做真王。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[蒯彻劝韩信三分天下，韩信为什么不听？](juan-010/feature-010-sanfen.md)** 蒯彻举张耳、陈馀为例，说人心难测。韩信不忍背汉，又自以为功劳多。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[楚汉约定以鸿沟为界，和约为什么没有保住和平？](juan-010/feature-010-honggou.md)** 项羽归还太公、吕后，领兵东归。张良、陈平劝刘邦追击，不要养虎遗患。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
