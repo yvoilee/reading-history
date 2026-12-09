@@ -202,3 +202,24 @@
 | 已成稿 | **[叔孙通的朝仪为什么让刘邦说「知为皇帝之贵」？](juan-011/feature-011-shusuntong.md)** 群臣饮酒争功，拔剑击柱。叔孙通采古礼与秦仪制定朝仪，鲁地有两生不肯来。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
 | 已成稿 | **[白登之围：刘邦为什么不听刘敬的话？](juan-011/feature-011-baideng.md)** 十批使者说匈奴可击，刘敬说这是故意显示短处。刘邦被困七天，回来后封刘敬为侯。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
 | 已成稿 | **[萧何为什么在天下未定时修建未央宫？](juan-011/feature-011-weiyang.md)** 萧何说天子以四海为家，非壮丽无以重威。司马光说这是把宫室放在百姓的急难之前。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+
+## 卷十二《汉纪四》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[贯高为什么想杀刘邦，又为什么自杀？](juan-012/feature-012-guangao.md)** 刘邦在柏人因县名而没有留宿。贯高受尽拷打，坚持说赵王不知情，赵王获释后他自杀。 | [《通鉴》卷十二，高帝八年、九年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·张耳陈馀列传》](https://zh.wikisource.org/wiki/史記/卷089) |
+| 已成稿 | **[刘敬为什么提出与匈奴和亲？](juan-012/feature-012-heqin.md)** 冒顿不可以武力征服，也不可以仁义劝说。刘敬建议嫁公主、送厚礼，司马光批评他自相矛盾。 | [《通鉴》卷十二，高帝八年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
+| 已成稿 | **[陆贾出使南越：赵佗为什么肯对汉称臣？](juan-012/feature-012-lujia.md)** 赵佗伸开两腿接见陆贾。陆贾比较双方强弱，赵佗起身道歉，愿意称臣。 | [《通鉴》卷十二，高帝十一年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097)；[《史记·南越列传》](https://zh.wikisource.org/wiki/史記/卷113) |
+| 已成稿 | **[陆贾为什么说「马上得之，宁可以马上治之」？](juan-012/feature-012-mashang.md)** 刘邦不喜欢《诗》《书》。陆贾说文武并用才是长久的办法，写成《新语》十二篇。 | [《通鉴》卷十二，高帝十一年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[吕后怎样诱杀韩信，司马光为什么说韩信「亦有以取之」？](juan-012/feature-012-hanxin.md)** 萧何骗韩信入宫祝贺，吕后在钟室斩了他。司马光说韩信以市井之志利己，以君子之心望人。 | [《通鉴》卷十二，高帝十一年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[栾布哭祭彭越，为什么反而被拜为都尉？](juan-012/feature-012-pengyue.md)** 彭越被吕后诬告灭族。栾布说彭越在楚汉相争时偏向哪一边，哪一边就胜。 | [《通鉴》卷十二，高帝十年、十一年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·魏豹彭越列传》](https://zh.wikisource.org/wiki/史記/卷090)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
+| 已成稿 | **[黥布为什么反？薛公为什么断定他必出下计？](juan-012/feature-012-qingbu.md)** 韩信、彭越被杀，黥布自疑祸及自身。薛公说黥布只顾自身，不为百姓打算。 | [《通鉴》卷十二，高帝十一年、十二年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·黥布列传》](https://zh.wikisource.org/wiki/史記/卷091) |
+| 已成稿 | **[大风歌：刘邦为什么在沛县「慷慨伤怀」？](juan-012/feature-012-dafeng.md)** 刘邦在沛宫与故人饮酒，起身歌舞而泣，免除沛县百姓世代的赋税。 | [《通鉴》卷十二，高帝十二年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[萧何为什么为民请苑而下狱？](juan-012/feature-012-xiaohe.md)** 萧何请求让百姓耕种上林苑的空地，刘邦怀疑他收了商人的钱。王卫尉说这才是宰相的事。 | [《通鉴》卷十二，高帝十二年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·萧相国世家》](https://zh.wikisource.org/wiki/史記/卷053) |
+| 已成稿 | **[卢绾与刘邦同日而生，为什么背叛了刘邦？](juan-012/feature-012-luwan.md)** 臧衍对张胜说，陈豨灭了就要轮到燕国。卢绾因此暗中与陈豨、匈奴相通。 | [《通鉴》卷十二，高帝十二年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·韩信卢绾列传》](https://zh.wikisource.org/wiki/史記/卷093) |
+| 已成稿 | **[刘邦为什么拒绝治疗，说「命乃在天」？](juan-012/feature-012-bianque.md)** 医生说病可以治，刘邦问即使扁鹊又有什么用处。他向吕后交代萧何之后的几任人选。 | [《通鉴》卷十二，高帝十二年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[惠帝为什么说「此非人所为」，从此不理政事？](juan-012/feature-012-renzhi.md)** 吕后残害戚夫人，召惠帝观看。司马光说惠帝专注于小的仁爱，不懂得大的道义。 | [《通鉴》卷十二，惠帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
+| 已成稿 | **[曹参为什么一切遵照萧何的规矩，还天天饮酒？](juan-012/feature-012-caoshen.md)** 曹参问惠帝：陛下比得上高帝吗？我比得上萧何吗？百姓歌颂萧何制定法令，曹参遵守不失。 | [《通鉴》卷十二，惠帝二年、三年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·曹相国世家》](https://zh.wikisource.org/wiki/史記/卷054) |
+| 已成稿 | **[冒顿写信侮辱吕后，吕后为什么忍下了？](juan-012/feature-012-manshu.md)** 樊哙愿带十万军队横行匈奴，季布说樊哙应当斩首。吕后让张释谦逊地回信。 | [《通鉴》卷十二，惠帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
+| 已成稿 | **[周昌为什么敢说「期期不奉诏」？](juan-012/feature-012-zhouchang.md)** 周昌说话结巴，却在朝廷上力争不废太子。吕后跪谢，刘邦让他做赵王的相。 | [《通鉴》卷十二，高帝十年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096) |
+| 已成稿 | **[叔孙通说「人主无过举」，司马光为什么反对？](juan-012/feature-012-fudao.md)** 惠帝筑复道，叔孙通建议另建原庙。司马光说这是教君主文过饰非。 | [《通鉴》卷十二，惠帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
