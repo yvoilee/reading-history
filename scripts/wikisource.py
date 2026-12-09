@@ -16,7 +16,7 @@ import argparse
 import re
 import sys
 
-DIGITS = str.maketrans('〇一二三四五六七八九', '0123456789')
+DIGITS = str.maketrans('〇零一二三四五六七八九', '00123456789')
 NUMERALS = str.maketrans('0123456789', '〇一二三四五六七八九')
 TRANSLATION = '''<details class="translation">
 <summary aria-label="本段译文">译</summary>
@@ -40,7 +40,8 @@ def unmark(text):
 
 def year_heading(label, note):
     """顯王元年 + 癸丑，西元前三六八年 -> a heading anchored to the BC year."""
-    year = re.search(r'前([〇一二三四五六七八九\d]+)年?', note)
+    # 一九零年 writes the zero as 零; without it the anchor of 190 would read year-19.
+    year = re.search(r'前([〇零一二三四五六七八九\d]+)年?', note)
     if not year:
         raise SystemExit(f'No 西元前 year in heading: {label}')
     note = re.sub(r'(?<!西元)前', '西元前', unmark(note)).translate(NUMERALS)
@@ -50,8 +51,10 @@ def year_heading(label, note):
 
 
 def skeleton(wikitext, args):
-    body = wikitext.split('}}', 1)[1]
+    body = re.sub(r'^\{\{Textquality\|[^}]*\}\}\s*', '', wikitext).split('}}', 1)[1]
     body = re.split(r'^={1,2}\s*校[刊改]?記\s*={1,2}\s*$', body, flags=re.M)[0]
+    # A volume without collation notes ends in the navigation footer.
+    body = re.split(r'^\{\{footer\b', body, flags=re.M)[0]
     out = ['---', f'title: {args.title}', f'kicker: {args.kicker}', '---', '', '%%INTRO%%', '',
            '## 全卷原文 {#original}', '', '::: {lang="zh-Hant"}', '']
     paragraphs, notes, reign = [], [], None
@@ -68,8 +71,9 @@ def skeleton(wikitext, args):
     def start_reign(name):
         nonlocal reign
         # 赧王中 / 赧王下 and 秦昭襄王 / 昭襄王 all name one reign; keep the first form.
-        name = re.sub(r'[上中下]$', '', name)
-        if reign and (name.endswith(reign) or reign.endswith(name)):
+        name = re.sub(r'[上中下之]+$', '', name)
+        # A year heading may name 太祖高皇帝 as 高帝; the reign arguments give both one anchor.
+        if reign and (args.reign[name] == args.reign[reign] or name in reign or reign in name):
             return
         reign = name
         out.extend([f'### {name} {{#{args.reign[name]}}}', ''])
@@ -77,7 +81,8 @@ def skeleton(wikitext, args):
     def year_heading_line(label, note_text):
         # Some headings read 王四十年, having lost the ruler's name; borrow the reigning one.
         ruler, year = YEAR_IN_LABEL.match(label).groups()
-        start_reign(ruler if ruler != '王' or not reign else reign)
+        # 文帝前二年 / 文帝後元年 name one reign; the 前 and 後 belong to the year.
+        start_reign(re.sub(r'[前後]$', '', ruler) if ruler != '王' or not reign else reign)
         if ruler == '王' and reign:
             label = reign + year
         out.extend([year_heading(label, note_text), ''])
@@ -85,6 +90,8 @@ def skeleton(wikitext, args):
     for line in body.split('\n'):
         line = line.strip()
         if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line):
+            continue
+        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]', line):
             continue
         if line.startswith("'''起"):
             paragraph(re.sub(r"^'''(.*)'''$", r'**\1**', line))
