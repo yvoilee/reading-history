@@ -142,3 +142,21 @@
 | 已成稿 | **[望夷宫之变：赵高怎样逼死二世，又怎样死在子婴手里？](juan-008/feature-008-wangyi.md)** 二世求为一郡之王而不可得。子婴称病不出，等赵高自己前来。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·秦始皇本纪》](https://zh.wikisource.org/wiki/史記/卷006) |
 | 已成稿 | **[楚怀王为什么派刘邦而不是项羽西进？](juan-008/feature-008-huaiwang.md)** 老将们说项羽所过无不残灭，只有刘邦是宽大长者。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
 
+## 卷九《汉纪一》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[约法三章：刘邦为什么能赢得关中民心？](juan-009/feature-009-yuefa.md)** 樊哙、张良劝刘邦不要留在秦宫。约法三章之后，秦民唯恐他不做秦王。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[萧何为什么先去收秦国的图籍？](juan-009/feature-009-tuji.md)** 众将争分金帛，萧何收的是图籍。后来守关中、转漕给军的也是他。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·萧相国世家》](https://zh.wikisource.org/wiki/史記/卷053) |
+| 已成稿 | **[新安：项羽为什么坑杀秦国的降卒？](juan-009/feature-009-xinan.md)** 降卒担心父母妻子被诛，项羽担心他们到关中不听从。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[鸿门宴：项羽为什么没有杀刘邦？](juan-009/feature-009-hongmen.md)** 范增举玦三次，项庄舞剑，樊哙闯帐。刘邦不辞而别，回军就杀了曹无伤。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[项伯为什么在鸿门宴上保护刘邦？](juan-009/feature-009-xiangbo.md)** 他与张良有旧，又与刘邦约为婚姻。看夜访张良和席上舞剑。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[项羽为什么把刘邦封到汉中？](juan-009/feature-009-fenfeng.md)** 「巴、蜀亦關中地也」。关中分为三份，封给秦的降将，阻塞刘邦东出的路。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[项羽为什么尊怀王为义帝，又把他迁走、杀死？](juan-009/feature-009-yidi.md)** 怀王说「如約」，项羽说他没有功劳。看迁徙与江中之杀。 | [《通鉴》卷九，太祖高皇帝元年、二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[刘邦为什么忍下汉中，又烧绝栈道？](juan-009/feature-009-hanzhong.md)** 萧何说「不猶愈於死乎」。张良劝烧栈道，向项羽表示没有东意。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[萧何为什么去追韩信？](juan-009/feature-009-hanxin.md)** 逃走的将领很多，萧何只追韩信，说他「國士無雙」。看拜将的礼仪。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[韩信为什么说项羽只有「匹夫之勇」「妇人之仁」？](juan-009/feature-009-duice.md)** 韩信曾侍奉项羽。看他对项羽为人的判断和「三秦可傳檄而定」。 | [《通鉴》卷九，太祖高皇帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[陈平为什么背着「盗嫂受金」的传言归汉？](juan-009/feature-009-chenping.md)** 魏无知说「能」与「行」是两回事。看陈平自己的回答。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·陈丞相世家》](https://zh.wikisource.org/wiki/史記/卷056) |
+| 已成稿 | **[刘邦为什么为义帝发丧？](juan-009/feature-009-fasang.md)** 三老董公说项羽放杀其主。陈馀提出杀张耳为出兵条件。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[彭城之战：刘邦为什么把儿女推下车？](juan-009/feature-009-pengcheng.md)** 五十六万人败于三万精兵，睢水为之不流。滕公三次把孩子载回车上。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[张良为什么说「捐之此三人」？](juan-009/feature-009-juange.md)** 黥布、彭越、韩信。看随何请使九江。 | [《通鉴》卷九，太祖高皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷009)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
