@@ -242,3 +242,22 @@
 | 已成稿 | **[贾谊为什么说「积贮者，天下之大命」？](juan-013/feature-013-jiayi.md)** 背弃农业的人多，奢侈的风俗日长。文帝因此下诏开辟籍田。 | [《通鉴》卷十三，文帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
 | 已成稿 | **[赵佗为什么第二次放弃帝号？](juan-013/feature-013-zhaotuo.md)** 文帝为赵佗修治祖坟、厚待他的兄弟，又派陆贾出使。赵佗说「不敢為帝矣」。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·南越列传》](https://zh.wikisource.org/wiki/史記/卷113)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
 | 已成稿 | **[窦皇后的弟弟窦广国是怎样与姐姐相认的？](juan-013/feature-013-dou.md)** 窦广国小时候被卖，上书自陈。周勃、灌婴为窦氏兄弟选择师傅宾客。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·外戚世家》](https://zh.wikisource.org/wiki/史記/卷049) |
+
+## 卷十四《汉纪六》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[周勃为什么说「安知狱吏之贵」？](juan-014/feature-014-zhoubo.md)** 周勃回到封国后被人告发谋反，下狱。狱吏教他请公主作证，薄太后向文帝说明他没有谋反。 | [《通鉴》卷十四，文帝前四年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·绛侯周勃世家》](https://zh.wikisource.org/wiki/史記/卷057) |
+| 已成稿 | **[淮南王刘长为什么椎杀审食其？](juan-014/feature-014-shenshiqi.md)** 刘长的母亲因审食其没有力争而死。文帝感伤他为母亲报仇，赦免了他。 | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118) |
+| 已成稿 | **[淮南王刘长为什么绝食而死？民间为什么唱「一尺布」？](juan-014/feature-014-huainan.md)** 刘长谋反被流放蜀郡，在途中绝食而死。文帝哭得很悲伤。 | [《通鉴》卷十四，文帝前六年、八年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118) |
+| 已成稿 | **[有人惊了文帝的马，张释之为什么只判罚金？](juan-014/feature-014-jingma.md)** 张释之说廷尉是天下的天平，一旦倾斜，天下用法都随之轻重。 | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
+| 已成稿 | **[有人偷了高庙的玉环，张释之为什么不肯判灭族？](juan-014/feature-014-yuhuan.md)** 文帝想灭他的族，张释之问：如果有人挖了长陵的一捧土，该怎样加重处罚？ | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
+| 已成稿 | **[张释之为什么劝文帝不要提拔能言善辩的啬夫？](juan-014/feature-014-sefu.md)** 绛侯、东阳侯是长者，说话都说不出口。张释之担心天下人争相学口辩。 | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
+| 已成稿 | **[文帝为什么允许百姓自己铸钱？](juan-014/feature-014-zhuqian.md)** 贾谊说不如把铜收归朝廷，贾山说富贵是君主的权柄。邓通、吴王的钱遍布天下。 | [《通鉴》卷十四，文帝前五年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)；[《汉书·贾邹枚路传》](https://zh.wikisource.org/wiki/漢書/卷051) |
+| 已成稿 | **[中行说为什么投降匈奴，又怎样替匈奴对付汉朝？](juan-014/feature-014-zhonghangshuo.md)** 中行说被迫出使，说「必我也，為漢患者」。他教匈奴疏记人畜，驳斥汉使。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110) |
+| 已成稿 | **[匈奴单于为什么给文帝写信，文帝又怎样回信？](juan-014/feature-014-hexinshu.md)** 单于夸耀灭东胡、月氏的武功，提出恢复和亲。文帝要求单于明告官吏，不负约。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110) |
+| 已成稿 | **[贾谊为什么主张「众建诸侯而少其力」？](juan-014/feature-014-zhian-zhuhou.md)** 亲弟弟谋反，吴王被告发。贾谊建议把大国分为若干国，让诸侯王的子孙各继承一份。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
+| 已成稿 | **[贾谊为什么说天下的形势「方倒悬」？](juan-014/feature-014-zhian-xiongnu.md)** 天子是头，蛮夷是脚，如今汉朝每年向匈奴奉送金絮。贾谊说这是「可為流涕」的事。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
+| 已成稿 | **[贾谊为什么说礼的作用「难知」，又为什么主张优待大臣？](juan-014/feature-014-zhian-li.md)** 礼在事前禁止，法在事后禁止。大臣有罪可以赐死，不可加以戮辱。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048) |
+| 已成稿 | **[薄昭杀了汉使者，文帝为什么让群臣穿着丧服去哭他？](juan-014/feature-014-baozhao.md)** 文帝不忍诛杀薄昭，又不愿违背法令。司马光认为应当在一开始就谨慎。 | [《通鉴》卷十四，文帝前十年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉纪·孝文皇帝纪下》](https://zh.wikisource.org/wiki/前漢紀/孝文皇帝紀下卷第八) |
+| 已成稿 | **[季布为什么说「陛下以一人之誉而召臣」？](juan-014/feature-014-jibu.md)** 季布被召到长安又被打发回去。他说天下有识之士会由此窥探文帝的深浅。 | [《通鉴》卷十四，文帝前四年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
