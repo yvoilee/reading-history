@@ -8,6 +8,7 @@
 - 底本取自维基文库的固定修订版。卷一至卷七都带条号和校刊记。卷三至卷七已与胡三省音注本、中华书局本逐字比对，改正 55 处，其中 2 处核对过宋刻本书影，其余 53 处尚待核对，清单见[复核单](../../reviews/crosscheck-003-007.md)。
 - 卷八至卷十五在维基文库是没有校刊记的原始文本。这八卷已与胡三省音注本、中华书局本逐字比对，写有 176 条校刊记：170 处读法改正，6 处底本缺字的处理。另有 52 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本。全部尚待核对宋刻本书影，清单见[复核单](../../reviews/crosscheck-008-015.md)。
 - 卷十六至卷十八在维基文库同样是没有校刊记的原始文本，已与胡三省音注本、中华书局本逐字比对，写有 31 条校刊记，都是读法改正。另有 8 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本。31 处读法改正中有 1 处核对过宋刻本书影，其余尚待核对，清单见[复核单](../../reviews/crosscheck-016-018.md)。
+- 卷十九至卷二十六在维基文库同样是没有校刊记的原始文本，已与胡三省音注本、中华书局本逐字比对，写有 78 条校刊记：52 处读法改正，12 处补入底本脱字，10 处删去底本衍文，4 处字序颠倒。另有 25 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本。全部尚待核对宋刻本书影，清单见[复核单](../../reviews/crosscheck-019-026.md)。
 - 异文以宋绍兴刻本（中国国家图书馆藏）的书影为裁决依据，参照胡三省音注本和中华书局本的电子文本。
 
 ## 已知的版本差异
@@ -348,3 +349,198 @@
 | 已成稿 | **[张骞为什么出使月氏？](juan-018/feature-018-zhangqian.md)** 月氏怨恨匈奴，无人与之共击匈奴。张骞应募出使，十三年后只有两人回来。 | [《通鉴》卷十八，元朔三年](https://zh.wikisource.org/wiki/資治通鑑/卷018)；[《史记·大宛列传》](https://zh.wikisource.org/wiki/史記/卷123) |
 | 已成稿 | **[张汤为什么「文深小苛」？](juan-018/feature-018-zhangtang.md)** 张汤与赵禹定法令，务在深文。汲黯说天下人将重足而立，侧目而视。 | [《通鉴》卷十八，元光五年、元朔三年](https://zh.wikisource.org/wiki/資治通鑑/卷018)；[《史记·酷吏列传》](https://zh.wikisource.org/wiki/史記/卷122)；[《汉书·张汤传》](https://zh.wikisource.org/wiki/漢書/卷059)；[《汉书·公孙弘卜式儿宽传》](https://zh.wikisource.org/wiki/漢書/卷058)；[《史记·汲郑列传》](https://zh.wikisource.org/wiki/史記/卷120) |
 | 已成稿 | **[徐乐为什么说「天下之患在於土崩不在瓦解」？](juan-018/feature-018-tukeng.md)** 陈涉起于穷巷而天下从风，这叫土崩。七国起兵而无人响应，这叫瓦解。 | [《通鉴》卷十八，元朔元年](https://zh.wikisource.org/wiki/資治通鑑/卷018)；[《汉书·严朱吾丘主父徐严终王贾传》](https://zh.wikisource.org/wiki/漢書/卷064上)；[《汉纪·孝武皇帝纪二》](https://zh.wikisource.org/wiki/前漢紀/孝武皇帝紀二卷第十一) |
+
+## 卷十九《汉纪十一》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[公孙弘为什么建议禁止百姓携带弓弩？](juan-019/feature-019-gongnu.md)** 十个贼人张满弓弩，一百名官吏不敢上前。吾丘寿王说禁令夺走了百姓自救的手段。 | [《通鉴》卷十九，元朔五年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《汉书·严朱吾丘主父徐严终王贾传》](https://zh.wikisource.org/wiki/漢書/卷064上) |
+| 已成稿 | **[公孙弘为什么推荐董仲舒做胶西国相？](juan-019/feature-019-jiaoxi.md)** 公孙弘外表宽厚而内心深沉。他嫉妒董仲舒，把董仲舒派到杀害过许多二千石官员的胶西王那里。 | [《通鉴》卷十九，元朔五年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·儒林列传》](https://zh.wikisource.org/wiki/史記/卷121)；[《汉书·董仲舒传》](https://zh.wikisource.org/wiki/漢書/卷056) |
+| 已成稿 | **[卫青为什么坚决推辞给三个儿子封侯？](juan-019/feature-019-sanzi.md)** 卫青夜围右贤王，三个儿子被封为列侯。他说儿子还在襁褓之中，没有任何功劳。 | [《通鉴》卷十九，元朔五年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·卫将军骠骑列传》](https://zh.wikisource.org/wiki/史記/卷111) |
+| 已成稿 | **[汲黯为什么与大将军行平等的礼节？](juan-019/feature-019-yike.md)** 群臣都谦卑地侍奉卫青，只有汲黯不拜。皇帝不戴帽子就不接见汲黯。 | [《通鉴》卷十九，元朔五年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·汲郑列传》](https://zh.wikisource.org/wiki/史記/卷120)；[《汉书·汲黯传》](https://zh.wikisource.org/wiki/漢書/卷050) |
+| 已成稿 | **[朝廷为什么为博士官设置弟子？](juan-019/feature-019-dizi.md)** 皇帝痛心礼乐败坏。公孙弘等请求为博士官设置弟子五十人，通晓经术的官吏补任要职。 | [《通鉴》卷十九，元朔五年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·儒林列传》](https://zh.wikisource.org/wiki/史記/卷121)；[《汉书·儒林传》](https://zh.wikisource.org/wiki/漢書/卷088) |
+| 已成稿 | **[卫青为什么不斩苏建？](juan-019/feature-019-xiao-di.md)** 苏建丧失全部军队，自己回来。周霸主张斩首立威，卫青说不敢在境外擅自诛杀。 | [《通鉴》卷十九，元朔六年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·卫将军骠骑列传》](https://zh.wikisource.org/wiki/史記/卷111) |
+| 已成稿 | **[伍被为什么说淮南王听的是亡国之言？](juan-019/feature-019-wubei.md)** 伍被说宫中将长满荆棘。他用吴楚七国的失败劝淮南王，淮南王不听。 | [《通鉴》卷十九，元狩元年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118) |
+| 已成稿 | **[张汤为什么坚持诛杀庄助？](juan-019/feature-019-zhuangzhu.md)** 庄助是出入宫禁的心腹之臣，却与淮南王私下结交。张汤说不诛杀，以后就无法治理。 | [《通鉴》卷十九，元狩元年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118)；[《汉书·严朱吾丘主父徐严终王贾传》](https://zh.wikisource.org/wiki/漢書/卷064上) |
+| 已成稿 | **[张骞为什么建议派使者寻找身毒国？](juan-019/feature-019-shendu.md)** 张骞在大夏见到邛竹杖、蜀布，推断身毒离蜀地不远。四路使者都被阻隔，没能通过。 | [《通鉴》卷十九，元狩元年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·大宛列传》](https://zh.wikisource.org/wiki/史記/卷123)；[《汉书·张骞传》](https://zh.wikisource.org/wiki/漢書/卷061) |
+| 已成稿 | **[李广被围时为什么先让儿子冲阵？](juan-019/feature-019-liuguang.md)** 四万匈奴骑兵包围李广的四千骑兵。李敢冲阵回来，说匈奴容易对付，军心才安定。 | [《通鉴》卷十九，元狩二年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·李将军列传》](https://zh.wikisource.org/wiki/史記/卷109)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[汲黯为什么说「独斩臣黯，民乃肯出马」？](juan-019/feature-019-changan.md)** 皇帝要斩长安令，因为百姓不肯交出马匹。汲黯说这是让中原疲惫去侍奉夷狄。 | [《通鉴》卷十九，元狩二年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·汲郑列传》](https://zh.wikisource.org/wiki/史記/卷120) |
+| 已成稿 | **[金日磾为什么从养马人做到侍中？](juan-019/feature-019-jinmidi.md)** 几十个养马人牵马走过殿下，只有金日磾不敢偷看后宫。皇帝当天任命他为马监。 | [《通鉴》卷十九，元狩二年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《汉书·金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[卜式为什么愿意捐出家财资助边防？](juan-019/feature-019-bushi.md)** 卜式说贤能的人应当死在边塞上，有财产的人应当捐献出来。皇帝任命他为中郎，劝勉百姓。 | [《通鉴》卷十九，元狩四年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·公孙弘卜式儿宽传》](https://zh.wikisource.org/wiki/漢書/卷058) |
+| 已成稿 | **[李广为什么自刎？](juan-019/feature-019-ziwen.md)** 大将军调李广走东道，李广迷失道路。他说六十多岁了，不能再面对刀笔吏的审问。 | [《通鉴》卷十九，元狩四年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·李将军列传》](https://zh.wikisource.org/wiki/史記/卷109) |
+| 已成稿 | **[霍去病为什么说「匈奴未灭，无以家为」？](juan-019/feature-019-jia.md)** 天子替霍去病修建住宅。他不愿学古代的兵法，也不体恤士卒。 | [《通鉴》卷十九，元狩四年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·卫将军骠骑列传》](https://zh.wikisource.org/wiki/史記/卷111) |
+| 已成稿 | **[狄山为什么被派去守边？](juan-019/feature-019-dishan.md)** 狄山主张和亲，说张汤是狡诈的忠诚。皇帝一再追问，派他去守一个障，被匈奴杀死。 | [《通鉴》卷十九，元狩四年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·酷吏列传》](https://zh.wikisource.org/wiki/史記/卷122)；[《汉书·张汤传》](https://zh.wikisource.org/wiki/漢書/卷059) |
+| 已成稿 | **[朝廷为什么制造白鹿皮币？](juan-019/feature-019-pibi.md)** 官府费用空虚，大商人不帮助国家。朝廷用白鹿皮做成价值四十万的皮币，又铸三种白金。 | [《通鉴》卷十九，元狩四年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[少翁为什么被杀？](juan-019/feature-019-shaoweng.md)** 少翁把帛书让牛吞下，说牛腹中有奇物。天子认出自己的手迹，识破了伪造的书。 | [《通鉴》卷十九，元狩四年](https://zh.wikisource.org/wiki/資治通鑑/卷019)；[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028)；[《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) |
+
+## 卷二十《汉纪十二》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[汲黯为什么不愿做淮阳太守？](juan-020/feature-020-zhonglang.md)** 汲黯说自己常常生病，愿意做中郎。皇帝说只想借重他的威望，躺着治理淮阳就行了。 | [《通鉴》卷二十，元狩五年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·汲郑列传》](https://zh.wikisource.org/wiki/史記/卷120)；[《汉书·汲黯传》](https://zh.wikisource.org/wiki/漢書/卷050) |
+| 已成稿 | **[汲黯为什么向李息数说张汤？](juan-020/feature-020-zhi-zu.md)** 汲黯说张汤智谋足以拒绝劝谏，狡诈足以掩饰错误。他提醒李息，不早点说就要一起被处死。 | [《通鉴》卷二十，元狩五年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·汲郑列传》](https://zh.wikisource.org/wiki/史記/卷120)；[《汉书·汲黯传》](https://zh.wikisource.org/wiki/漢書/卷050) |
+| 已成稿 | **[义纵为什么被处死？](juan-020/feature-020-feige.md)** 义纵认为告缗会扰乱百姓，逮捕替杨可办事的人。皇帝认为他废弃诏令、阻碍政事。 | [《通鉴》卷二十，元狩六年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·酷吏列传》](https://zh.wikisource.org/wiki/史記/卷122)；[《汉书·酷吏传》](https://zh.wikisource.org/wiki/漢書/卷090) |
+| 已成稿 | **[霍去病为什么射杀李敢？](juan-020/feature-020-lu-chu.md)** 李敢打伤卫青，卫青隐瞒起来。霍去病在甘泉宫打猎时射死李敢，皇帝替他隐瞒。 | [《通鉴》卷二十，元狩六年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[霍去病怎样认回自己的父亲？](juan-020/feature-020-ren-fu.md)** 霍去病长大以后才知道父亲是霍仲孺。他路过河东时拜见父亲，又把弟弟霍光带到长安。 | [《通鉴》卷二十，元狩六年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《汉书·霍光传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[颜异为什么因「腹诽」被处死？](juan-020/feature-020-fufei.md)** 颜异说皮币与玉璧本末不相称。客人批评诏令，他没有回答，只是微微翻了翻嘴唇。 | [《通鉴》卷二十，元狩六年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[张汤为什么自杀？](juan-020/feature-020-mo-zu.md)** 张汤为鲁谒居按摩脚，被赵王告发。三位长史陷害他，他在遗书中说陷害自己的是三位长史。 | [《通鉴》卷二十，元鼎二年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·酷吏列传》](https://zh.wikisource.org/wiki/史記/卷122)；[《汉书·张汤传》](https://zh.wikisource.org/wiki/漢書/卷059) |
+| 已成稿 | **[朝廷为什么禁止郡国铸钱？](juan-020/feature-020-sanguan.md)** 盗铸金钱的人太多，官吏不能全部诛杀。朝廷专门命令上林三官铸钱，不是三官铸的钱不得流通。 | [《通鉴》卷二十，元鼎二年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[张骞为什么建议招乌孙东归？](juan-020/feature-020-zhaoyidong.md)** 张骞说用丰厚的礼物招乌孙东归，就是斩断匈奴的右臂。乌孙畏惧匈奴，不想迁移。 | [《通鉴》卷二十，元鼎二年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·大宛列传》](https://zh.wikisource.org/wiki/史記/卷123)；[《汉书·张骞传》](https://zh.wikisource.org/wiki/漢書/卷061) |
+| 已成稿 | **[西域为什么分南道和北道？](juan-020/feature-020-liangdao.md)** 西域共三十六国。从玉门关、阳关向西，沿着南山是南道，沿着北山是北道。 | [《通鉴》卷二十，元鼎二年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096上) |
+| 已成稿 | **[皇帝为什么在汾阴立后土祠？](juan-020/feature-020-houtu.md)** 皇帝说亲自祭祀了上帝，而后土却没有祭祀，礼制上不相称。河东郡守因来不及办理而自杀。 | [《通鉴》卷二十，元鼎四年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028)；[《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) |
+| 已成稿 | **[栾大为什么被封为五利将军？](juan-020/feature-020-luanda.md)** 栾大说黄金可以炼成，黄河的决口可以堵塞。他佩带六枚印信，尊贵震惊天下。 | [《通鉴》卷二十，元鼎四年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028)；[《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) |
+| 已成稿 | **[儿宽为什么得到百姓的爱戴？](juan-020/feature-020-erkuan.md)** 儿宽放宽刑罚，借钱借物给百姓，租税大多收不上来。百姓听说他要被免职，争着交租。 | [《通鉴》卷二十，元鼎四年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《汉书·公孙弘卜式儿宽传》](https://zh.wikisource.org/wiki/漢書/卷058) |
+| 已成稿 | **[吕嘉为什么不肯服从汉朝？](juan-020/feature-020-lvjia.md)** 吕嘉辅佐过三位王，得到民众的拥护超过了王。他多次称病，不接见汉朝的使者。 | [《通鉴》卷二十，元鼎五年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·南越列传》](https://zh.wikisource.org/wiki/史記/卷113)；[《汉书·两粤传》](https://zh.wikisource.org/wiki/漢書/卷095) |
+| 已成稿 | **[一百零六位列侯为什么被夺去爵位？](juan-020/feature-020-zhoujin.md)** 列侯都不请求从军攻打南越。祭祀宗庙时献来的酎金分量不足、成色不好，一百零六人被夺去爵位。 | [《通鉴》卷二十，元鼎五年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[栾大为什么被腰斩？](juan-020/feature-020-wuli.md)** 栾大不敢入海，却谎称见到了他的老师。皇帝派人查验，什么也没有见到。 | [《通鉴》卷二十，元鼎五年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028)；[《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) |
+| 已成稿 | **[皇帝为什么责备杨仆？](juan-020/feature-020-wuguo.md)** 皇帝逐条列举杨仆的五条过失，问他能不能率领部众弥补过失。杨仆愿意拼死赎罪。 | [《通鉴》卷二十，元鼎六年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《汉书·酷吏传》](https://zh.wikisource.org/wiki/漢書/卷090) |
+| 已成稿 | **[卜式为什么说「烹弘羊，天乃雨」？](juan-020/feature-020-peng-hongyang.md)** 桑弘羊推行平准法，贵时卖出，贱时买入。卜式说官府应当靠田租和赋税供给衣食。 | [《通鉴》卷二十，元封元年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[郭吉怎样告谕单于？](juan-020/feature-020-xunbian.md)** 郭吉说单于能战，天子亲自领兵在边境等待。单于大怒，扣留郭吉，把他迁到北海。 | [《通鉴》卷二十，元封元年](https://zh.wikisource.org/wiki/資治通鑑/卷020)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094上) |
+
+## 卷二十一《汉纪十三》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[皇帝为什么亲自到瓠子决口背柴？](juan-021/feature-021-huzi.md)** 黄河在瓠子决口二十多年没有堵塞。皇帝沉白马、玉璧于河，让群臣自将军以下背柴，终于填塞决口。 | [《通鉴》卷二十一，元封二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·河渠书》](https://zh.wikisource.org/wiki/史記/卷029)；[《汉书·沟洫志》](https://zh.wikisource.org/wiki/漢書/卷029) |
+| 已成稿 | **[卫满为什么能在朝鲜称王？](juan-021/feature-021-weiman.md)** 卫满聚集党徒一千多人，东出边塞，建都王险城。辽东太守与他约定，让他做汉朝的外臣。 | [《通鉴》卷二十一，元封二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·朝鲜列传》](https://zh.wikisource.org/wiki/史記/卷115)；[《汉书·两粤传》](https://zh.wikisource.org/wiki/漢書/卷095) |
+| 已成稿 | **[汉朝为什么设置益州郡？](juan-021/feature-021-yizhou.md)** 劳深、靡莫不肯听从汉朝，多次侵犯使者。汉朝灭了两国，兵临滇国，滇王举国投降。 | [《通鉴》卷二十一，元封二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·两粤传》](https://zh.wikisource.org/wiki/漢書/卷095) |
+| 已成稿 | **[杜周为什么被称为「内深次骨」？](juan-021/feature-021-duzhou.md)** 杜周外表宽厚，内心刻毒入骨。他做廷尉时，诏狱逮捕的人有六七万人。 | [《通鉴》卷二十一，元封二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·酷吏列传》](https://zh.wikisource.org/wiki/史記/卷122)；[《汉书·杜周传》](https://zh.wikisource.org/wiki/漢書/卷060) |
+| 已成稿 | **[卫山为什么被杀？](juan-021/feature-021-wei-shan.md)** 朝鲜太子带着兵器要渡浿水，使者让他不要拿兵器。太子疑心有诈，带人回去了。 | [《通鉴》卷二十一，元封三年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·朝鲜列传》](https://zh.wikisource.org/wiki/史記/卷115) |
+| 已成稿 | **[荀彘为什么被处死？](juan-021/feature-021-xunzhi.md)** 荀彘捉住楼船将军，合并了他的军队。朝鲜平定后，他因争功、违背计议被处死。 | [《通鉴》卷二十一，元封三年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·朝鲜列传》](https://zh.wikisource.org/wiki/史記/卷115)；[《汉书·两粤传》](https://zh.wikisource.org/wiki/漢書/卷095) |
+| 已成稿 | **[匈奴为什么假装答应和亲？](juan-021/feature-021-kong-dai.md)** 单于用好话欺骗使者王乌，说要把太子送到汉朝做人质，根本没有这个意思。 | [《通鉴》卷二十一，元封四年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094上) |
+| 已成稿 | **[皇帝为什么下诏求非常之人？](juan-021/feature-021-feichang.md)** 皇帝说非常之功必须依靠非常之人。这一年，朝廷设置十三州刺史。 | [《通鉴》卷二十一，元封五年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·武帝纪》](https://zh.wikisource.org/wiki/漢書/卷006) |
+| 已成稿 | **[细君公主为什么嫁给岑娶？](juan-021/feature-021-xijun.md)** 乌孙王昆莫年老，想让孙子岑娶娶公主。天子答复说，依从乌孙的习俗。 | [《通鉴》卷二十一，元封六年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096下) |
+| 已成稿 | **[汉朝为什么建造建章宫？](juan-021/feature-021-jianzhang.md)** 柏梁台发生火灾。越人勇之说越地的习俗是重建更大的房屋来制服火灾。 | [《通鉴》卷二十一，太初元年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028)；[《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) |
+| 已成稿 | **[李广利为什么被称为贰师将军？](juan-021/feature-021-ershi.md)** 大宛把良马藏在贰师城，不肯给汉朝。李广利约定到贰师城取得良马，所以称为贰师将军。 | [《通鉴》卷二十一，太初元年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·大宛列传》](https://zh.wikisource.org/wiki/史記/卷123)；[《汉书·张骞传》](https://zh.wikisource.org/wiki/漢書/卷061) |
+| 已成稿 | **[司马光为什么批评武帝封李广利？](juan-021/feature-021-guang-ping.md)** 司马光说武帝只看到封国，没有看到设置将领。不选择贤能就授予兵权，不如没有功劳就封侯。 | [《通鉴》卷二十一，太初元年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·大宛列传》](https://zh.wikisource.org/wiki/史記/卷123) |
+| 已成稿 | **[赵破奴的军队为什么全军覆没？](juan-021/feature-021-jun-mo.md)** 赵破奴夜里出营找水，被匈奴活捉。军吏怕丢失将领被杀，没有人退回。 | [《通鉴》卷二十一，太初二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094上) |
+| 已成稿 | **[高祖的封爵之誓为什么落空？](juan-021/feature-021-fengjue.md)** 高祖封功臣一百四十三人为侯。到武帝时，现存的侯只有四人。 | [《通鉴》卷二十一，太初三年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·高惠高后文功臣表》](https://zh.wikisource.org/wiki/漢書/卷016) |
+| 已成稿 | **[苏武为什么自杀？](juan-021/feature-021-suwu.md)** 虞常谋劫单于的母亲，牵连副使张胜。苏武说受到侮辱才死，更加对不起国家。 | [《通鉴》卷二十一，天漢元年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[苏武为什么在北海吃雪和毡毛？](juan-021/feature-021-nie-xue.md)** 苏武不肯投降，被囚禁在大窖里。他嚼雪与毡毛一起吞下，几天不死。 | [《通鉴》卷二十一，天漢元年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[李陵为什么请战？](juan-021/feature-021-shaodazhong.md)** 皇帝想让李陵为贰师将军运送辎重。李陵愿意以五千步兵以少击众。 | [《通鉴》卷二十一，天漢二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[李陵军为什么战败？](juan-021/feature-021-wushi-wan.md)** 军候管敢投降匈奴，说出李陵军箭快用完了。一天五十万支箭用尽，李陵投降。 | [《通鉴》卷二十一，天漢二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[皇帝为什么制定《沈命法》？](juan-021/feature-021-chenming.md)** 东方盗贼兴起，绣衣使者围剿不能根除。新法规定群盗没有发觉的，主管官吏都处死。 | [《通鉴》卷二十一，天漢二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《史记·酷吏列传》](https://zh.wikisource.org/wiki/史記/卷122)；[《汉书·酷吏传》](https://zh.wikisource.org/wiki/漢書/卷090) |
+| 已成稿 | **[司马迁为什么受腐刑？](juan-021/feature-021-fuxing.md)** 司马迁为李陵辩护，说李陵不死是想找机会报答汉朝。皇帝认为他诬蔑欺骗。 | [《通鉴》卷二十一，天漢二年](https://zh.wikisource.org/wiki/資治通鑑/卷021)；[《汉书·司马迁传》](https://zh.wikisource.org/wiki/漢書/卷062)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+
+## 卷二十二《汉纪十四》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[李陵的家族为什么被灭？](juan-022/feature-022-zu-lingjia.md)** 公孙敖谎称李陵教单于用兵。皇帝灭了李陵的家族，后来才知道那是李绪。 | [《通鉴》卷二十二，天漢四年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[江充为什么得到皇帝的信任？](juan-022/feature-022-jiangchong.md)** 太子的家使在驰道中行驶，江充把他交付官吏。皇帝说做臣子的应当这样。 | [《通鉴》卷二十二，太始三年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·蒯伍江息夫胡传》](https://zh.wikisource.org/wiki/漢書/卷045) |
+| 已成稿 | **[皇帝为什么把钩弋宫的门命名为尧母门？](juan-022/feature-022-yaomu.md)** 钩弋夫人怀孕十四个月才生下皇子。司马光说这个命名让奸人猜到了皇帝的心意。 | [《通鉴》卷二十二，太始三年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[公孙贺为什么被灭族？](juan-022/feature-022-gongsunhe.md)** 公孙贺请求追捕朱安世来赎儿子的罪。朱安世从狱中上书，告发公孙敬声用巫蛊诅咒皇帝。 | [《通鉴》卷二十二，征和元年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·公孙刘田王杨蔡陈郑传》](https://zh.wikisource.org/wiki/漢書/卷066) |
+| 已成稿 | **[江充为什么说宫中有蛊气？](juan-022/feature-022-gu-qi.md)** 皇帝梦见木人要打他，江充说疾病是巫蛊作祟。他挖到太子宫，说挖到的木人尤其多。 | [《通鉴》卷二十二，征和二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[太子为什么假托符节逮捕江充？](juan-022/feature-022-jiao-jie.md)** 石德提醒太子想想秦朝扶苏的事。太子派门客假扮使者，逮捕并斩了江充。 | [《通鉴》卷二十二，征和二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[壶关三老为什么说太子是「子盗父兵」？](juan-022/feature-022-zi-dao.md)** 三老上书说太子含冤无处申诉，杀江充只是为了解救危难。皇帝有所感悟，但没有公开赦免。 | [《通鉴》卷二十二，征和二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[任安为什么被腰斩？](juan-022/feature-022-renan.md)** 太子把符节交给任安，任安关闭营门不出。皇帝认为他想坐观成败，怀有二心。 | [《通鉴》卷二十二，征和二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《史记·田叔列传》](https://zh.wikisource.org/wiki/史記/卷104)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[田千秋为什么为太子申冤？](juan-022/feature-022-tianqianqiu.md)** 田千秋说儿子玩弄父亲的兵器，罪应当受笞刑。皇帝大受感悟，任命他为大鸿胪。 | [《通鉴》卷二十二，征和三年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·公孙刘田王杨蔡陈郑传》](https://zh.wikisource.org/wiki/漢書/卷066) |
+| 已成稿 | **[李广利为什么投降匈奴？](juan-022/feature-022-ershi-jiang.md)** 丞相刘屈氂因谋立昌邑王被杀，李广利的妻子儿女也被逮捕。他想深入立功，兵败投降。 | [《通鉴》卷二十二，征和三年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·公孙刘田王杨蔡陈郑传》](https://zh.wikisource.org/wiki/漢書/卷066)；[《汉书·张骞传》](https://zh.wikisource.org/wiki/漢書/卷061) |
+| 已成稿 | **[马何罗为什么谋反？](juan-022/feature-022-maheluo.md)** 马何罗兄弟怕被江充的案子牵连。金日磾察觉他们的动向，在殿上抱住了马何罗。 | [《通鉴》卷二十二，後元元年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[皇帝为什么赐死钩弋夫人？](juan-022/feature-022-mu-zhuang.md)** 皇帝说国家混乱是由于君主年少、母亲强壮。他先赐画周公负成王图给霍光。 | [《通鉴》卷二十二，後元元年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《史记·外戚世家》](https://zh.wikisource.org/wiki/史記/卷049) |
+| 已成稿 | **[霍光为什么受遗诏辅政？](juan-022/feature-022-huoguang.md)** 皇帝认为霍光忠厚，可以担当大事。霍光出入宫禁二十多年，不曾有过错。 | [《通鉴》卷二十二，後元元年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[金日磾为什么杀自己的儿子？](juan-022/feature-022-nong-er.md)** 金日磾的儿子做皇帝的弄儿，长大后与宫人嬉戏。金日磾厌恶他淫乱，杀了他。 | [《通鉴》卷二十二，後元二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[班固为什么称赞武帝？](juan-022/feature-022-bangu.md)** 班固说武帝罢黜百家，表彰六经，有三代的风范。如果保持恭俭，连《诗》《书》所称道的也比不上。 | [《通鉴》卷二十二，後元二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·武帝纪》](https://zh.wikisource.org/wiki/漢書/卷006) |
+| 已成稿 | **[司马光为什么说武帝「有亡秦之失而免亡秦之祸」？](juan-022/feature-022-wangqin.md)** 司马光说武帝与秦始皇不同的地方没有多少。他能避免亡秦之祸，是因为晚年改过，托付得人。 | [《通鉴》卷二十二，後元二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《资治通鉴》卷二十二](https://zh.wikisource.org/wiki/資治通鑑/卷022) |
+| 已成稿 | **[霍光为什么尊重掌管符玺的郎官？](juan-022/feature-022-xi-bu-ke-de.md)** 殿中夜里惊乱，霍光想收取玺。郎官按剑说，臣的头可以得到，玺不可得到。 | [《通鉴》卷二十二，後元二年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[皇帝为什么建造思子宫？](juan-022/feature-022-sizigong.md)** 太子在湖县自缢。皇帝怜悯太子无辜，建造思子宫和归来望思之台。 | [《通鉴》卷二十二，征和三年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[赵过为什么推行代田法？](juan-022/feature-022-daitian.md)** 朝廷封田千秋为富民侯，任赵过为搜粟都尉。代田法用力少而收获粮食多。 | [《通鉴》卷二十二，征和四年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[燕王刘旦为什么不得立？](juan-022/feature-022-yanwang.md)** 燕王刘旦请求入宫宿卫，皇帝发怒。他和广陵王刘胥都举止没有法度。 | [《通鉴》卷二十二，後元元年](https://zh.wikisource.org/wiki/資治通鑑/卷022)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+
+## 卷二十三《汉纪十五》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[燕王刘旦为什么谋反？](juan-023/feature-023-yanwang-dan.md)** 刘旦说玺书封口很小，京师恐怕有变故。他与刘泽等结谋，伪造文书，说少帝不是武帝的儿子。 | [《通鉴》卷二十三，始元元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[隽不疑的母亲为什么问有没有平反？](juan-023/feature-023-pingfan.md)** 隽不疑巡行属县回来，母亲总是问有没有平反、救活了多少人。所以隽不疑做官严厉而不残酷。 | [《通鉴》卷二十三，始元元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·隽疏于薛平彭传》](https://zh.wikisource.org/wiki/漢書/卷071) |
+| 已成稿 | **[金日磾为什么临终才接受封爵？](juan-023/feature-023-bushou-feng.md)** 武帝遗诏封金日磾为秺侯，他以皇帝年少为由不接受。病重时才躺着接受印绶。 | [《通鉴》卷二十三，始元元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[匈奴为什么开始衰落？](juan-023/feature-023-xiongnu-shuai.md)** 单于遗命立弟弟右谷蠡王，卫律等却改立幼子。左贤王、右谷蠡王不再到龙城聚会。 | [《通鉴》卷二十三，始元二年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094上) |
+| 已成稿 | **[上官安为什么把女儿送入宫中？](juan-023/feature-023-liehou-shangzhu.md)** 霍光认为上官安的女儿年纪还小，不肯送入宫中。上官安通过丁外人说服长公主。 | [《通鉴》卷二十三，始元三年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[隽不疑为什么收捕自称卫太子的人？](juan-023/feature-023-ci-zui-ren.md)** 一个男子到北阙自称是卫太子，公卿不敢说话。隽不疑引用《春秋》，说他是罪人。 | [《通鉴》卷二十三，始元五年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·隽疏于薛平彭传》](https://zh.wikisource.org/wiki/漢書/卷071) |
+| 已成稿 | **[盐铁之议为什么兴起？](juan-023/feature-023-yantie.md)** 贤良、文学请求撤销盐、铁、酒榷、均输官。桑弘羊说这是国家的大业，不可以废除。 | [《通鉴》卷二十三，始元六年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[李陵为什么劝不动苏武？](juan-023/feature-023-zhaolu.md)** 李陵说人生像早晨的露水，苏武的亲人大多不在了。苏武说大王一定要我投降，就让我死在你面前。 | [《通鉴》卷二十三，始元六年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[常惠怎样让苏武回国？](juan-023/feature-023-yan-zu.md)** 匈奴谎称苏武已死。常惠教使者说天子射得一只系着帛书的大雁，单于只好承认苏武还在。 | [《通鉴》卷二十三，始元六年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[苏武回国后为什么被封为典属国？](juan-023/feature-023-shijiu-nian.md)** 苏武在匈奴十九年，回来时须发全白。朝廷任命他为典属国，李陵摆酒与他诀别。 | [《通鉴》卷二十三，始元六年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[李陵为什么不肯回汉朝？](juan-023/feature-023-zai-ru.md)** 霍光派任立政等到匈奴招李陵。李陵说回去容易，大丈夫不能再次受辱。 | [《通鉴》卷二十三，始元六年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[昭帝为什么识破燕王的奏书？](juan-023/feature-023-yanwang-hezhi.md)** 奏书告霍光调任校尉。十四岁的昭帝说，调校尉还不到十天，燕王怎么会知道。 | [《通鉴》卷二十三，元鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[上官桀为什么怨恨霍光？](juan-023/feature-023-dingwairen.md)** 霍光不肯为丁外人封侯，也不肯给他光禄大夫。上官桀、盖主、桑弘羊都与燕王通谋。 | [《通鉴》卷二十三，元鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[上官安为什么说「逐麋之狗，当顾菟邪」？](juan-023/feature-023-zhumi.md)** 有人问废黜皇帝后皇后怎么办。上官安说追逐麋鹿的狗，不会顾得上兔子。 | [《通鉴》卷二十三，元鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[燕王刘旦为什么自杀？](juan-023/feature-023-zi-jiao.md)** 上官桀等被诛，国相劝刘旦不要发兵。天子用玺书责备，刘旦用印绶自缢。 | [《通鉴》卷二十三，元鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[眭弘为什么被处死？](juan-023/feature-023-sui-hong.md)** 泰山大石自立，枯柳复生。眭弘说应当寻求贤人禅让帝位，因妖言惑众被处死。 | [《通鉴》卷二十三，元鳳三年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·眭两夏侯京翼李传》](https://zh.wikisource.org/wiki/漢書/卷075) |
+| 已成稿 | **[傅介子为什么刺杀楼兰王？](juan-023/feature-023-fu-jiezi.md)** 傅介子说楼兰、龟兹多次反复，应当惩戒。他用黄金锦帛引诱楼兰王，派壮士刺杀他。 | [《通鉴》卷二十三，元鳳四年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+| 已成稿 | **[司马光为什么批评傅介子？](juan-023/feature-023-daozei.md)** 司马光说楼兰王已经服罪，又接着诛杀他。用盗贼的计谋对付蛮夷，是可羞耻的。 | [《通鉴》卷二十三，元鳳四年](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《资治通鉴》卷二十三](https://zh.wikisource.org/wiki/資治通鑑/卷023)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+
+## 卷二十四《汉纪十六》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[霍光为什么迎立昌邑王？](juan-024/feature-024-guangling.md)** 昭帝驾崩，没有继承人。一位郎官说广陵王不可以继承宗庙，霍光当天派人迎接昌邑王。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[王吉为什么劝谏昌邑王？](juan-024/feature-024-wangji.md)** 王吉说大王不喜欢书术而喜欢安逸游荡。昌邑王下令赏赐他牛肉和酒，此后又放纵如故。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·王贡两龚鲍传》](https://zh.wikisource.org/wiki/漢書/卷072) |
+| 已成稿 | **[龚遂为什么哭泣着劝谏昌邑王？](juan-024/feature-024-gongsui.md)** 龚遂用膝盖行走，说为社稷的危险而痛心。他用胶西王宠信谀臣的事劝谏昌邑王。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·循吏传》](https://zh.wikisource.org/wiki/漢書/卷089) |
+| 已成稿 | **[昌邑王为什么不肯哭？](juan-024/feature-024-bu-ku.md)** 龚遂说奔丧的人望见国都就要哭。昌邑王说喉咙痛，又说城门与郭门一样。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·武五子传》](https://zh.wikisource.org/wiki/漢書/卷063) |
+| 已成稿 | **[昌邑王为什么被废？](juan-024/feature-024-dang-fei.md)** 群臣列举昌邑王二十七天里的上千件过失。霍光解下他的玺组，扶他下殿。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[田延年为什么建议废黜昌邑王？](juan-024/feature-024-yiyin.md)** 田延年举出伊尹废黜太甲的例子，说霍光也可以做汉朝的伊尹。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[夏侯胜为什么说天久阴不雨？](juan-024/feature-024-jiuyin.md)** 夏侯胜引用《鸿范传》，说天久阴不雨，臣下有谋害皇上的人。霍光因此敬重经术之士。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·眭两夏侯京翼李传》](https://zh.wikisource.org/wiki/漢書/卷075) |
+| 已成稿 | **[杨敞的夫人为什么劝丈夫答应？](juan-024/feature-024-xianshi-zhu.md)** 田延年告知丞相杨敞废立的计议，杨敞汗流浃背。他的夫人劝他赶快答应。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·公孙刘田王杨蔡陈郑传》](https://zh.wikisource.org/wiki/漢書/卷066) |
+| 已成稿 | **[霍光为什么说「宁负王，不敢负社稷」？](juan-024/feature-024-fu-sheji.md)** 昌邑王被废黜，霍光送他到昌邑邸。霍光说他宁愿辜负大王，不敢辜负社稷。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[昌邑王的臣子为什么被诛杀？](juan-024/feature-024-erbai.md)** 昌邑的群臣不检举昌邑王的罪过，二百多人被诛杀。王吉、龚遂得以减死罪。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[丙吉为什么保护皇曾孙？](juan-024/feature-024-huang-zengsun.md)** 武帝下令杀尽狱中的囚犯，丙吉关闭大门拒绝使者。他说皇曾孙在这里，不能进去。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·魏相丙吉传》](https://zh.wikisource.org/wiki/漢書/卷074) |
+| 已成稿 | **[丙吉为什么推荐皇曾孙？](juan-024/feature-024-tong-jingshu.md)** 丙吉上书说皇曾孙通晓经术，有美好的才能。霍光与群臣商议后，迎立他为皇帝。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·魏相丙吉传》](https://zh.wikisource.org/wiki/漢書/卷074) |
+| 已成稿 | **[宣帝为什么寻求微时的旧剑？](juan-024/feature-024-jiujian.md)** 公卿都想立霍光的女儿为皇后。宣帝下诏寻求微贱时的旧剑，大臣明白了他的用意。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[严延年为什么弹劾霍光？](juan-024/feature-024-yanyannian.md)** 严延年弹劾霍光擅自废立君主。奏章被搁置，但朝廷上下都敬畏他。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·酷吏传》](https://zh.wikisource.org/wiki/漢書/卷090) |
+| 已成稿 | **[夏侯胜为什么反对为武帝立庙乐？](juan-024/feature-024-miaoyue.md)** 夏侯胜说武帝多杀士众，竭尽百姓的财力。他和黄霸下狱，在狱中教黄霸《尚书》。 | [《通鉴》卷二十四，本始二年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·眭两夏侯京翼李传》](https://zh.wikisource.org/wiki/漢書/卷075) |
+| 已成稿 | **[田延年为什么自杀？](juan-024/feature-024-tianyannian.md)** 田延年谎报租车费用，盗取三千万钱。他不愿入狱受辱，听到鼓声就自刎了。 | [《通鉴》卷二十四，本始二年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·酷吏传》](https://zh.wikisource.org/wiki/漢書/卷090) |
+| 已成稿 | **[赵广汉为什么被称为「发奸擿伏如神」？](juan-024/feature-024-zhaoguanghan.md)** 赵广汉设置缿筒，让吏民互相告发。他善于用钩距的方法得知实情。 | [《通鉴》卷二十四，本始三年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
+| 已成稿 | **[魏相为什么建议取消副封？](juan-024/feature-024-fufeng.md)** 魏相说霍氏的权势太盛，应当削减。他建议取消副封，以防奏章被尚书扣压。 | [《通鉴》卷二十四，地節二年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·魏相丙吉传》](https://zh.wikisource.org/wiki/漢書/卷074) |
+| 已成稿 | **[霍显为什么毒杀许皇后？](juan-024/feature-024-huoxian.md)** 霍显想让小女儿做皇后，指使女医淳于衍在药中投入附子。霍光知道后不忍心揭发。 | [《通鉴》卷二十四，本始三年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[张安世为什么反对把女儿嫁给皇曾孙？](juan-024/feature-024-yu-nv.md)** 张贺想把孙女嫁给皇曾孙，张安世发怒反对。后来许广汉把女儿嫁给了他。 | [《通鉴》卷二十四，元平元年](https://zh.wikisource.org/wiki/資治通鑑/卷024)；[《汉书·张汤传》](https://zh.wikisource.org/wiki/漢書/卷059) |
+
+## 卷二十五《汉纪十七》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[霍显为什么想毒死太子？](juan-025/feature-025-du-taizi.md)** 皇帝立许皇后所生的儿子为太子。霍显愤怒得吐血，教皇后毒死太子，太子的保母总是先品尝。 | [《通鉴》卷二十五，地節三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097上) |
+| 已成稿 | **[丞相为什么可以退休？](juan-025/feature-025-zhishi.md)** 丞相韦贤因年老有病请求退休。皇帝赐给他黄金、安车，丞相退休从韦贤开始。 | [《通鉴》卷二十五，地節三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·韦贤传》](https://zh.wikisource.org/wiki/漢書/卷073) |
+| 已成稿 | **[疏广为什么反对许舜监护太子？](juan-025/feature-025-waijia.md)** 太子的外祖父想让弟弟监护太子的家事。疏广说太子的师友必须是天下的英俊。 | [《通鉴》卷二十五，地節三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·隽疏于薛平彭传》](https://zh.wikisource.org/wiki/漢書/卷071) |
+| 已成稿 | **[皇帝为什么剥夺霍氏的兵权？](juan-025/feature-025-yi-bing.md)** 皇帝把霍氏的女婿一个个调离京城，又收回他们的印绶。统领胡骑、越骑、羽林的人都换成许、史子弟。 | [《通鉴》卷二十五，地節三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[路温舒为什么上书请求放宽刑罚？](juan-025/feature-025-lunxianshu.md)** 路温舒说秦朝的十条过失还剩一条，就是治狱的官吏。他请求皇帝省察法制，放宽刑罚。 | [《通鉴》卷二十五，地節三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·贾邹枚路传》](https://zh.wikisource.org/wiki/漢書/卷051) |
+| 已成稿 | **[朝廷为什么设置廷尉平？](juan-025/feature-025-tingwei-ping.md)** 皇帝说廷尉史责任轻、俸禄薄，为他们设置四名廷尉平。郑昌主张不如删定律令。 | [《通鉴》卷二十五，地節三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·刑法志》](https://zh.wikisource.org/wiki/漢書/卷023) |
+| 已成稿 | **[霍氏为什么谋反？](juan-025/feature-025-buru-xian.md)** 霍氏眼看自己日益被削弱，又听说毒杀许皇后的事已经传开。霍山等说不如先动手。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[张敞为什么建议让霍氏三侯就第？](juan-025/feature-025-sanhou.md)** 张敞说应当由朝臣进言，请霍氏三侯回家。皇帝认为他的计策好，却没有召见他。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
+| 已成稿 | **[徐福为什么说「曲突徙薪」？](juan-025/feature-025-qutu.md)** 徐福多次上书说霍氏太盛，应当及时抑制。霍氏败亡后，有人替他讲了这个故事。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[班固为什么说霍光「不学无术」？](juan-025/feature-025-buxue.md)** 班固说霍光拥立昭帝、宣帝，连周公、伊尹也比不上。但他不学无术，死后三年宗族就被诛灭。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·霍光金日磾传》](https://zh.wikisource.org/wiki/漢書/卷068) |
+| 已成稿 | **[司马光为什么说霍光「久而不归，鲜不及矣」？](juan-025/feature-025-jiu-er-bu-gui.md)** 司马光说威福是君主的权柄，臣子掌握太久，很少有不遭祸的。他也批评宣帝刻薄寡恩。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《资治通鉴》卷二十五](https://zh.wikisource.org/wiki/資治通鑑/卷025) |
+| 已成稿 | **[龚遂为什么说治乱民如治乱绳？](juan-025/feature-025-luansheng.md)** 渤海郡盗贼并起。龚遂说治理乱民不可以急，请求不要用文法约束他。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·循吏传》](https://zh.wikisource.org/wiki/漢書/卷089) |
+| 已成稿 | **[龚遂为什么让百姓卖剑买牛？](juan-025/feature-025-maijian.md)** 齐地的习俗奢侈，不从事农耕。龚遂带头节俭，让百姓卖剑买牛，卖刀买牛犊。 | [《通鉴》卷二十五，地節四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·循吏传》](https://zh.wikisource.org/wiki/漢書/卷089) |
+| 已成稿 | **[疏广为什么不愿为子孙置办产业？](juan-025/feature-025-duocai.md)** 疏广、疏受叔侄同时退休。疏广说贤能而多财，就会损害他们的志向。 | [《通鉴》卷二十五，元康三年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·隽疏于薛平彭传》](https://zh.wikisource.org/wiki/漢書/卷071) |
+| 已成稿 | **[赵广汉为什么被腰斩？](juan-025/feature-025-zhaoguanghan.md)** 赵广汉率领吏卒进入丞相府，审讯丞相夫人。吏民守在宫阙号哭，他终于被腰斩。 | [《通鉴》卷二十五，元康元年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
+| 已成稿 | **[冯奉世为什么没有被封侯？](juan-025/feature-025-fengfengshi.md)** 冯奉世调发诸国军队，攻破莎车。萧望之说擅自调兵不可以作为后世的法度。 | [《通鉴》卷二十五，元康元年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·冯奉世传》](https://zh.wikisource.org/wiki/漢書/卷079) |
+| 已成稿 | **[魏相为什么反对出兵攻打匈奴？](juan-025/feature-025-wu-ming.md)** 魏相说边郡困乏，子弟杀父兄的事一年有二百多起。他引用孔子的话，说忧患在宫墙之内。 | [《通鉴》卷二十五，元康二年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·魏相丙吉传》](https://zh.wikisource.org/wiki/漢書/卷074) |
+| 已成稿 | **[魏相为什么把兵分为五种？](juan-025/feature-025-wubing.md)** 魏相把兵分为义兵、应兵、忿兵、贪兵、骄兵。他说这五种不只是人事，也是天道。 | [《通鉴》卷二十五，元康二年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·魏相丙吉传》](https://zh.wikisource.org/wiki/漢書/卷074) |
+| 已成稿 | **[韦玄成为什么假装疯癫？](juan-025/feature-025-yang-kuang.md)** 家人假传韦贤的命令，让韦玄成继承爵位。韦玄成假装病狂，想把爵位让给哥哥。 | [《通鉴》卷二十五，元康四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·韦贤传》](https://zh.wikisource.org/wiki/漢書/卷073) |
+| 已成稿 | **[赵充国为什么预言羌人秋天必反？](juan-025/feature-025-qiufei.md)** 先零羌与诸羌解除仇怨，缔结盟约。赵充国说匈奴使者已经到了羌中，到秋天变乱必定发生。 | [《通鉴》卷二十五，元康四年](https://zh.wikisource.org/wiki/資治通鑑/卷025)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+
+## 卷二十六《汉纪十八》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[王褒为什么作《圣主得贤臣颂》？](juan-026/feature-026-shengzhu.md)** 皇帝听说王褒有俊才，让他作颂。王褒说世上必定有圣智的君主，然后才有贤明的臣子。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·严朱吾丘主父徐严终王贾传》](https://zh.wikisource.org/wiki/漢書/卷064下) |
+| 已成稿 | **[王吉为什么建议制定礼制？](juan-026/feature-026-wangji.md)** 王吉引用孔子的话，说治理百姓没有比礼更好的。皇帝认为他的话迂阔。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·王贡两龚鲍传》](https://zh.wikisource.org/wiki/漢書/卷072) |
+| 已成稿 | **[义渠安国为什么斩杀羌人豪帅？](juan-026/feature-026-yiqu.md)** 义渠安国召先零豪帅三十多人，斩了其中桀骜狡黠的。诸羌怨恨，背叛侵犯边塞。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么说「百闻不如一见」？](juan-026/feature-026-baiwen.md)** 皇帝问赵充国羌虏怎么样、应当用多少人。他愿意骑马到金城，谋划方略。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么夜里先派三校士兵渡河？](juan-026/feature-026-xiandu.md)** 赵充国怕被羌人拦截，夜里派三校士兵衔枚先渡。羌人在军旁出入，他命令不要攻击。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么说羌人不会用兵？](juan-026/feature-026-bu-neng-bing.md)** 赵充国侦察四望峡中没有羌人，说假使羌人派几千人守住，军队就进不来。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么释放雕库？](juan-026/feature-026-diaoku.md)** 雕库被留做人质，赵充国认为他没有罪。赵充国想用威信招降罕、幵。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[辛武贤为什么主张速战？](juan-026/feature-026-bumai-dong.md)** 辛武贤说汉马不耐冬寒，主张在七月分兵合击罕、幵，夺取他们的牲畜。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么反对先击罕羌？](juan-026/feature-026-shi-youzui.md)** 赵充国说罕羌没有侵犯，先攻击罕羌是放过有罪的，诛讨无辜的。玺书听从了他的计策。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么缓追穷寇？](juan-026/feature-026-qiongkou.md)** 羌人望见大军，丢下辎重想渡湟水。赵充国缓缓驱赶，说穷寇不可以逼迫。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么主张屯田？](juan-026/feature-026-tuntian.md)** 赵充国想撤除骑兵，留下一万多名步兵屯田。他请求每人分田三十亩。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[屯田为什么有十二利？](juan-026/feature-026-shier-bian.md)** 赵充国逐条列出留田十二便。公卿起初赞成的只有十分之三，最后达到十分之八。 | [《通鉴》卷二十六，神爵元年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[赵充国为什么拒绝把功劳让给别人？](juan-026/feature-026-fa-yishi.md)** 有人劝赵充国把功劳归于两位将军。他说兵势是国家大事，应当成为后世的法度。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[辛汤为什么不适合做护羌校尉？](juan-026/feature-026-xintang.md)** 赵充国说辛汤嗜酒，不可以主管蛮夷。辛汤后来多次醉酒触怒羌人，羌人反叛。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵充国辛庆忌传》](https://zh.wikisource.org/wiki/漢書/卷069) |
+| 已成稿 | **[盖宽饶为什么自刎？](juan-026/feature-026-gaikuanrao.md)** 盖宽饶上书说五帝官天下，三王家天下。执金吾认为他想求禅让，他在北阙下自刎。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·盖诸葛刘郑孙毋将何传》](https://zh.wikisource.org/wiki/漢書/卷077) |
+| 已成稿 | **[郑昌为什么为盖宽饶申辩？](juan-026/feature-026-shan-mengshou.md)** 郑昌说国家有忠臣，奸邪因此不起。他说盖宽饶直道而行，仇人多而同伙少。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·盖诸葛刘郑孙毋将何传》](https://zh.wikisource.org/wiki/漢書/卷077) |
+| 已成稿 | **[郑吉为什么被称为都护？](juan-026/feature-026-duhu.md)** 郑吉攻破车师，降服日逐王，同时护卫车师以西北道。都护的设置从郑吉开始。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+| 已成稿 | **[日逐王为什么投降汉朝？](juan-026/feature-026-rizhu.md)** 日逐王与握衍朐鞮单于有嫌隙，派使者与郑吉互通音信。郑吉发五万人迎接他。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+| 已成稿 | **[萧望之为什么反对送少主去乌孙？](juan-026/feature-026-liangduan.md)** 乌孙贵人另立狂王，没有立元贵靡。萧望之说乌孙持两端，天子征召少主回来。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·萧望之传》](https://zh.wikisource.org/wiki/漢書/卷078) |
+| 已成稿 | **[韩延寿为什么闭阁思过？](juan-026/feature-026-bige.md)** 高陵有兄弟争田诉讼。韩延寿认为过错在自己，闭阁思过，两兄弟剃发谢罪。 | [《通鉴》卷二十六，神爵三年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
