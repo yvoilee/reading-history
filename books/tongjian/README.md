@@ -127,7 +127,7 @@
 
 | 状态 | 题目与选择理由 | 原文与对读材料 |
 | --- | --- | --- |
-| 已成稿 | **[陈胜为什么败得这么快？](juan-008/feature-008-chensheng.md)** 陈王斩了来访的旧友，又用朱防、胡武苛察群臣。《通鉴》说这是他失败的原因。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·陈涉世家》](https://zh.wikisource.org/wiki/史記/卷048) |
+| 已成稿 | **[陈胜为什么败得这么快？](juan-008/feature-008-chensheng.md)** 陈王斩了来访的旧友，又用朱防、胡武苛察群臣。《通鉴》说这是他失败的原因。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·陈涉世家》](https://zh.wikisource.org/wiki/史記/卷048)；[《孔丛子·独治》](https://zh.wikisource.org/wiki/孔叢子/17) |
 | 已成稿 | **[李斯为什么斗不过赵高？](juan-008/feature-008-lisi.md)** 赵高等到二世宴乐时才让李斯奏事，又派人假扮御史反复拷问。看李斯从督责之书到黄犬之叹。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·李斯列传》](https://zh.wikisource.org/wiki/史記/卷087) |
 | 已成稿 | **[指鹿为马：赵高想试探什么？](juan-008/feature-008-zhilu.md)** 二世自己知道那是鹿。赵高要分辨的是哪些人敢说实话。 | [《通鉴》卷八，二世皇帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·秦始皇本纪》](https://zh.wikisource.org/wiki/史記/卷006) |
 | 已成稿 | **[范增为什么劝项梁立楚王之后？](juan-008/feature-008-fanzeng.md)** 「楚雖三戶，亡秦必楚」。新立的楚怀王当时正在替人牧羊。 | [《通鉴》卷八，二世皇帝二年](https://zh.wikisource.org/wiki/資治通鑑/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
@@ -169,13 +169,13 @@
 | 已成稿 | **[韩信为什么拜败将李左车为师？](juan-010/feature-010-lizuoch.md)** 井陉战后，韩信悬赏求得李左车，向他请教攻燕伐齐的办法。看「先声后实」。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
 | 已成稿 | **[随何怎样说动九江王黥布背楚归汉？](juan-010/feature-010-suihe.md)** 随何指出黥布两次该出兵而未出兵，又比较楚汉形势，最后逼他杀了楚使者。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·黥布列传》](https://zh.wikisource.org/wiki/史記/卷091) |
 | 已成稿 | **[张良为什么反对立六国的后代？](juan-010/feature-010-jiezhu.md)** 郦食其劝刘邦复立六国之后，印已刻好。张良借箸，一条一条说出八件做不到的事。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
-| 已成稿 | **[荀悦为什么用「形」「势」「情」比较张良和郦食其？](juan-010/feature-010-xunyue.md)** 同样劝人立六国，陈胜听了有益，刘邦听了有害。看三组「同事而异」。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《汉纪·高祖皇帝纪卷第二》](https://zh.wikisource.org/wiki/前漢紀/高祖皇帝紀卷第二)；[《通鉴》卷十](https://zh.wikisource.org/wiki/資治通鑑/卷010) |
+| 已成稿 | **[荀悦为什么说复立六国对陈胜有益、对刘邦有害？](juan-010/feature-010-xunyue.md)** 同样劝人立六国，陈胜听了有益，刘邦听了有害。看三组「同事而异」。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《汉纪·高祖皇帝纪第二》](https://zh.wikisource.org/wiki/前漢紀/高祖皇帝紀第二)；[《通鉴》卷十](https://zh.wikisource.org/wiki/資治通鑑/卷010) |
 | 已成稿 | **[陈平的反间计为什么能赶走范增？](juan-010/feature-010-fanjian.md)** 刘邦拿出四万斤黄金，不问收支。楚使受到冷遇，项羽开始怀疑范增。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·陈丞相世家》](https://zh.wikisource.org/wiki/史記/卷056)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
 | 已成稿 | **[纪信诳楚：刘邦怎样从荥阳脱身？](juan-010/feature-010-jixin.md)** 纪信乘黄屋车出东门，说汉王投降，刘邦带几十名骑兵出西门。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
-| 已成稿 | **[郦食其已经说降了齐国，韩信为什么还要渡河攻齐？](juan-010/feature-010-kuai-che.md)** 蒯彻问韩信：难道有诏书叫将军停止吗？齐国因此烹了郦食其。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
-| 已成稿 | **[郦食其为什么说「民以食为天」？](juan-010/feature-010-minshi.md)** 楚军攻下荥阳却不守敖仓。郦食其劝刘邦回军夺取敖仓。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
-| 已成稿 | **[项羽要烹太公，刘邦为什么说「分我一杯羹」？](juan-010/feature-010-taigong.md)** 刘邦说两人约为兄弟，我的父亲就是你的父亲。项伯劝项羽不要杀。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
-| 已成稿 | **[潍水之战：龙且为什么看轻韩信？](juan-010/feature-010-weishui.md)** 龙且说韩信容易对付，不肯坚守。韩信用沙袋堵住潍水，半渡诱敌。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[郦食其已经说降了齐国，韩信为什么还要渡河攻齐？](juan-010/feature-010-kuai-che.md)** 蒯彻问韩信：难道有诏书叫将军停止吗？齐国因此烹了郦食其。 | [《通鉴》卷十，高帝三年、四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[郦食其为什么说「民以食为天」？](juan-010/feature-010-minshi.md)** 楚军攻下荥阳却不守敖仓。郦食其劝刘邦回军夺取敖仓。 | [《通鉴》卷十，高帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[项羽要烹太公，刘邦为什么说「分我一杯羹」？](juan-010/feature-010-taigong.md)** 刘邦说两人约为兄弟，我的父亲就是你的父亲。项伯劝项羽不要杀。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[潍水之战：龙且为什么看轻韩信？](juan-010/feature-010-weishui.md)** 龙且说韩信容易对付，不肯坚守。韩信用沙袋堵住潍水，半渡诱敌。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092)；[《汉书·韩信传》](https://zh.wikisource.org/wiki/漢書/卷034) |
 | 已成稿 | **[韩信请求封「假齐王」，刘邦为什么改口？](juan-010/feature-010-qiwang.md)** 张良、陈平踩刘邦的脚，附耳劝他立韩信为王。刘邦接着骂：做就做真王。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
 | 已成稿 | **[蒯彻劝韩信三分天下，韩信为什么不听？](juan-010/feature-010-sanfen.md)** 蒯彻举张耳、陈馀为例，说人心难测。韩信不忍背汉，又自以为功劳多。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
 | 已成稿 | **[楚汉约定以鸿沟为界，和约为什么没有保住和平？](juan-010/feature-010-honggou.md)** 项羽归还太公、吕后，领兵东归。张良、陈平劝刘邦追击，不要养虎遗患。 | [《通鉴》卷十，高帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷010)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
@@ -184,7 +184,7 @@
 
 | 状态 | 题目与选择理由 | 原文与对读材料 |
 | --- | --- | --- |
-| 已成稿 | **[固陵之败：韩信、彭越为什么失期不至？](juan-011/feature-011-guling.md)** 张良说两人没有分地，不来是理所当然。把土地许给两人，他们才领兵前来。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
+| 已成稿 | **[固陵之败：韩信、彭越为什么失期不至？](juan-011/feature-011-guling.md)** 张良说两人没有分地，不来是理所当然。把土地许给两人，他们才领兵前来。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)；[《汉书·高帝纪》](https://zh.wikisource.org/wiki/漢書/卷001下) |
 | 已成稿 | **[垓下之围：项羽为什么在夜里突围？](juan-011/feature-011-gaixia.md)** 四面楚歌，项羽夜起饮酒悲歌，带八百骑兵突围，在阴陵被田父所骗。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
 | 已成稿 | **[东城快战与乌江：项羽为什么说「天之亡我」？](juan-011/feature-011-wujiang.md)** 二十八骑对几千汉军，三次取胜。乌江亭长撑船相待，项羽不肯渡江。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007) |
 | 已成稿 | **[司马迁和扬雄怎样评价项羽的「天之亡我」？](juan-011/feature-011-lunxiangyu.md)** 司马迁说他不自责，扬雄说楚汉的差别在于能否利用众人的智谋。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)；[《法言》](https://zh.wikisource.org/wiki/法言/10) |
@@ -194,14 +194,14 @@
 | 已成稿 | **[刘邦为什么赦免季布，却杀掉丁公？](juan-011/feature-011-jibu.md)** 季布为项羽尽力是尽臣子的职分，丁公放走刘邦是对主人不忠。司马光说进取与守成形势不同。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
 | 已成稿 | **[娄敬为什么劝刘邦定都关中？](juan-011/feature-011-loujing.md)** 娄敬说汉取天下与周不同，不能与周比兴盛。张良说关中是「金城千里，天府之國」。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
 | 已成稿 | **[张良为什么说愿「从赤松子游」？](juan-011/feature-011-chisongzi.md)** 张良功成之后闭门不出。司马光说这是明哲保身，并举韩信、萧何为例。 | [《通鉴》卷十一，高帝五年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
-| 已成稿 | **[伪游云梦：刘邦怎样擒住韩信？](juan-011/feature-011-yunmeng.md)** 兵不如楚、将不如韩信，陈平建议假装巡游云梦。韩信说：狡兔死，走狗烹。 | [《通鉴》卷十一，高帝六年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
+| 已成稿 | **[伪游云梦：刘邦怎样擒住韩信？](juan-011/feature-011-yunmeng.md)** 兵不如楚、将不如韩信，陈平建议假装巡游云梦。韩信说：狡兔死，走狗烹。 | [《通鉴》卷十一，高帝六年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·陈丞相世家》](https://zh.wikisource.org/wiki/史記/卷056)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
 | 已成稿 | **[多多益善：韩信为什么说刘邦「善将将」？](juan-011/feature-011-duoduo.md)** 刘邦不过能将十万，韩信越多越好。韩信说陛下不能将兵而善将将。 | [《通鉴》卷十一，高帝六年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·淮阴侯列传》](https://zh.wikisource.org/wiki/史記/卷092) |
 | 已成稿 | **[功人与功狗：萧何为什么功居第一？](juan-011/feature-011-gongren.md)** 刘邦说诸将是功狗，萧何是功人。鄂千秋说萧何保全关中是万世之功。 | [《通鉴》卷十一，高帝六年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·萧相国世家》](https://zh.wikisource.org/wiki/史記/卷053) |
 | 已成稿 | **[雍齿与刘邦有旧怨，为什么反而先被封侯？](juan-011/feature-011-yongchi.md)** 张良说群臣怕不能尽封，所以相聚谋反。先封雍齿，群臣人人自安。 | [《通鉴》卷十一，高帝六年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·留侯世家》](https://zh.wikisource.org/wiki/史記/卷055) |
 | 已成稿 | **[冒顿鸣镝：他怎样让部下跟着自己射杀单于？](juan-011/feature-011-modu.md)** 响箭射到哪里，不跟着射的人处斩。冒顿用这个办法杀了头曼，又灭了东胡。 | [《通鉴》卷十一，高帝六年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110) |
 | 已成稿 | **[叔孙通的朝仪为什么让刘邦说「知为皇帝之贵」？](juan-011/feature-011-shusuntong.md)** 群臣饮酒争功，拔剑击柱。叔孙通采古礼与秦仪制定朝仪，鲁地有两生不肯来。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
 | 已成稿 | **[白登之围：刘邦为什么不听刘敬的话？](juan-011/feature-011-baideng.md)** 十批使者说匈奴可击，刘敬说这是故意显示短处。刘邦被困七天，回来后封刘敬为侯。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
-| 已成稿 | **[萧何为什么在天下未定时修建未央宫？](juan-011/feature-011-weiyang.md)** 萧何说天子以四海为家，非壮丽无以重威。司马光说这是把宫室放在百姓的急难之前。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
+| 已成稿 | **[萧何为什么在天下未定时修建未央宫？](juan-011/feature-011-weiyang.md)** 萧何说天子以四海为家，非壮丽无以重威。司马光说这是把宫室放在百姓的急难之前。 | [《通鉴》卷十一，高帝七年](https://zh.wikisource.org/wiki/資治通鑑/卷011)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008)；[《汉书·高帝纪》](https://zh.wikisource.org/wiki/漢書/卷001下) |
 
 ## 卷十二《汉纪四》的选题记录
 
@@ -220,7 +220,7 @@
 | 已成稿 | **[刘邦为什么拒绝治疗，说「命乃在天」？](juan-012/feature-012-bianque.md)** 医生说病可以治，刘邦问即使扁鹊又有什么用处。他向吕后交代萧何之后的几任人选。 | [《通鉴》卷十二，高帝十二年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·高祖本纪》](https://zh.wikisource.org/wiki/史記/卷008) |
 | 已成稿 | **[惠帝为什么说「此非人所为」，从此不理政事？](juan-012/feature-012-renzhi.md)** 吕后残害戚夫人，召惠帝观看。司马光说惠帝专注于小的仁爱，不懂得大的道义。 | [《通鉴》卷十二，惠帝元年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
 | 已成稿 | **[曹参为什么一切遵照萧何的规矩，还天天饮酒？](juan-012/feature-012-caoshen.md)** 曹参问惠帝：陛下比得上高帝吗？我比得上萧何吗？百姓歌颂萧何制定法令，曹参遵守不失。 | [《通鉴》卷十二，惠帝二年、三年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·曹相国世家》](https://zh.wikisource.org/wiki/史記/卷054) |
-| 已成稿 | **[冒顿写信侮辱吕后，吕后为什么忍下了？](juan-012/feature-012-manshu.md)** 樊哙愿带十万军队横行匈奴，季布说樊哙应当斩首。吕后让张释谦逊地回信。 | [《通鉴》卷十二，惠帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
+| 已成稿 | **[冒顿写信侮辱吕后，吕后为什么忍下了？](juan-012/feature-012-manshu.md)** 樊哙愿带十万军队横行匈奴，季布说樊哙应当斩首。吕后让张释谦逊地回信。 | [《通鉴》卷十二，惠帝三年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094上) |
 | 已成稿 | **[周昌为什么敢说「期期不奉诏」？](juan-012/feature-012-zhouchang.md)** 周昌说话结巴，却在朝廷上力争不废太子。吕后跪谢，刘邦让他做赵王的相。 | [《通鉴》卷十二，高帝十年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096) |
 | 已成稿 | **[叔孙通说「人主无过举」，司马光为什么反对？](juan-012/feature-012-fudao.md)** 惠帝筑复道，叔孙通建议另建原庙。司马光说这是教君主文过饰非。 | [《通鉴》卷十二，惠帝四年](https://zh.wikisource.org/wiki/資治通鑑/卷012)；[《史记·刘敬叔孙通列传》](https://zh.wikisource.org/wiki/史記/卷099) |
 
@@ -237,10 +237,10 @@
 | 已成稿 | **[诛灭诸吕：刘章为什么在未央宫杀死吕产？](juan-013/feature-013-zhulv.md)** 吕产进入未央宫想作乱，周勃派刘章入宫保卫皇帝。班固评论郦寄「卖友」。 | [《通鉴》卷十三，高后八年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009)；[《汉书·樊郦滕灌傅靳周传》](https://zh.wikisource.org/wiki/漢書/卷041) |
 | 已成稿 | **[代王为什么敢来长安即位？](juan-013/feature-013-daiwang.md)** 张武怀疑大臣有诈，宋昌说出三条理由。代王占卜得「大横」，辞让再三才即位。 | [《通鉴》卷十三，高后八年、文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010)；[《史记·吕太后本纪》](https://zh.wikisource.org/wiki/史記/卷009) |
 | 已成稿 | **[文帝为什么废除「收孥相坐」的法令？](juan-013/feature-013-shounu.md)** 一人犯法，罪及无罪的父母妻子儿女。《史记》记有主管官员起初反对。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
-| 已成稿 | **[袁盎为什么说丞相周勃「骄主失礼」？](juan-013/feature-013-yuanang.md)** 周勃退朝时十分得意，文帝谦让。此后文帝更加庄重，周勃更加畏惧。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·袁盎晁错列传》](https://zh.wikisource.org/wiki/史記/卷101) |
+| 已成稿 | **[袁盎为什么说丞相周勃有「骄主色」？](juan-013/feature-013-yuanang.md)** 周勃退朝时十分得意，文帝谦让。此后文帝更加庄重，周勃更加畏惧。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·袁盎晁错列传》](https://zh.wikisource.org/wiki/史記/卷101) |
 | 已成稿 | **[贾山为什么说君主的威势「非特雷霆」？](juan-013/feature-013-jiashan.md)** 君主的威势超过雷霆，士人因此不敢把心里话说尽。贾山劝文帝不要与臣下游猎。 | [《通鉴》卷十三，文帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《汉书·贾邹枚路传》](https://zh.wikisource.org/wiki/漢書/卷051) |
 | 已成稿 | **[贾谊为什么说「积贮者，天下之大命」？](juan-013/feature-013-jiayi.md)** 背弃农业的人多，奢侈的风俗日长。文帝因此下诏开辟籍田。 | [《通鉴》卷十三，文帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
-| 已成稿 | **[赵佗为什么第二次放弃帝号？](juan-013/feature-013-zhaotuo.md)** 文帝为赵佗修治祖坟、厚待他的兄弟，又派陆贾出使。赵佗说「不敢為帝矣」。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·南越列传》](https://zh.wikisource.org/wiki/史記/卷113)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
+| 已成稿 | **[赵佗为什么放弃帝号？](juan-013/feature-013-zhaotuo.md)** 文帝为赵佗修治祖坟、厚待他的兄弟，又派陆贾出使。赵佗说「不敢為帝矣」。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《汉书·西南夷两粤朝鲜传》](https://zh.wikisource.org/wiki/漢書/卷095)；[《史记·南越列传》](https://zh.wikisource.org/wiki/史記/卷113)；[《史记·郦生陆贾列传》](https://zh.wikisource.org/wiki/史記/卷097) |
 | 已成稿 | **[窦皇后的弟弟窦广国是怎样与姐姐相认的？](juan-013/feature-013-dou.md)** 窦广国小时候被卖，上书自陈。周勃、灌婴为窦氏兄弟选择师傅宾客。 | [《通鉴》卷十三，文帝前元年](https://zh.wikisource.org/wiki/資治通鑑/卷013)；[《史记·外戚世家》](https://zh.wikisource.org/wiki/史記/卷049) |
 
 ## 卷十四《汉纪六》的选题记录
@@ -249,17 +249,17 @@
 | --- | --- | --- |
 | 已成稿 | **[周勃为什么说「安知狱吏之贵」？](juan-014/feature-014-zhoubo.md)** 周勃回到封国后被人告发谋反，下狱。狱吏教他请公主作证，薄太后向文帝说明他没有谋反。 | [《通鉴》卷十四，文帝前四年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·绛侯周勃世家》](https://zh.wikisource.org/wiki/史記/卷057) |
 | 已成稿 | **[淮南王刘长为什么椎杀审食其？](juan-014/feature-014-shenshiqi.md)** 刘长的母亲因审食其没有力争而死。文帝感伤他为母亲报仇，赦免了他。 | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118) |
-| 已成稿 | **[淮南王刘长为什么绝食而死？民间为什么唱「一尺布」？](juan-014/feature-014-huainan.md)** 刘长谋反被流放蜀郡，在途中绝食而死。文帝哭得很悲伤。 | [《通鉴》卷十四，文帝前六年、八年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118) |
+| 已成稿 | **[淮南王刘长为什么绝食而死？民间为什么唱「一尺布」？](juan-014/feature-014-huainan.md)** 刘长谋反被流放蜀郡，在途中绝食而死。文帝哭得很悲伤。 | [《通鉴》卷十四，文帝前六年、七年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·淮南衡山列传》](https://zh.wikisource.org/wiki/史記/卷118) |
 | 已成稿 | **[有人惊了文帝的马，张释之为什么只判罚金？](juan-014/feature-014-jingma.md)** 张释之说廷尉是天下的天平，一旦倾斜，天下用法都随之轻重。 | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
 | 已成稿 | **[有人偷了高庙的玉环，张释之为什么不肯判灭族？](juan-014/feature-014-yuhuan.md)** 文帝想灭他的族，张释之问：如果有人挖了长陵的一捧土，该怎样加重处罚？ | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
 | 已成稿 | **[张释之为什么劝文帝不要提拔能言善辩的啬夫？](juan-014/feature-014-sefu.md)** 绛侯、东阳侯是长者，说话都说不出口。张释之担心天下人争相学口辩。 | [《通鉴》卷十四，文帝前三年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·张释之冯唐列传》](https://zh.wikisource.org/wiki/史記/卷102) |
 | 已成稿 | **[文帝为什么允许百姓自己铸钱？](juan-014/feature-014-zhuqian.md)** 贾谊说不如把铜收归朝廷，贾山说富贵是君主的权柄。邓通、吴王的钱遍布天下。 | [《通鉴》卷十四，文帝前五年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·平准书》](https://zh.wikisource.org/wiki/史記/卷030)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)；[《汉书·贾邹枚路传》](https://zh.wikisource.org/wiki/漢書/卷051) |
 | 已成稿 | **[中行说为什么投降匈奴，又怎样替匈奴对付汉朝？](juan-014/feature-014-zhonghangshuo.md)** 中行说被迫出使，说「必我也，為漢患者」。他教匈奴疏记人畜，驳斥汉使。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110) |
-| 已成稿 | **[匈奴单于为什么给文帝写信，文帝又怎样回信？](juan-014/feature-014-hexinshu.md)** 单于夸耀灭东胡、月氏的武功，提出恢复和亲。文帝要求单于明告官吏，不负约。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110) |
+| 已成稿 | **[匈奴单于为什么给文帝写信，文帝又怎样回信？](juan-014/feature-014-hexinshu.md)** 单于夸耀灭月氏、降服楼兰、乌孙、呼揭等国的武功，提出恢复和亲。文帝要求单于明告官吏，不负约。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·匈奴列传》](https://zh.wikisource.org/wiki/史記/卷110) |
 | 已成稿 | **[贾谊为什么主张「众建诸侯而少其力」？](juan-014/feature-014-zhian-zhuhou.md)** 亲弟弟谋反，吴王被告发。贾谊建议把大国分为若干国，让诸侯王的子孙各继承一份。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
 | 已成稿 | **[贾谊为什么说天下的形势「方倒悬」？](juan-014/feature-014-zhian-xiongnu.md)** 天子是头，蛮夷是脚，如今汉朝每年向匈奴奉送金絮。贾谊说这是「可為流涕」的事。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048)；[《史记·屈原贾生列传》](https://zh.wikisource.org/wiki/史記/卷084) |
 | 已成稿 | **[贾谊为什么说礼的作用「难知」，又为什么主张优待大臣？](juan-014/feature-014-zhian-li.md)** 礼在事前禁止，法在事后禁止。大臣有罪可以赐死，不可加以戮辱。 | [《通鉴》卷十四，文帝前六年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉书·贾谊传》](https://zh.wikisource.org/wiki/漢書/卷048) |
-| 已成稿 | **[薄昭杀了汉使者，文帝为什么让群臣穿着丧服去哭他？](juan-014/feature-014-baozhao.md)** 文帝不忍诛杀薄昭，又不愿违背法令。司马光认为应当在一开始就谨慎。 | [《通鉴》卷十四，文帝前十年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉纪·孝文皇帝纪下》](https://zh.wikisource.org/wiki/前漢紀/孝文皇帝紀下卷第八) |
+| 已成稿 | **[薄昭杀了汉使者，文帝为什么让群臣穿着丧服去哭他？](juan-014/feature-014-baozhao.md)** 文帝不忍诛杀薄昭，让群臣穿丧服去哭他。司马光认为应当在一开始就谨慎。 | [《通鉴》卷十四，文帝前十年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《汉纪·孝文皇帝纪下》](https://zh.wikisource.org/wiki/前漢紀/孝文皇帝紀下卷第八) |
 | 已成稿 | **[季布为什么说「陛下以一人之誉而召臣」？](juan-014/feature-014-jibu.md)** 季布被召到长安又被打发回去。他说天下有识之士会由此窥探文帝的深浅。 | [《通鉴》卷十四，文帝前四年](https://zh.wikisource.org/wiki/資治通鑑/卷014)；[《史记·季布栾布列传》](https://zh.wikisource.org/wiki/史記/卷100) |
 
 ## 卷十五《汉纪七》的选题记录
@@ -276,7 +276,7 @@
 | 已成稿 | **[细柳营：文帝为什么说周亚夫是「真将军」？](juan-015/feature-015-xiliu.md)** 细柳军门「军中闻将军令，不闻天子之诏」。周亚夫以军礼见文帝。 | [《通鉴》卷十五，文帝後六年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·绛侯周勃世家》](https://zh.wikisource.org/wiki/史記/卷057) |
 | 已成稿 | **[文帝的遗诏为什么要求薄葬、缩短丧期？](juan-015/feature-015-yizhao.md)** 文帝说厚葬破产、久丧伤生，他都不赞成。霸陵山川保持原样。 | [《通鉴》卷十五，文帝後七年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
 | 已成稿 | **[文帝为什么「以德化民」，连露台也不肯修？](juan-015/feature-015-dehua.md)** 露台要花百金，相当于十户中等人家的产业。张武受贿，文帝反而加赏。 | [《通鉴》卷十五，文帝後七年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
-| 已成稿 | **[新垣平为什么能骗过文帝，又为什么被诛？](juan-015/feature-015-xinyuanping.md)** 新垣平以望气得宠，献玉杯、说日再中。有人告发他所说都是欺骗。 | [《通鉴》卷十五，文帝前十五年、十六年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
-| 已成稿 | **[丞相申屠嘉为什么敢传讯文帝的宠臣邓通？](juan-015/feature-015-dengtong.md)** 邓通在殿上有怠慢之礼。申屠嘉说朝廷是高帝的朝廷，邓通应当斩首。 | [《通鉴》卷十五，文帝後元年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096)；[《史记·佞幸列传》](https://zh.wikisource.org/wiki/史記/卷125) |
-| 已成稿 | **[丞相申屠嘉为什么想杀内史晁错？](juan-015/feature-015-cuocuo.md)** 晁错凿穿太上皇庙的外墙开门。景帝说晁错没有罪，申屠嘉退朝后吐血而死。 | [《通鉴》卷十五，景帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·袁盎晁错列传》](https://zh.wikisource.org/wiki/史記/卷101) |
-| 已成稿 | **[梁孝王为什么那样受宠？](juan-015/feature-015-liangxiaowang.md)** 梁孝王是窦太后的小儿子，有四十多座城。入朝时与景帝同车，射猎上林。 | [《通鉴》卷十五，景帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·梁孝王世家》](https://zh.wikisource.org/wiki/史記/卷058) |
+| 已成稿 | **[新垣平为什么能骗过文帝，又为什么被诛？](juan-015/feature-015-xinyuanping.md)** 新垣平以望气得宠，献玉杯、说日再中。有人告发他所说都是欺骗。 | [《通鉴》卷十五，文帝前十五年、十六年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028)；[《史记·孝文本纪》](https://zh.wikisource.org/wiki/史記/卷010) |
+| 已成稿 | **[丞相申屠嘉为什么敢传讯文帝的宠臣邓通？](juan-015/feature-015-dengtong.md)** 邓通在殿上有怠慢之礼。申屠嘉说朝廷是高帝的朝廷，邓通应当斩首。 | [《通鉴》卷十五，文帝後二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096)；[《史记·佞幸列传》](https://zh.wikisource.org/wiki/史記/卷125) |
+| 已成稿 | **[丞相申屠嘉为什么想杀内史晁错？](juan-015/feature-015-cuocuo.md)** 晁错凿穿太上皇庙的外墙开门。景帝说晁错没有罪，申屠嘉退朝后吐血而死。 | [《通鉴》卷十五，景帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·张丞相列传》](https://zh.wikisource.org/wiki/史記/卷096)；[《史记·袁盎晁错列传》](https://zh.wikisource.org/wiki/史記/卷101) |
+| 已成稿 | **[梁孝王为什么那样受宠？](juan-015/feature-015-liangxiaowang.md)** 梁孝王是窦太后的小儿子，有四十多座城。入朝时与景帝同车，射猎上林。 | [《通鉴》卷十五，景帝前二年](https://zh.wikisource.org/wiki/資治通鑑/卷015)；[《史记·梁孝王世家》](https://zh.wikisource.org/wiki/史記/卷058)；[《汉书·司马相如传》](https://zh.wikisource.org/wiki/漢書/卷057上)；[《汉书·枚乘传》](https://zh.wikisource.org/wiki/漢書/卷051) |
