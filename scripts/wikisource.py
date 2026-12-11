@@ -29,7 +29,7 @@ YEAR_WITH_NOTE = re.compile(r'^==\s*(.+?)\{\{\*\|(.+?)\}\}\s*==\s*$')
 YEAR_PLAIN = re.compile(r'^===\s*(.+?)\s*===\s*$')
 YEAR_LEVEL_TWO = re.compile(r'^==\s*(.+?[元一二三四五六七八九十]+年)（(.+?)）\s*==\s*$')
 REIGN = re.compile(r'^==\s*(.+?)\s*==\s*$')
-NUMBERED = re.compile(r"^'''(\d+)'''　(.*)$")
+NUMBERED = re.compile(r"^'''(\d+)'''\s*　?\s*(.*)$")
 YEAR_IN_LABEL = re.compile(r'^(.+?)((?:[一二三四五六七八九十]+|元)年)$')
 
 
@@ -82,6 +82,14 @@ def skeleton(wikitext, args):
     def year_heading_line(label, note_text):
         # Some headings read 王四十年, having lost the ruler's name; borrow the reigning one.
         ruler, year = YEAR_IN_LABEL.match(label).groups()
+        # Others carry the reign before the era, as 孝成皇帝上之上陽朔三年; the heading keeps the era alone.
+        for name in sorted(args.reign, key=len, reverse=True):
+            rest = re.fullmatch(r'[上中下之]*(.*)', ruler[len(name):]) if ruler.startswith(name) else None
+            if re.sub(r'[上中下之]+$', '', name) == name and rest and rest.group(1) in args.reign:
+                start_reign(name)
+                label = rest.group(1) + year
+                out.extend([year_heading(label, note_text), ''])
+                return
         # 文帝前二年 / 文帝後元年 name one reign; the 前 and 後 belong to the year.
         start_reign(re.sub(r'[前後]$', '', ruler) if ruler != '王' or not reign else reign)
         if ruler == '王' and reign:
@@ -92,10 +100,14 @@ def skeleton(wikitext, args):
         line = line.strip()
         if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line):
             continue
-        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]', line):
+        # __TOC__ and the page label that some volumes carry, as [[資治通鑑]] 第032卷, are not text.
+        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]|\[\[[^\]]+\]\]\s*第[〇零一二三四五六七八九\d]+卷|資治通鑑\s*第[〇零一二三四五六七八九\d]+卷', line):
             continue
+        # The span line is bold in the wikitext; a few volumes add a full stop or the label 【漢紀二十四】.
         if line.startswith("'''起"):
-            paragraph(re.sub(r"^'''(.*)'''$", r'**\1**', line))
+            paragraph(re.sub(r"^'''(.*?)'''。?$", r'**\1**', line))
+        elif line.startswith('【漢紀') and '起' in line:
+            paragraph(re.sub(r'^【漢紀[^】]*】\s*(起.*)$', r'**\1**', line))
         elif YEAR_WITH_NOTE.match(line):
             label, note_text = YEAR_WITH_NOTE.match(line).groups()
             year_heading_line(label, note_text)
