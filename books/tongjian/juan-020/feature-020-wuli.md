@@ -14,6 +14,6 @@ feature: true
 
 栾大被接见才几个月，佩带六枚印信，尊贵震惊天下。皇帝让他试验小方术，使旗帜互相争斗，旗帜果然自己互相撞击，因此相信了他。到这时谎言被拆穿，栾大因诬罔被处死。[重读这句话](juan-020.html#zuo-wuwang)
 
-《史记·封禅书》和《汉书·郊祀志》都记有这件事，文字与《通鉴》基本相同。
+《史记·封禅书》和《汉书·郊祀志》都止于栾大被诛；腰斩和乐成侯弃市见《汉书·武帝纪》，文字与《通鉴》基本相同。
 
-[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028) · [《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) · [返回卷二十专题目录](juan-020.html#guide)
+[《史记·封禅书》](https://zh.wikisource.org/wiki/史記/卷028) · [《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) · [《汉书·武帝纪》](https://zh.wikisource.org/wiki/漢書/卷006) · [返回卷二十专题目录](juan-020.html#guide)

@@ -108,9 +108,13 @@ test('every feature is listed in one volume guide, is sourced, and returns to a 
   for (const [href, { book, volume, chapter }] of listed) {
     const article = (await page(book, href.replace('.html', ''))).match(/<article>([\s\S]*?)<\/article>/)[1];
     assert.match(article, /href="https:/, `${href} cites a source`);
-    const returns = [...article.matchAll(new RegExp(`href="${volume.file}\\.html#([\\w-]+)"`, 'g'))];
+    // The anchor is taken up to the closing quote, so a stray character at its end is an error instead of being skipped.
+    const returns = [...article.matchAll(new RegExp(`href="${volume.file}\\.html#([^"]*)"`, 'g'))];
     assert.ok(returns.length > 0, `${href} returns to its volume`);
-    for (const [, id] of returns) assert.ok(chapter.includes(`id="${id}"`), `${href} links to missing #${id}`);
+    for (const [, id] of returns) {
+      assert.match(id, /^[\w-]+$/, `${href} links to a malformed anchor #${id}`);
+      assert.ok(chapter.includes(`id="${id}"`), `${href} links to missing #${id}`);
+    }
   }
 });
 

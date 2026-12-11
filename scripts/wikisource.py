@@ -111,7 +111,8 @@ def skeleton(wikitext, args):
         elif NUMBERED.match(line):
             number, text = NUMBERED.match(line).groups()
             paragraph(f'**{number}**　{text}')
-        elif line.startswith('::'):
+        elif line.startswith(':'):
+            # A line indented with wikitext colons, as the historians' comments are.
             paragraph(line.lstrip(':').strip())
         else:
             paragraph(line)
