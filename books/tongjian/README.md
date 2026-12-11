@@ -9,6 +9,7 @@
 - 卷八至卷十五在维基文库是没有校刊记的原始文本。这八卷已与胡三省音注本、中华书局本逐字比对，写有 176 条校刊记：170 处读法改正，6 处底本缺字的处理。另有 52 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本。清单见[复核单](../../reviews/crosscheck-008-015.md)。
 - 卷十六至卷十八在维基文库同样是没有校刊记的原始文本，已与胡三省音注本、中华书局本逐字比对，写有 31 条校刊记，都是读法改正，其中 1 处另外核对过宋刻本书影。另有 8 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本。清单见[复核单](../../reviews/crosscheck-016-018.md)。
 - 卷十九至卷二十六在维基文库同样是没有校刊记的原始文本，已与胡三省音注本、中华书局本逐字比对，写有 79 条校刊记：55 处读法改正，12 处补入底本脱字，8 处删去底本衍文，4 处字序颠倒。另有 25 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本。清单见[复核单](../../reviews/crosscheck-019-026.md)。
+- 卷二十七至卷三十四在维基文库同样是没有校刊记的原始文本，已与胡三省音注本、中华书局本逐字比对，写有 157 条校刊记：92 处读法改正，16 处补入底本脱字，37 处删去底本衍文，12 处字序颠倒。另有 65 处两个参照本与底本不同，章钰校宋记注明宋本读法与底本相同，按版本差异保留底本；4 处是异体字，同样保留底本。清单见[复核单](../../reviews/crosscheck-027-034.md)。这八卷的专题按[编写指南](../README.md)撰写：每篇回答题目里的一个问题，补充译文以外的背景，交代材料回答不了的地方。
 - 校刊记以中华书局胡三省音注本为参照校准，并用中华书局本的电子文本核对分段和录入错误；不再要求核对宋绍兴刻本（中国国家图书馆藏）的书影。
 
 ## 已知的版本差异
@@ -544,3 +545,136 @@
 | 已成稿 | **[日逐王为什么投降汉朝？](juan-026/feature-026-rizhu.md)** 日逐王与握衍朐鞮单于有嫌隙，派使者与郑吉互通音信。郑吉发五万人迎接他。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094上) |
 | 已成稿 | **[萧望之为什么反对送少主去乌孙？](juan-026/feature-026-liangduan.md)** 乌孙贵人另立狂王，没有立元贵靡。萧望之说乌孙持两端，天子征召少主回来。 | [《通鉴》卷二十六，神爵二年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·萧望之传》](https://zh.wikisource.org/wiki/漢書/卷078) |
 | 已成稿 | **[韩延寿为什么闭阁思过？](juan-026/feature-026-bige.md)** 高陵有兄弟争田诉讼。韩延寿认为过错在自己，闭阁思过，两兄弟剃发谢罪。 | [《通鉴》卷二十六，神爵三年](https://zh.wikisource.org/wiki/資治通鑑/卷026)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
+
+## 卷二十七《汉纪十九》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[黄霸做了丞相，为什么反而不如做太守？](juan-027/feature-027-huang-ba.md)** 黄霸长于治民，做了丞相，功名反而比不上治理郡的时候。张敞的奏章和太尉之荐说明了两种职分的界限。 | [《通鉴》卷二十七，五鳳三年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·循吏传》](https://zh.wikisource.org/wiki/漢書/卷089) |
+| 已成稿 | **[匈奴为什么会出现五个单于争立？](juan-027/feature-027-wu-danyu.md)** 握衍朐鞮单于的继承本来就有争议，他又得罪了左地的贵人，于是五个单于并立。 | [《通鉴》卷二十七，神爵四年、五鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·匈奴传》上卷](https://zh.wikisource.org/wiki/漢書/卷094上)；[《汉书·匈奴传》下卷](https://zh.wikisource.org/wiki/漢書/卷094下) |
+| 已成稿 | **[呼韩邪单于为什么决定归附汉朝？](juan-027/feature-027-gui-han.md)** 左伊秩訾说事汉就安定生存，不事就危亡；诸大臣争论了很久，呼韩邪单于听从了他。 | [《通鉴》卷二十七，甘露元年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094下) |
+| 已成稿 | **[萧望之为什么主张不出兵灭匈奴？](juan-027/feature-027-bu-fa-sang.md)** 萧望之引《春秋》不伐丧的故事，主张吊问扶弱；朝见时又主张以客礼相待，让而不臣。 | [《通鉴》卷二十七，五鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·萧望之传》](https://zh.wikisource.org/wiki/漢書/卷078)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094下) |
+| 已成稿 | **[杨恽为什么被处死？](juan-027/feature-027-yang-yun.md)** 杨恽免官后回孙会宗的信里有一首诗，日食之后被人告发，信成了大逆不道的证据。 | [《通鉴》卷二十七，五鳳四年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·司马迁传》](https://zh.wikisource.org/wiki/漢書/卷066) |
+| 已成稿 | **[严延年为什么被称为「屠伯」？](juan-027/feature-027-tu-bo.md)** 严延年摧折豪强，冬季处决囚犯血流数里；他的母亲说，人不可以独断杀人。 | [《通鉴》卷二十七，神爵四年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·酷吏传》](https://zh.wikisource.org/wiki/漢書/卷090) |
+| 已成稿 | **[麒麟阁功臣像为什么只有霍光不写名字？](juan-027/feature-027-qilin.md)** 十一人以中兴辅佐为标准入选，霍光列在第一位，只有他不写名字。 | [《通鉴》卷二十七，甘露三年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·李广苏建传》](https://zh.wikisource.org/wiki/漢書/卷054) |
+| 已成稿 | **[宣帝为什么说「乱我家者太子也」？](juan-027/feature-027-han-jia.md)** 太子进言任用儒生，宣帝说汉家的制度本是霸王道杂用。 | [《通鉴》卷二十七，甘露元年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·元帝纪》](https://zh.wikisource.org/wiki/漢書/卷009) |
+| 已成稿 | **[韩延寿为什么被处死？](juan-027/feature-027-han-yanshou.md)** 韩延寿与萧望之互相查究，罪名落在东郡检阅骑士的僭越上。 | [《通鉴》卷二十七，五鳳元年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
+| 已成稿 | **[耿寿昌为什么设置常平仓？](juan-027/feature-027-chang-ping.md)** 谷贱伤农，耿寿昌在边郡筑仓，谷贱时增价买进，谷贵时减价卖出。 | [《通鉴》卷二十七，五鳳四年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[石渠阁会议为什么增设博士？](juan-027/feature-027-shi-qu.md)** 宣帝召诸儒讲论五经异同，亲自裁决，每一经从此不止一家博士。 | [《通鉴》卷二十七，甘露三年](https://zh.wikisource.org/wiki/資治通鑑/卷027)；[《汉书·宣帝纪》](https://zh.wikisource.org/wiki/漢書/卷008)；[《汉书·儒林传》](https://zh.wikisource.org/wiki/漢書/卷088) |
+
+## 卷二十八《汉纪二十》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[萧望之为什么自杀？](juan-028/feature-028-xiao-wangzhi.md)** 元帝不知道「召致廷尉」就是下狱，批准了石显的奏章；第二次，石显保证萧望之不会有性命之忧。 | [《通鉴》卷二十八，初元二年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·萧望之传》](https://zh.wikisource.org/wiki/漢書/卷078)；[《汉书·佞幸传》](https://zh.wikisource.org/wiki/漢書/卷093) |
+| 已成稿 | **[元帝为什么放弃珠崖郡？](juan-028/feature-028-zhu-ya.md)** 贾捐之算出远征的费用，于定国算出此前的伤亡，元帝把万民的饥饿放在远蛮之先。 | [《通鉴》卷二十八，初元三年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·贾捐之传》](https://zh.wikisource.org/wiki/漢書/卷064下)；[《汉书·地理志》](https://zh.wikisource.org/wiki/漢書/卷028) |
+| 已成稿 | **[贡禹为什么只谈节俭？](juan-028/feature-028-gong-yu.md)** 贡禹历数宫室、厩马、陵园的浪费，元帝照办了一部分；司马光问他为什么不说石显专权。 | [《通鉴》卷二十八，初元元年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·王贡两龚鲍传》](https://zh.wikisource.org/wiki/漢書/卷072) |
+| 已成稿 | **[元帝为什么把政事交给宦官？](juan-028/feature-028-shi-xian.md)** 元帝认为宦官没有宫外的党羽，可以信任；萧望之主张罢除中书宦官，元帝不听。 | [《通鉴》卷二十八，初元二年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·佞幸传》](https://zh.wikisource.org/wiki/漢書/卷093) |
+| 已成稿 | **[冯奉世为什么坚持要六万人？](juan-028/feature-028-feng-fengshi.md)** 兵少则败，败则再发；冯奉世主张一次多发兵，一个月解决。 | [《通鉴》卷二十八，永光二年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·冯奉世传》](https://zh.wikisource.org/wiki/漢書/卷079) |
+| 已成稿 | **[盐铁官为什么罢而复置？](juan-028/feature-028-yan-tie.md)** 儒生说盐铁官与民争利，三年后国库不足，又只恢复盐铁官。 | [《通鉴》卷二十八，初元五年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[匡衡为什么说大赦无用？](juan-028/feature-028-kuang-heng.md)** 匡衡认为风俗贪财贱义，根源在朝廷；不改变风俗，年年大赦也没有用。 | [《通鉴》卷二十八，永光二年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·匡衡传》](https://zh.wikisource.org/wiki/漢書/卷081) |
+| 已成稿 | **[元帝为什么保不住周堪、张猛？](juan-028/feature-028-zheng-peng.md)** 郑朋、杨兴、诸葛丰先称誉后告发，元帝心里器重周堪，又不知道该相信谁。 | [《通鉴》卷二十八，初元二年、永光二年](https://zh.wikisource.org/wiki/資治通鑑/卷028)；[《汉书·刘向传》](https://zh.wikisource.org/wiki/漢書/卷036) |
+
+## 卷二十九《汉纪二十一》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[京房为什么制定考功课吏法？](juan-029/feature-029-jing-fang.md)** 京房以灾异进言，主张用可以核查的功劳代替毁誉来选取官吏；元帝倾向他，公卿和刺史都认为不可行。 | [《通鉴》卷二十九，建昭二年、三年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·京房传》](https://zh.wikisource.org/wiki/漢書/卷075) |
+| 已成稿 | **[陈汤为什么假托朝廷命令出兵？](juan-029/feature-029-jiao-zhi.md)** 陈汤料定朝廷不会批准，独自发动军队；回来以后封赏久议不决，荀悦论矫制的轻重。 | [《通鉴》卷二十九，建昭三年、四年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+| 已成稿 | **[王昭君为什么出塞？](juan-029/feature-029-zhao-jun.md)** 呼韩邪单于请求做汉朝的女婿，元帝以后宫良家子王昭君赐给他；史书没有记下她自己的话。 | [《通鉴》卷二十九，竟寧元年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094下)；[《汉书·元帝纪》](https://zh.wikisource.org/wiki/漢書/卷009) |
+| 已成稿 | **[侯应为什么反对罢除边塞？](juan-029/feature-029-hou-ying.md)** 侯应说了十条，其中五条说的是汉朝自己的百姓和降民，元帝全部采纳。 | [《通鉴》卷二十九，竟寧元年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094下) |
+| 已成稿 | **[元帝为什么没有换太子？](juan-029/feature-029-shi-dan.md)** 元帝几次拿景帝立胶东王的旧事询问尚书，史丹伏在青蒲上以死相争，元帝说并没有这样的议论。 | [《通鉴》卷二十九，竟寧元年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·王商史丹傅喜传》](https://zh.wikisource.org/wiki/漢書/卷082) |
+| 已成稿 | **[冯婕妤为什么挡熊？](juan-029/feature-029-dang-xiong.md)** 冯婕妤说猛兽抓到一个人就会停下来；三十年后，这句话被审讯者用来逼她认罪。 | [《通鉴》卷二十九，建昭元年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下) |
+| 已成稿 | **[元帝为什么毁除宗庙？](juan-029/feature-029-zong-miao.md)** 宗庙有一百七十六所，一年进献食物两万多次；贡禹依据亲尽则毁的古礼提议，此后毁而复复。 | [《通鉴》卷二十九，永光四年、五年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·韦贤传》](https://zh.wikisource.org/wiki/漢書/卷073) |
+| 已成稿 | **[石显为什么能长期取信于元帝？](juan-029/feature-029-shi-xian-2.md)** 石显事先取得皇帝的许可，再让被告发的罪状落空；又结纳名儒贡禹来挽回名声。 | [《通鉴》卷二十九，建昭二年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·佞幸传》](https://zh.wikisource.org/wiki/漢書/卷093) |
+| 已成稿 | **[匡衡为什么劝元帝「遵制扬功」？](juan-029/feature-029-zun-zhi.md)** 匡衡认为继体之君的本分是遵从先帝的制度，改变制度使群臣互相指责。 | [《通鉴》卷二十九，永光五年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·匡衡传》](https://zh.wikisource.org/wiki/漢書/卷081) |
+| 已成稿 | **[班彪为什么说元帝「牵制文义」？](juan-029/feature-029-ban-biao.md)** 班彪从家中长辈听到对元帝的印象：多才多艺而优游不断，宽厚恭俭。 | [《通鉴》卷二十九，竟寧元年](https://zh.wikisource.org/wiki/資治通鑑/卷029)；[《汉书·元帝纪》](https://zh.wikisource.org/wiki/漢書/卷009) |
+
+## 卷三十《汉纪二十二》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[王氏五侯为什么同日封？](juan-030/feature-030-wu-hou.md)** 黄雾四塞，谏大夫说是太后诸弟无功封侯招来的警告；五年后，五位舅舅同日封侯。 | [《通鉴》卷三十，建始元年、河平二年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·元后传》](https://zh.wikisource.org/wiki/漢書/卷098) |
+| 已成稿 | **[王凤为什么能专权？](juan-030/feature-030-wang-feng.md)** 成帝想任命刘歆，左右说还没有告知大将军；杜钦拿周公、穰侯、武安侯三件事告诫王凤。 | [《通鉴》卷三十，陽朔三年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·元后传》](https://zh.wikisource.org/wiki/漢書/卷098)；[《汉书·杜周传》](https://zh.wikisource.org/wiki/漢書/卷060) |
+| 已成稿 | **[王章为什么死？](juan-030/feature-030-wang-zhang.md)** 王章借日食进言，推荐冯野王代替王凤；太后不食，罪名落在比附夷狄、依附诸侯上。 | [《通鉴》卷三十，陽朔元年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·元后传》](https://zh.wikisource.org/wiki/漢書/卷098)；[《汉书·杜周传》](https://zh.wikisource.org/wiki/漢書/卷060) |
+| 已成稿 | **[王商为什么被罢相？](juan-030/feature-030-wang-shang.md)** 王商追查王凤姻亲的郡灾，王凤指使耿定告发他的闺门之事；罢相三日，吐血而死。 | [《通鉴》卷三十，河平四年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·王商史丹傅喜传》](https://zh.wikisource.org/wiki/漢書/卷082) |
+| 已成稿 | **[黄河为什么在金堤决口？](juan-030/feature-030-jin-di.md)** 屯氏河淤塞，一条黄河承担几条河的水量；冯逡主张疏通，许商认为费用不足。 | [《通鉴》卷三十，建始四年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·沟洫志》](https://zh.wikisource.org/wiki/漢書/卷029) |
+| 已成稿 | **[许皇后为什么被减省费用？](juan-030/feature-030-jiao-fang.md)** 谷永、刘向把日食地震归因于后宫专宠，成帝减省椒房费用；皇后争的是削减的方式。 | [《通鉴》卷三十，鴻嘉元年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下)；[《汉书·谷永杜邺传》](https://zh.wikisource.org/wiki/漢書/卷085) |
+| 已成稿 | **[陈汤为什么说乌孙之围不必忧虑？](juan-030/feature-030-wu-sun-bing.md)** 胡兵五人当汉兵一人，围城的敌兵不足以胜过段会宗；陈汤屈指计算，说五天之内必有好消息。 | [《通鉴》卷三十，建始四年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+| 已成稿 | **[成帝为什么把郊祀迁回长安？](juan-030/feature-030-nan-bei-jiao.md)** 匡衡依据经传和古制，主张罢除甘泉、汾阴和雍地五畤，在长安南北郊祭天地。 | [《通鉴》卷三十，建始元年、二年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·郊祀志》](https://zh.wikisource.org/wiki/漢書/卷025) |
+| 已成稿 | **[杜钦为什么建议不送罽宾使者？](juan-030/feature-030-ji-bin.md)** 罽宾的使者都是商人，路途要翻越县度；杜钦划出皮山为界，使者到那里就回来。 | [《通鉴》卷三十，河平四年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096上) |
+| 已成稿 | **[谷永、杜钦为什么把日食归咎于后宫？](juan-030/feature-030-hou-gong.md)** 日食地震同日发生，谷永说内宠太盛妨害继承人，请皇帝使众妾人人更进。 | [《通鉴》卷三十，建始三年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·谷永杜邺传》](https://zh.wikisource.org/wiki/漢書/卷085) |
+| 已成稿 | **[王尊为什么被起用为京兆尹？](juan-030/feature-030-wang-zun.md)** 南山群盗一年多抓不到，王凤推荐王尊，一个月内盗贼肃清；后来湖县三老上书为他申辩。 | [《通鉴》卷三十，建始四年](https://zh.wikisource.org/wiki/資治通鑑/卷030)；[《汉书·赵尹韩张两王传》](https://zh.wikisource.org/wiki/漢書/卷076) |
+
+## 卷三十一《汉纪二十三》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[王凤为什么推荐王音而不推荐王谭？](juan-031/feature-031-wang-yin.md)** 王凤说王谭等人行为奢侈僭越，不能做表率；王音敬重王凤，卑恭得像儿子一样。 | [《通鉴》卷三十一，陽朔三年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·元后传》](https://zh.wikisource.org/wiki/漢書/卷098) |
+| 已成稿 | **[昌陵为什么营建五年而罢？](juan-031/feature-031-chang-ling.md)** 昌陵建在低处，靠外来的土堆成山；主管官员说客土不能保全幽冥的灵魂，刘向主张薄葬。 | [《通鉴》卷三十一，永始元年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·成帝纪》](https://zh.wikisource.org/wiki/漢書/卷010)；[《汉书·楚元王传》](https://zh.wikisource.org/wiki/漢書/卷036) |
+| 已成稿 | **[赵飞燕为什么能立为皇后？](juan-031/feature-031-zhao-feiyan.md)** 太后嫌她出身微贱，淳于长在东宫传话一年多；刘辅上书抗议，被判处鬼薪。 | [《通鉴》卷三十一，永始元年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下) |
+| 已成稿 | **[王莽为什么被封新都侯？](juan-031/feature-031-wang-mang.md)** 王莽孤贫，屈己下人，侍候王凤的病；叔父让出食邑，名士替他说话。 | [《通鉴》卷三十一，永始元年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·王莽传》](https://zh.wikisource.org/wiki/漢書/卷099上) |
+| 已成稿 | **[刘向为什么作《列女传》《新序》《说苑》？](juan-031/feature-031-lie-nv.md)** 刘向认为王教由内及外，从亲近的人开始；成帝不能全部采用。 | [《通鉴》卷三十一，永始元年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·楚元王传》](https://zh.wikisource.org/wiki/漢書/卷036) |
+| 已成稿 | **[谷永为什么敢把灾异归到皇帝身上？](juan-031/feature-031-gu-yong.md)** 太后和几位舅舅忧虑成帝溺于宴乐，推动谷永借着天变进谏；成帝先怒后悔。 | [《通鉴》卷三十一，永始二年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·谷永杜邺传》](https://zh.wikisource.org/wiki/漢書/卷085) |
+| 已成稿 | **[梅福为什么上书论士？](juan-031/feature-031-mei-fu.md)** 王章因直言被杀，天下以进言为鉴戒；梅福说士者是国之重器，请求广开言路。 | [《通鉴》卷三十一，永始三年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·杨胡朱梅云传》](https://zh.wikisource.org/wiki/漢書/卷067) |
+| 已成稿 | **[班伯为什么借屏风进谏？](juan-031/feature-031-ban-bo.md)** 屏风上画着纣王醉抱妲己，班伯说《诗》《书》淫乱的告诫，根源都在于酒。 | [《通鉴》卷三十一，永始二年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·叙传》](https://zh.wikisource.org/wiki/漢書/卷100上) |
+| 已成稿 | **[王氏五侯为什么争为奢侈？](juan-031/feature-031-wu-hou-chi.md)** 王商凿穿长安城引水行船，王根筑土山渐台模仿白虎殿；成帝引用薄昭的故事恐吓他们。 | [《通鉴》卷三十一，鴻嘉三年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·元后传》](https://zh.wikisource.org/wiki/漢書/卷098) |
+| 已成稿 | **[王音为什么借野鸡进谏？](juan-031/feature-031-fei-zhi.md)** 野鸡飞集在庭中，登上承明殿；王音说这是上天的谴责，成帝怀疑有人故意做的。 | [《通鉴》卷三十一，鴻嘉二年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·五行志》](https://zh.wikisource.org/wiki/漢書/卷027) |
+| 已成稿 | **[朱博为什么治郡有效？](juan-031/feature-031-zhu-bo.md)** 朱博让属县任用当地的豪杰做大吏，用赏罚约束他们；他不爱诸生，奉行律令。 | [《通鉴》卷三十一，永始二年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·薛宣朱博传》](https://zh.wikisource.org/wiki/漢書/卷083) |
+| 已成稿 | **[孔光为什么不说温室省中的树？](juan-031/feature-031-kong-guang.md)** 孔光掌管枢机十多年，不迎合旨意，也不强行谏诤；有人问他宫中的树，他沉默不答。 | [《通鉴》卷三十一，永始二年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·匡衡张禹孔光马宫传》](https://zh.wikisource.org/wiki/漢書/卷081) |
+| 已成稿 | **[班婕妤为什么辞辇？](juan-031/feature-031-ban-jieyu.md)** 班婕妤说贤圣的君主身旁都是名臣；太后把她比作樊姬。 | [《通鉴》卷三十一，鴻嘉三年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下) |
+| 已成稿 | **[许皇后为什么被废？](juan-031/feature-031-xu-hou.md)** 赵飞燕告发她用媚道诅咒后宫；她是否真的用过媚道，材料没有记下证据。 | [《通鉴》卷三十一，鴻嘉三年](https://zh.wikisource.org/wiki/資治通鑑/卷031)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下) |
+
+## 卷三十二《汉纪二十四》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[朱云为什么请斩张禹？](juan-032/feature-032-zhu-yun.md)** 朱云说满朝大臣尸位素餐，请斩佞臣一人；他攀折殿槛，成帝留下折槛表彰直臣。 | [《通鉴》卷三十二，元延元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·杨胡朱梅云传》](https://zh.wikisource.org/wiki/漢書/卷067) |
+| 已成稿 | **[张禹为什么替王氏说话？](juan-032/feature-032-zhang-yu.md)** 成帝拿天变问张禹，张禹说灾异深远难见，新学小生乱道误人。 | [《通鉴》卷三十二，元延元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·匡衡张禹孔光马宫传》](https://zh.wikisource.org/wiki/漢書/卷081) |
+| 已成稿 | **[定陶王为什么被立为太子？](juan-032/feature-032-ding-tao.md)** 定陶王尽从傅、相、中尉，中山王独从傅；傅太后贿赂赵昭仪和王根，孔光主张兄终弟及。 | [《通鉴》卷三十二，元延四年、綏和元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·哀帝纪》](https://zh.wikisource.org/wiki/漢書/卷011)；[《汉书·匡衡张禹孔光马宫传》](https://zh.wikisource.org/wiki/漢書/卷081) |
+| 已成稿 | **[淳于长为什么败亡？](juan-032/feature-032-chunyu-chang.md)** 淳于长收受许皇后的财物，假称替她进言；王莽向太后告发，红阳侯替他求情反而引起怀疑。 | [《通鉴》卷三十二，綏和元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·佞幸传》](https://zh.wikisource.org/wiki/漢書/卷093) |
+| 已成稿 | **[王莽为什么继任大司马？](juan-032/feature-032-wang-mang-2.md)** 王莽首先揭发淳于长，王根推荐他代替自己；他的妻子围着布裙迎接公卿夫人。 | [《通鉴》卷三十二，綏和元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·王莽传》](https://zh.wikisource.org/wiki/漢書/卷099上) |
+| 已成稿 | **[刺史为什么改成州牧？](juan-032/feature-032-zhou-mu.md)** 何武说刺史位下大夫而临二千石，轻重不相称；四年后朱博奏复刺史。 | [《通鉴》卷三十二，綏和元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·薛宣朱博传》](https://zh.wikisource.org/wiki/漢書/卷083) |
+| 已成稿 | **[刘向为什么请立辟雍？](juan-032/feature-032-bi-yong.md)** 犍为得古磬十六枚，刘向说朝廷敢于杀人、不敢于养人；辟雍勘定了地址，没有动工。 | [《通鉴》卷三十二，元延元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·礼乐志》](https://zh.wikisource.org/wiki/漢書/卷022) |
+| 已成稿 | **[谷永对策为什么说「三难异科」？](juan-032/feature-032-san-nan.md)** 谷永说三种灾难同时到来，请成帝不要批准加赋。 | [《通鉴》卷三十二，元延元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·谷永杜邺传》](https://zh.wikisource.org/wiki/漢書/卷085) |
+| 已成稿 | **[段会宗为什么杀番丘？](juan-032/feature-032-fan-qiu.md)** 汉朝遗憾没有亲自诛杀末振将，段会宗带三十名弩手诛杀他的太子。 | [《通鉴》卷三十二，元延二年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·傅常郑甘陈段传》](https://zh.wikisource.org/wiki/漢書/卷070) |
+| 已成稿 | **[郭舜为什么主张与康居绝交？](juan-032/feature-032-kang-ju.md)** 康居不肯拜使者，遣子入侍只是为了做买卖；汉朝不肯断绝。 | [《通鉴》卷三十二，元延二年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096下) |
+| 已成稿 | **[夏侯藩为什么向单于求地？](juan-032/feature-032-xiahou-fan.md)** 成帝想要匈奴突入张掖的土地，旨意只由王根口头传给夏侯藩；事情败露后夏侯藩被贬。 | [《通鉴》卷三十二，綏和元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094下) |
+| 已成稿 | **[岷山崩为什么让刘向说「殆必亡矣」？](juan-032/feature-032-min-shan.md)** 刘向拿岐山崩、三川竭作比，认为汉朝兴起之地的山崩川竭是亡国之兆。 | [《通鉴》卷三十二，元延三年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·五行志》](https://zh.wikisource.org/wiki/漢書/卷027) |
+| 已成稿 | **[梁王刘立为什么「禽兽行」而不治？](juan-032/feature-032-liang-wang.md)** 主管官员揭发梁王的私事，谷永说审查的对象本来是恶言，成帝搁置不加追究。 | [《通鉴》卷三十二，元延元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·文三王传》](https://zh.wikisource.org/wiki/漢書/卷047) |
+| 已成稿 | **[王立为什么不能辅政？](juan-032/feature-032-wang-li.md)** 王立占垦草田几百顷，索取一万万以上，孙宝揭发，成帝越过他任用王根。 | [《通鉴》卷三十二，綏和元年](https://zh.wikisource.org/wiki/資治通鑑/卷032)；[《汉书·孙宝传》](https://zh.wikisource.org/wiki/漢書/卷077) |
+
+## 卷三十三《汉纪二十五》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[翟方进为什么被逼自杀？](juan-033/feature-033-zhai-fangjin.md)** 火星停留在心宿，李寻说大臣应当承当灾异；成帝赐册书责备他，赐上尊酒和牛，他当天自杀。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·翟方进传》](https://zh.wikisource.org/wiki/漢書/卷084) |
+| 已成稿 | **[成帝为什么暴崩？](juan-033/feature-033-cheng-di-beng.md)** 成帝清晨穿衣时突然不能说话，几个时辰后去世；民间归罪于赵昭仪，赵昭仪自杀。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下)；[《汉书·成帝纪》](https://zh.wikisource.org/wiki/漢書/卷010) |
+| 已成稿 | **[傅太后为什么一定要称尊号？](juan-033/feature-033-fu-tai-hou.md)** 傅太后是哀帝的祖母，在礼制上只是藩王的王后；董宏建议立为帝太后，王莽、师丹弹劾。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·哀帝纪》](https://zh.wikisource.org/wiki/漢書/卷011)；[《汉书·王莽传》](https://zh.wikisource.org/wiki/漢書/卷099上) |
+| 已成稿 | **[王莽为什么因傅太后的席位而罢退？](juan-033/feature-033-wang-mang-xi.md)** 王莽说傅太后是藩妾，不能与太皇太后并列；傅太后不肯赴宴，王莽罢退回家。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·王莽传》](https://zh.wikisource.org/wiki/漢書/卷099上) |
+| 已成稿 | **[限田限奴婢为什么没有实行？](juan-033/feature-033-xian-tian.md)** 孔光、何武奏请占田不得超过三十顷，奴婢不得超过三十人；丁氏、傅氏和董贤都感到不便。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024) |
+| 已成稿 | **[贾让为什么献治河三策？](juan-033/feature-033-jia-rang.md)** 贾让说筑堤是百姓自己招致沉溺，上策是迁徙百姓，放开黄河使它北入大海。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·沟洫志》](https://zh.wikisource.org/wiki/漢書/卷029) |
+| 已成稿 | **[刘歆为什么说九家出于王道既微？](juan-033/feature-033-jiu-jia.md)** 刘歆把诸子分为九流，说它们都是《六经》的支派和末流。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·艺文志》](https://zh.wikisource.org/wiki/漢書/卷030) |
+| 已成稿 | **[哀帝为什么罢除乐府？](juan-033/feature-033-yue-fu.md)** 哀帝引孔子的话说郑声淫，罢除乐府官；百姓依然沉湎其中。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·礼乐志》](https://zh.wikisource.org/wiki/漢書/卷022) |
+| 已成稿 | **[冯太后为什么被诬自杀？](juan-033/feature-033-feng-tai-hou.md)** 张由诬告中山太后诅咒皇帝，史立拿当年挡熊的事逼她认罪。 | [《通鉴》卷三十三，建平元年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下) |
+| 已成稿 | **[耿育为什么替成帝辩护？](juan-033/feature-033-geng-yu.md)** 耿育说成帝杀死皇子是有意的安排，哀帝因此没有彻底追查。 | [《通鉴》卷三十三，建平元年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·外戚传》](https://zh.wikisource.org/wiki/漢書/卷097下) |
+| 已成稿 | **[师丹为什么被罢免？](juan-033/feature-033-shi-dan.md)** 师丹的密封奏章被吏私下抄写流传，廷尉弹劾他大不敬。 | [《通鉴》卷三十三，建平元年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·何武王嘉师丹传》](https://zh.wikisource.org/wiki/漢書/卷086) |
+| 已成稿 | **[孝武帝的庙为什么没有毁？](juan-033/feature-033-wu-di-miao.md)** 五十三人说亲情已尽应当毁弃，王舜、刘歆说有功德的可以尊为宗。 | [《通鉴》卷三十三，綏和二年](https://zh.wikisource.org/wiki/資治通鑑/卷033)；[《汉书·韦贤传》](https://zh.wikisource.org/wiki/漢書/卷073) |
+
+## 卷三十四《汉纪二十六》的选题记录
+
+| 状态 | 题目与选择理由 | 原文与对读材料 |
+| --- | --- | --- |
+| 已成稿 | **[傅喜为什么被罢免？](juan-034/feature-034-fu-xi.md)** 丁、傅宗族嫉妒傅喜的恭俭，傅太后要称尊号而傅喜不同意；朱博、傅晏诋毁他。 | [《通鉴》卷三十四，建平二年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·王商史丹傅喜传》](https://zh.wikisource.org/wiki/漢書/卷082) |
+| 已成稿 | **[朱博为什么奏复御史大夫？](juan-034/feature-034-zhu-bo.md)** 朱博说官员应当按次序由御史大夫升任丞相，大司空的官职可以罢除。 | [《通鉴》卷三十四，建平二年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·薛宣朱博传》](https://zh.wikisource.org/wiki/漢書/卷083) |
+| 已成稿 | **[钟鸣为什么被当作鼓妖？](juan-034/feature-034-gu-yao.md)** 朱博、赵玄接受策书时有大声如钟鸣，李寻、扬雄都说新任的执政大臣会有灾祸。 | [《通鉴》卷三十四，建平二年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·五行志》](https://zh.wikisource.org/wiki/漢書/卷027)；[《汉书·李寻传》](https://zh.wikisource.org/wiki/漢書/卷075) |
+| 已成稿 | **[夏贺良为什么被诛？](juan-034/feature-034-xia-heliang.md)** 夏贺良说汉朝应当重新受命，哀帝改元太初；一个月后病没有好，夏贺良被诛。 | [《通鉴》卷三十四，建平二年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·李寻传》](https://zh.wikisource.org/wiki/漢書/卷075)；[《汉书·哀帝纪》](https://zh.wikisource.org/wiki/漢書/卷011) |
+| 已成稿 | **[西王母为什么在关东流行？](juan-034/feature-034-xi-wang-mu.md)** 关东百姓传递符筹，经过二十六个郡国到达京师，祭祀西王母求不死。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·五行志》](https://zh.wikisource.org/wiki/漢書/卷027) |
+| 已成稿 | **[董贤为什么受宠？](juan-034/feature-034-dong-xian.md)** 哀帝为董贤割断衣袖，为他修建大第，赐给武库的兵器；毋将隆奏请收回。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·佞幸传》](https://zh.wikisource.org/wiki/漢書/卷093)；[《汉书·盖诸葛刘郑孙毋将何传》](https://zh.wikisource.org/wiki/漢書/卷077) |
+| 已成稿 | **[鲍宣为什么说百姓有七亡七死？](juan-034/feature-034-bao-xuan.md)** 鲍宣列出百姓的七种逃亡和七种死法，请求罢退息夫躬、孙宠，征召傅喜。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·王贡两龚鲍传》](https://zh.wikisource.org/wiki/漢書/卷072) |
+| 已成稿 | **[扬雄为什么谏阻拒绝单于朝见？](juan-034/feature-034-yang-xiong.md)** 有人说单于从上游来会带来丧事，扬雄说拒绝朝见会使汉朝与匈奴产生嫌隙。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·匈奴传》](https://zh.wikisource.org/wiki/漢書/卷094下) |
+| 已成稿 | **[王嘉为什么反对息夫躬的建议？](juan-034/feature-034-wang-jia.md)** 息夫躬建议斩一个郡守来回应灾异，王嘉说回应上天要靠实际。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·何武王嘉师丹传》](https://zh.wikisource.org/wiki/漢書/卷086)；[《汉书·蒯伍江息夫传》](https://zh.wikisource.org/wiki/漢書/卷045) |
+| 已成稿 | **[东平王为什么被废？](juan-034/feature-034-dong-ping.md)** 息夫躬、孙宠告发东平王在自立的石头旁祭祀诅咒皇帝，因此封侯。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·息夫躬传》](https://zh.wikisource.org/wiki/漢書/卷045)；[《汉书·文三王传》](https://zh.wikisource.org/wiki/漢書/卷047) |
+| 已成稿 | **[郑崇为什么死在狱中？](juan-034/feature-034-zheng-chong.md)** 郑崇反对封傅商和董贤受宠，赵昌告发他与宗室往来；他说臣门如市，臣心如水。 | [《通鉴》卷三十四，建平四年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·盖诸葛刘郑孙毋将何传》](https://zh.wikisource.org/wiki/漢書/卷077) |
+| 已成稿 | **[平当为什么不肯受侯印？](juan-034/feature-034-ping-dang.md)** 平当病重，认为起来接受侯印再死去是死有余罪。 | [《通鉴》卷三十四，建平三年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·隽疏于薛平彭传》](https://zh.wikisource.org/wiki/漢書/卷071) |
+| 已成稿 | **[王嘉为什么论二千石？](juan-034/feature-034-er-qian-shi.md)** 王嘉说郡守比古代的诸侯还重要，却经常被弹劾更换，没有人肯尽力。 | [《通鉴》卷三十四，建平三年](https://zh.wikisource.org/wiki/資治通鑑/卷034)；[《汉书·何武王嘉师丹传》](https://zh.wikisource.org/wiki/漢書/卷086) |
