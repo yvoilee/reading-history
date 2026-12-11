@@ -6,7 +6,7 @@ This workspace publishes historical readings of China's dynastic histories, begi
 
 ## Base Text
 
-Follow [SOURCES.md](SOURCES.md) when adding a volume or settling a reading. The main text is transcribed from a fixed Wikisource revision. Before translating a new volume, run `scripts/crosscheck.py` against two reference texts of independent origin, then confirm every unexplained difference against page images of an early printed edition before changing anything. The reference texts and the edition used as arbiter differ from book to book; the ones for the Zizhi Tongjian are listed in `books/tongjian/README.md`. Record a confirmed correction as `〔改字〕(原字)` with a collation note stating the evidence, and say in the source note that the site corrected it. Never copy text from a modern edition or from a file obtained through a shadow library.
+Follow [SOURCES.md](SOURCES.md) when adding a volume or settling a reading. The main text is transcribed from a fixed Wikisource revision. Before translating a new volume, run `scripts/crosscheck.py` against two reference texts of independent origin, then settle every unexplained difference against the annotated edition named in the book's `README.md` before changing anything. For the Zizhi Tongjian that edition is the Zhonghua Book Company printing of the Hu Sanxing annotated text; checking page images of an early printed edition is not required. Record a settled correction as `〔改字〕(原字)` with a collation note stating the evidence, and say in the source note that the site corrected it. Never copy text from a modern edition or from a file obtained through a shadow library.
 
 ## Writing and Naming
 
