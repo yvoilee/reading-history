@@ -60,7 +60,7 @@ kicker: 资治通鉴 · 卷二十九
 
 </details>
 
-**5**　復鹽鐵官；置博士弟子員千人。以用度不足，民多復除，無以給中外繇役故也。
+**5**　[復鹽鐵官]{#fu-yan-tie}；置博士弟子員千人。以用度不足，民多復除，無以給中外繇役故也。
 
 <details class="translation">
 <summary aria-label="本段译文">译</summary>
