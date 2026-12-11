@@ -100,8 +100,10 @@ def skeleton(wikitext, args):
         line = line.strip()
         if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line):
             continue
-        # __TOC__ and the page label that some volumes carry, as [[資治通鑑]] 第032卷, are not text.
-        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]|\[\[[^\]]+\]\]\s*第[〇零一二三四五六七八九\d]+卷|資治通鑑\s*第[〇零一二三四五六七八九\d]+卷', line):
+        # __TOC__ and the page label that some volumes carry, as [[資治通鑑]] 第032卷, are not text;
+        # nor is the bare reign label that stands above a year heading, as 孝哀皇帝上.
+        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]|\[\[[^\]]+\]\]\s*第[〇零一二三四五六七八九\d]+卷|資治通鑑\s*第[〇零一二三四五六七八九\d]+卷', line) \
+                or any(re.fullmatch(re.escape(name) + r'[上中下]*', line) for name in args.reign):
             continue
         # The span line is bold in the wikitext; a few volumes add a full stop or the label 【漢紀二十四】.
         if line.startswith("'''起"):
