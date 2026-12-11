@@ -22,4 +22,4 @@ feature: true
 
 《汉书·西域传》的康居条记有郭舜的上言，文字与《通鉴》基本相同。
 
-[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096下) · [返回卷三十二专题目录](juan-032.html#guide)
+[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096上) · [返回卷三十二专题目录](juan-032.html#guide)
