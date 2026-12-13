@@ -102,11 +102,14 @@ def skeleton(wikitext, args):
         # Some headings read 王四十年, having lost the ruler's name; borrow the reigning one.
         ruler, year = YEAR_IN_LABEL.match(label).groups()
         # Others carry the reign before the era, as 孝成皇帝上之上陽朔三年; the heading keeps the era alone.
+        # The part between the reign and the era is 上, 中, 下 or 之; the era 中元 begins with one of them,
+        # so the shortest run of markers that leaves a known era is taken.
         for name in sorted(args.reign, key=len, reverse=True):
-            rest = re.fullmatch(r'[上中下之]*(.*)', ruler[len(name):]) if ruler.startswith(name) else None
-            if re.sub(r'[上中下之]+$', '', name) == name and rest and rest.group(1) in args.reign:
+            tail = ruler[len(name):] if ruler.startswith(name) else None
+            era = next((tail[k:] for k in range(len(tail) + 1) if set(tail[:k]) <= set('上中下之') and tail[k:] in args.reign), None) if tail is not None else None
+            if re.sub(r'[上中下之]+$', '', name) == name and era:
                 start_reign(name)
-                label = rest.group(1) + year
+                label = era + year
                 out.extend([year_heading(label, note_text), ''])
                 return
         # 文帝前二年 / 文帝後元年 name one reign; the 前 and 後 belong to the year.
