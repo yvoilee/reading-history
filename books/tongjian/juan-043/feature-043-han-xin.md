@@ -22,4 +22,4 @@ feature: true
 
 《后汉书·伏侯宋蔡冯赵牟韩列传》记有韩歆的简短生平。
 
-[《后汉书·伏侯宋蔡冯赵牟韩列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷26) · [返回卷四十三专题目录](juan-043.html#guide)
+[《后汉书·伏侯宋蔡冯赵牟韦列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷26) · [返回卷四十三专题目录](juan-043.html#guide)

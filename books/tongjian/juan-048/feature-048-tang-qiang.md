@@ -22,4 +22,4 @@ feature: true
 
 《后汉书·和帝纪》记有这件事。
 
-[《后汉书·和帝纪》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷4) · [返回卷四十八专题目录](juan-048.html#guide)
+[《后汉书·孝和孝殇帝纪》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷4) · [返回卷四十八专题目录](juan-048.html#guide)
