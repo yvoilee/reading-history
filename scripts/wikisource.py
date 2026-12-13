@@ -39,16 +39,28 @@ def unmark(text):
 
 
 def year_heading(label, note):
-    """顯王元年 + 癸丑，西元前三六八年 -> a heading anchored to the BC year."""
-    # 一九零年 writes the zero as 零; without it the anchor of 190 would read year-19.
-    year = re.search(r'前([〇零一二三四五六七八九\d]+)年?', note)
+    """顯王元年 + 癸丑，西元前三六八年 -> a heading anchored to the BC year;
+    建武元年 + 乙酉，公元二五年 -> a heading anchored to the year 25."""
+    # 一九零年 writes the zero as 零 and 公元三○年 as a circle; the anchor of 190 and 30 must not read year-19.
+    note = note.replace('○', '〇')
+    year = re.search(r'前([〇零一二三四五六七八九十\d]+)年?', note)
     if not year:
-        raise SystemExit(f'No 西元前 year in heading: {label}')
+        year = re.search(r'公元([〇零一二三四五六七八九十\d]+)年?', note)
+    if not year:
+        raise SystemExit(f'No 西元前 or 西元 year in heading: {label}')
     # The raw volumes write 公元前199年; it becomes 西元前, not 公元西元前.
     note = re.sub(r'(?<!西元)前', '西元前', unmark(note).replace('公元', '西元')).translate(NUMERALS)
     if not note.endswith('年'):
         note += '年'
-    return f'#### {label}（{note}） {{#year-{year.group(1).translate(DIGITS)}}}'
+    return f'#### {label}（{note}） {{#year-{year_number(year.group(1))}}}'
+
+
+def year_number(numeral):
+    """三六八 -> 368; 十 -> 10 and 二三 -> 23 for the years of the common era."""
+    if '十' not in numeral:
+        return numeral.translate(DIGITS)
+    tens, ones = numeral.split('十')
+    return str((1 if tens in ('', '一') else int(tens.translate(DIGITS))) * 10 + (int(ones.translate(DIGITS)) if ones else 0))
 
 
 def skeleton(wikitext, args):
@@ -58,7 +70,7 @@ def skeleton(wikitext, args):
     body = re.split(r'^\{\{footer\b', body, flags=re.M)[0]
     out = ['---', f'title: {args.title}', f'kicker: {args.kicker}', '---', '', '%%INTRO%%', '',
            '## 全卷原文 {#original}', '', '::: {lang="zh-Hant"}', '']
-    paragraphs, notes, reign = [], [], None
+    paragraphs, notes, reign, pending = [], [], None, None
 
     def note(match):
         notes.append(unmark(match.group(1)))
@@ -70,9 +82,13 @@ def skeleton(wikitext, args):
         out.extend([text, '', TRANSLATION.format(n=len(paragraphs) - 1)])
 
     def start_reign(name):
-        nonlocal reign
+        nonlocal reign, pending
         # 赧王中 / 赧王下 and 秦昭襄王 / 昭襄王 all name one reign; keep the first form.
         name = re.sub(r'[上中下之]+$', '', name)
+        # A bare reign label above the year headings, as 世祖光武皇帝上之上, names the reign
+        # where the headings carry the era alone, as 建武元年.
+        if pending and args.reign[pending] == args.reign[name]:
+            name, pending = pending, None
         # A year heading may name 太祖高皇帝 as 高帝; the reign arguments give both one anchor.
         if reign and (args.reign[name] == args.reign[reign] or name in reign or reign in name):
             return
@@ -100,10 +116,14 @@ def skeleton(wikitext, args):
         line = line.strip()
         if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line):
             continue
-        # __TOC__ and the page label that some volumes carry, as [[資治通鑑]] 第032卷, are not text;
-        # nor is the bare reign label that stands above a year heading, as 孝哀皇帝上.
-        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]|\[\[[^\]]+\]\]\s*第[〇零一二三四五六七八九\d]+卷|資治通鑑\s*第[〇零一二三四五六七八九\d]+卷', line) \
-                or any(re.fullmatch(re.escape(name) + r'[上中下]*', line) for name in args.reign):
+        # __TOC__ and the page label that some volumes carry, as [[資治通鑑]] 第032卷, are not text.
+        if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]|\[\[[^\]]+\]\]\s*第[〇零一二三四五六七八九\d]+卷|資治通鑑\s*第[〇零一二三四五六七八九\d]+卷', line):
+            continue
+        # The bare reign label that stands above a year heading, as 孝哀皇帝上, is not text either;
+        # it is kept for the first year heading of that reign.
+        bare = next((name for name in args.reign if re.fullmatch(re.escape(name) + r'[上中下之]*', line)), None)
+        if bare:
+            pending = re.sub(r'[上中下之]+$', '', bare)
             continue
         # The span line is bold in the wikitext; a few volumes add a full stop or the label 【漢紀二十四】.
         if line.startswith("'''起"):
