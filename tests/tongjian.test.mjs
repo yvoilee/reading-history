@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import test from 'node:test';
 
 // Checks that hold for the Zizhi Tongjian alone. Every book is covered by tests/site.test.mjs.
@@ -58,5 +58,15 @@ test('every year heading of the Zizhi Tongjian writes its year once', async () =
     assert.doesNotMatch(chapter, /公元西元/, `${volume.title} does not repeat the era prefix`);
     // The volumes from 36 on are dated in the common era, 西元一年 and later.
     assert.match(chapter, /西元(?:前)?[〇零一二三四五六七八九]+年/, `${volume.title} dates its years`);
+  }
+});
+
+test('no page of the Zizhi Tongjian keeps the link markup of its source', async () => {
+  // The Wikisource text marks a link with double brackets; a book title keeps its name alone.
+  const root = new URL('../books/tongjian/', import.meta.url);
+  const files = (await readdir(root, { recursive: true })).filter(name => name.endsWith('.md'));
+  assert.ok(files.length > 50);
+  for (const name of files) {
+    assert.doesNotMatch(await readFile(new URL(name, root), 'utf8'), /\[\[/, `${name} keeps no [[`);
   }
 });
