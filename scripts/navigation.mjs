@@ -2,8 +2,9 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 // Reads books/catalogue.json and writes into .build/: the menu of the home page, the home page
-// itself, each book's table of contents, and each book's own menu. Inside a book the side column
-// shows that book alone; the home page alone lists every book. Nothing here is edited by hand.
+// itself, each book's table of contents, each book's own menu, and the chapters of every volume.
+// Inside a book the side column shows that book alone; the home page alone lists every book.
+// Nothing here is edited by hand.
 const catalogue = JSON.parse(readFileSync('books/catalogue.json', 'utf8'));
 
 function escape(value) {
@@ -39,30 +40,52 @@ function chapters(book, volume) {
   const markdown = readFileSync(`books/${book.id}/${volume.file}/${volume.file}.md`, 'utf8');
   const original = markdown.match(/^## .*?\{#original\}$([\s\S]*?)^## .*?\{#guide\}$/m);
   if (!original) throw new Error(`Missing original or guide heading in ${volume.file}.md`);
-  const page = `${volume.file}.html`;
   const reigns = [];
   for (const [, level, label, id] of original[1].matchAll(/^(#{3,4}) (.+?) \{#([\w-]+)\}$/gm)) {
     if (level === '###') {
       reigns.push({ title: label, id, years: [] });
     } else {
       if (!reigns.length) throw new Error(`Year before reign in ${volume.file}.md: ${label}`);
-      reigns.at(-1).years.push(link(`${page}#${id}`, label.split('（')[0]));
+      reigns.at(-1).years.push({ label: label.split('（')[0], id });
     }
   }
-  if (!reigns.length) return '';
-  // A section with no dated chapters, as in the Shiji, is linked by its own title.
-  const list = reigns.map(reign => reign.years.length
-    ? group(reign.title, reign.years)
-    : link(`${page}#${reign.id}`, reign.title));
-  // The volume's own entry in the menu already leads to its text, so the list holds only its chapters.
-  return `<ul>\n${list.join('\n')}\n<li>${link(`${page}#guide`, '专题解读')}</li></ul>`;
+  return reigns;
 }
 
-// The menu of one book lists its volumes by part. On a volume's own page that volume opens up.
+// The chapters are plain lists: the reigns and their years are all in view, nothing folds.
+// A section with no dated chapters, as in the Shiji, is linked by its own title.
+function chapterList(page, reigns) {
+  const list = reigns.map(reign => reign.years.length
+    ? `<li><span class="reign">${escape(reign.title)}</span><ul>${reign.years.map(year => `<li>${link(`${page}#${year.id}`, year.label)}</li>`).join('')}</ul></li>`
+    : `<li>${link(`${page}#${reign.id}`, reign.title)}</li>`);
+  // The volume's own entry in the menu already leads to its text, so the list holds only its chapters.
+  return `<ul class="chapters">\n${list.join('\n')}\n<li>${link(`${page}#guide`, '专题解读')}</li></ul>`;
+}
+
+// The chapters of every volume are published beside its page. A page carries the chapters of its own
+// volume only; the chapters of another volume are loaded from this file when a reader opens them.
+function chapterFile(book, volume) {
+  const data = { page: `${volume.file}.html`, reigns: chapters(book, volume) };
+  write(`.build/${book.id}/chapters-${volume.file}.js`,
+    `// The chapters of ${volume.title}, loaded when a reader opens them from the menu of another page.\n`
+    + `window.readingChapters = window.readingChapters || {};\n`
+    + `window.readingChapters[${JSON.stringify(volume.file)}] = ${JSON.stringify(data)};\n`);
+}
+
+// The menu of one book lists its volumes by part. The volume of the page shows its chapters in full;
+// every other volume has a button that opens its chapters in place, apart from the link into the volume.
 function bookMenu(book, current) {
   const parts = [...new Set(book.volumes.map(volume => volume.part))];
-  const items = parts.map(part => group(part, book.volumes.filter(volume => volume.part === part)
-    .map(volume => link(`${volume.file}.html`, volume.title) + (volume.file === current ? chapters(book, volume) : '')), true));
+  const entry = volume => {
+    const title = link(`${volume.file}.html`, volume.title);
+    if (volume.file === current) {
+      return title.replace('<a ', '<a aria-current="page" ') + chapterList(`${volume.file}.html`, chapters(book, volume));
+    }
+    const id = `chapters-${volume.file}`;
+    return `${title}<button type="button" class="chapters-toggle" aria-expanded="false" aria-controls="${id}" `
+      + `data-volume="${volume.file}" hidden>章节</button><ul class="chapters" id="${id}" hidden></ul>`;
+  };
+  const items = parts.map(part => group(part, book.volumes.filter(volume => volume.part === part).map(entry), true));
   return `<nav aria-label="${escape(book.title)}目录"><details class="bookcase" open><summary>${escape(book.title)}</summary><ul><li>${link(`${book.opening}.html`, '开卷')}</li>\n`
     + items.join('\n') + '\n</ul></details></nav>';
 }
@@ -79,6 +102,7 @@ for (const { category, books } of catalogue) {
       for (const volume of book.volumes.filter(volume => volume.part === part)) {
         contents += `**[${volume.title}](${volume.file}.html)**\n\n${volume.blurb}\n\n`;
         write(`.build/${book.id}/menu-${volume.file}.html`, bookMenu(book, volume.file));
+        chapterFile(book, volume);
       }
     }
     write(`.build/${book.id}/index.md`, contents);

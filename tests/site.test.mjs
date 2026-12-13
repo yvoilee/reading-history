@@ -118,16 +118,67 @@ test('every feature is listed in one volume guide, is sourced, and returns to a 
   }
 });
 
-test('a volume opens its own chapters in the menu, no other page does, and the home page leaves volumes to each book', async () => {
+const menuOf = (book, html) => html.match(new RegExp(`<nav aria-label="${book.title}目录">([\\s\\S]*?)</nav>`))?.[1];
+const partsOf = book => new Set(book.volumes.map(volume => volume.part)).size;
+const toggleOf = volume => `<button type="button" class="chapters-toggle" aria-expanded="false" aria-controls="chapters-${volume.file}" data-volume="${volume.file}" hidden>章节</button><ul class="chapters" id="chapters-${volume.file}" hidden></ul>`;
+
+test('the volume of a page and its features show its chapters in the menu in full; every other volume has a button that opens its chapters', async () => {
   for (const { book, volume } of volumes) {
     const chapter = await page(book, volume.file);
-    const menu = chapter.match(new RegExp(`<nav aria-label="${book.title}目录">([\\s\\S]*?)</nav>`))?.[1];
+    const menu = menuOf(book, chapter);
     assert.ok(menu, `${volume.title} has the menu of its book`);
+    // The chapters are plain lists: nothing folds in the menu but the parts of the book.
+    assert.equal(menu.match(/<details\b/g)?.length, 1 + partsOf(book), `${volume.title} does not fold its chapters`);
+    assert.match(menu, new RegExp(`<a aria-current="page" href="${volume.file}\\.html">`), `${volume.title} marks the volume of the page`);
     const years = [...menu.matchAll(new RegExp(`href="${volume.file}\\.html#(year-(?:ad-)?\\d+)"`, 'g'))];
     assert.equal(years.length, (chapter.match(/<h4\b/g) || []).length, `${volume.title} lists every year`);
     for (const [, id] of years) assert.ok(chapter.includes(`id="${id}"`), `${volume.title} links to missing #${id}`);
-    const others = (await readFile(new URL(`${book.id}/index.html`, root), 'utf8')).match(/<nav aria-label="[^"]+目录">([\s\S]*?)<\/nav>/)?.[1];
-    assert.ok(others && !/#year-\d+/.test(others), `the table of contents of ${book.title} leaves chapters to each volume`);
+    // The chapters of the other volumes are not in the page: each of them has a button and an empty list to open them into.
+    for (const other of book.volumes.filter(other => other !== volume)) {
+      assert.ok(menu.includes(toggleOf(other)), `${volume.title} offers the chapters of ${other.title} on demand`);
+    }
+    assert.doesNotMatch(menu, new RegExp(`href="(?!${volume.file}\\.html)[^"]*#year-`), `${volume.title} carries no chapter of another volume`);
+    assert.match(chapter, /<script defer src="\.\.\/chapters\.js"><\/script>/, `${volume.title} loads the script that opens chapters`);
+    // A feature of the volume is in the volume's directory and gets the same menu.
+    for (const name of (await readdir(new URL(`${book.id}/`, root))).filter(name => new RegExp(`^feature-${volume.file.slice(-3)}-`).test(name))) {
+      const featureMenu = menuOf(book, await page(book, name.replace('.html', '')));
+      assert.match(featureMenu, new RegExp(`<a aria-current="page" href="${volume.file}\\.html">`), `${name} shows the chapters of ${volume.title}`);
+      assert.equal([...featureMenu.matchAll(new RegExp(`href="${volume.file}\\.html#year-`, 'g'))].length, years.length, `${name} lists every year of ${volume.title}`);
+    }
+  }
+  for (const book of books) {
+    for (const name of ['index', book.opening]) {
+      const html = await page(book, name);
+      const menu = menuOf(book, html);
+      assert.ok(menu && !/aria-current|#year-/.test(menu), `${name} of ${book.title} leaves the chapters to each volume`);
+      for (const volume of book.volumes) assert.ok(menu.includes(toggleOf(volume)), `${name} of ${book.title} offers the chapters of ${volume.title} on demand`);
+      assert.match(html, /<script defer src="\.\.\/chapters\.js"><\/script>/, `${name} of ${book.title} loads the script that opens chapters`);
+    }
   }
   assert.doesNotMatch(await readFile(new URL('index.html', root), 'utf8'), /href="[^"]*juan-\d+\.html/);
+});
+
+test('the stylesheet keeps the chapters flat, marks the button and lets the floating menu fill the screen', async () => {
+  const css = await readFile(new URL('style.css', root), 'utf8');
+  assert.match(css, /\.layout \.side nav \.reign \{/);
+  assert.match(css, /\.chapters-toggle\[aria-expanded="true"\]/);
+  // align-self comes from the wide layout; left at start, the fixed menu grew with its content and its lower volumes were out of reach.
+  assert.match(css, /\.floating-nav \.side \{[^}]*align-self: auto;/);
+});
+
+test('the chapters of every volume are published in a file of their own that holds every year of the volume', async () => {
+  for (const { book, volume } of volumes) {
+    const file = await readFile(new URL(`${book.id}/chapters-${volume.file}.js`, root), 'utf8');
+    const match = file.match(/^\/\/ [^\n]*\nwindow\.readingChapters = window\.readingChapters \|\| \{\};\nwindow\.readingChapters\["([^"]+)"\] = (\{.*\});\n$/);
+    assert.ok(match, `chapters-${volume.file}.js registers the chapters of one volume`);
+    assert.equal(match[1], volume.file);
+    const data = JSON.parse(match[2]);
+    assert.equal(data.page, `${volume.file}.html`);
+    const ids = [...(await page(book, volume.file)).matchAll(/<h4 id="(year-(?:ad-)?\d+)"/g)].map(([, id]) => id).sort();
+    assert.deepEqual(data.reigns.flatMap(reign => reign.years.map(year => year.id)).sort(), ids, `chapters-${volume.file}.js holds every year of ${volume.title}`);
+    for (const reign of data.reigns) {
+      assert.ok(reign.title && reign.id, `every reign of ${volume.title} has a title and an anchor`);
+      for (const year of reign.years) assert.ok(year.label, `every year of ${volume.title} has a label`);
+    }
+  }
 });

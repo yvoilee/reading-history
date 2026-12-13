@@ -68,6 +68,20 @@ footer { border-top: 1px solid var(--line); }
 .bookcase > summary { font-weight: bold; border-bottom: 1px solid var(--line); margin-bottom: .55rem; }
 .layout .side nav ul { list-style: none; border-left: 1px solid var(--line); margin: .15rem 0 .4rem .32rem; padding-left: .8rem; }
 .layout .side nav li { padding: .12rem 0; }
+/* The chapters of a volume are plain lists: each reign stands above its years. */
+.layout .side nav .reign { color: #655b4e; }
+.layout .side nav [aria-current] { font-weight: bold; }
+/* The button beside a volume's title opens that volume's chapters in place; the title itself is the link into it. */
+.chapters-toggle {
+  margin-inline-start: .45rem; padding: 0 .45rem; vertical-align: .1em;
+  font: inherit; font-size: .8rem; line-height: 1.5;
+  border: 1px solid var(--line); border-radius: .2rem;
+  color: var(--ink); background: transparent; cursor: pointer;
+}
+.chapters-toggle:hover { border-color: var(--red); color: var(--red); }
+.chapters-toggle[aria-expanded="true"] { background: var(--red); border-color: var(--red); color: white; }
+.chapters-toggle[hidden] { display: none; }
+.chapters-toggle:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 .layout main { min-width: 0; }
 /* The tab that opens the floating menu exists on narrow screens only. */
 .nav-toggle { display: none; }
@@ -111,6 +125,9 @@ p:has(+ .translation) { margin-bottom: 0; }
   .layout .side { position: static; max-height: none; padding: .5rem 0; }
   /* With scripts, the menu floats instead: it slides out from the left edge over the text. */
   .floating-nav .side {
+    /* align-self comes from the wide layout; left at start, the fixed box would grow with its content
+       instead of filling the screen, and the lower volumes would be out of reach. */
+    align-self: auto;
     position: fixed; inset: 0 auto 0 0; z-index: 4; width: min(82vw, 18rem);
     padding: 0; overflow: visible; background: var(--paper); border-right: 1px solid var(--ink);
     box-shadow: .25rem 0 1rem rgba(41, 41, 35, .18);

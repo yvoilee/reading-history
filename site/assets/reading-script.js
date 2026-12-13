@@ -9,17 +9,20 @@
 
   // Keep the transcription and its notes verbatim when returning to traditional script.
   const entries = [];
-  const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
-  while (walker.nextNode()) {
-    const node = walker.currentNode;
-    const parent = node.parentElement;
-    if (!/\p{Script=Han}/u.test(node.data) || parent.closest('script, style, .script-switch')) continue;
-    entries.push({
-      node, source: node.data,
-      verbatim: (original?.contains(node) && !parent.closest('.translation')) ||
-        Boolean(parent.closest('.note-text, blockquote')),
-    });
+  function collect(root) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      const parent = node.parentElement;
+      if (!/\p{Script=Han}/u.test(node.data) || parent.closest('script, style, .script-switch')) continue;
+      entries.push({
+        node, source: node.data,
+        verbatim: (original?.contains(node) && !parent.closest('.translation')) ||
+          Boolean(parent.closest('.note-text, blockquote')),
+      });
+    }
   }
+  collect(document.documentElement);
   const labels = [...document.querySelectorAll('[aria-label]')].map(element => ({
     element, source: element.getAttribute('aria-label'),
   }));
@@ -45,6 +48,11 @@
   }
   apply(preference === 'zh-Hans' ? preference : 'zh-Hant');
   controls.hidden = false;
+  // Chapters opened from the menu arrive after this script has run; they take the script in use.
+  document.addEventListener('reading-content', event => {
+    collect(event.detail);
+    apply(document.documentElement.lang);
+  });
 
   controls.addEventListener('click', event => {
     const script = event.target.closest('button')?.dataset.script;
