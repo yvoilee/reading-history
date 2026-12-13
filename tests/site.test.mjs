@@ -118,6 +118,38 @@ test('every feature is listed in one volume guide, is sourced, and returns to a 
   }
 });
 
+test('every link into a volume page by anchor finds its id in that page', async () => {
+  // A feature may send the reader to another volume; a link to a missing id opens a page and lands nowhere.
+  const pages = new Map();
+  const read = async (book, name) => {
+    const key = `${book.id}/${name}`;
+    if (!pages.has(key)) pages.set(key, await page(book, name));
+    return pages.get(key);
+  };
+  for (const book of books) {
+    const names = (await readdir(new URL(`${book.id}/`, root))).filter(name => name.endsWith('.html')).map(name => name.slice(0, -5));
+    for (const name of names) {
+      for (const [, target, id] of (await read(book, name)).matchAll(/href="(juan-\d+)\.html#([^"]+)"/g)) {
+        assert.ok(book.volumes.some(volume => volume.file === target), `${book.id}/${name} links to ${target}, which is not a volume of the book`);
+        assert.match(id, /^[\w-]+$/, `${book.id}/${name} links to a malformed anchor #${id}`);
+        assert.ok((await read(book, target)).includes(`id="${id}"`), `${book.id}/${name} links to missing ${target}.html#${id}`);
+      }
+    }
+  }
+});
+
+test('no page repeats an id', async () => {
+  // Two years of one volume once shared #year-2, one before and one after the era; the menu then could not tell them apart.
+  for (const book of books) {
+    const names = ['index', book.opening, ...book.volumes.map(volume => volume.file)];
+    for (const name of names) {
+      const ids = [...(await page(book, name)).matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id);
+      const repeated = ids.filter((id, index) => ids.indexOf(id) !== index);
+      assert.deepEqual(repeated, [], `${book.id}/${name} repeats the id ${repeated[0]}`);
+    }
+  }
+});
+
 const menuOf = (book, html) => html.match(new RegExp(`<nav aria-label="${book.title}目录">([\\s\\S]*?)</nav>`))?.[1];
 const partsOf = book => new Set(book.volumes.map(volume => volume.part)).size;
 const toggleOf = volume => `<button type="button" class="chapters-toggle" aria-expanded="false" aria-controls="chapters-${volume.file}" data-volume="${volume.file}" hidden>章节</button><ul class="chapters" id="chapters-${volume.file}" hidden></ul>`;

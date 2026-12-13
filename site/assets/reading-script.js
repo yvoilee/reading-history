@@ -15,11 +15,15 @@
       const node = walker.currentNode;
       const parent = node.parentElement;
       if (!/\p{Script=Han}/u.test(node.data) || parent.closest('script, style, .script-switch')) continue;
-      entries.push({
+      // A node collected again carries new text, such as a menu button that was clicked: keep the latest only.
+      const entry = {
         node, source: node.data,
         verbatim: (original?.contains(node) && !parent.closest('.translation')) ||
           Boolean(parent.closest('.note-text, blockquote')),
-      });
+      };
+      const known = entries.findIndex(candidate => candidate.node === node);
+      if (known === -1) entries.push(entry);
+      else entries[known] = entry;
     }
   }
   collect(document.documentElement);

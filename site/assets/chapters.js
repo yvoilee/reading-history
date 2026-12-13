@@ -4,6 +4,7 @@
   // opens them, so that no page carries the chapters of every volume.
   const registry = window.readingChapters = window.readingChapters || {};
   const loading = {};
+  const shown = new WeakSet();
 
   function element(tag, attributes, text) {
     const node = document.createElement(tag);
@@ -32,24 +33,36 @@
       list.append(node);
     }
     list.append(item(`${data.page}#guide`, '专题解读'));
+    shown.add(list);
     // The script switch has already read the page; the chapters that arrive now take the script in use.
     document.dispatchEvent(new CustomEvent('reading-content', { detail: list }));
   }
 
+  function fail(list) {
+    // The message is written in simplified characters; the script switch converts it to the script in use.
+    list.replaceChildren(element('li', {}, '章节没有载入，请打开这一卷查看。'));
+    document.dispatchEvent(new CustomEvent('reading-content', { detail: list }));
+  }
+
   function load(volume, list) {
+    // A list that shows a failure message is emptied here, so that another click loads the chapters again.
+    list.replaceChildren();
     if (registry[volume]) return show(list, registry[volume]);
-    (loading[volume] ||= []).push(() => show(list, registry[volume]));
+    (loading[volume] ||= []).push(list);
     if (loading[volume].length > 1) return;
     const script = document.createElement('script');
     script.src = `chapters-${volume}.js`;
-    script.onload = () => {
-      for (const open of loading[volume] || []) open();
+    // A file that loads without registering the volume is a failure too, not a volume without chapters.
+    const settle = () => {
+      const lists = loading[volume] || [];
       delete loading[volume];
+      for (const list of lists) {
+        if (registry[volume]) show(list, registry[volume]);
+        else fail(list);
+      }
     };
-    script.onerror = () => {
-      delete loading[volume];
-      list.append(element('li', {}, '章节没有载入，请打开这一卷查看。'));
-    };
+    script.onload = settle;
+    script.onerror = settle;
     document.head.append(script);
   }
 
@@ -58,8 +71,10 @@
     const open = button.getAttribute('aria-expanded') !== 'true';
     button.setAttribute('aria-expanded', String(open));
     button.textContent = open ? '收起' : '章节';
+    // The label is written in simplified characters; the script switch converts it to the script in use.
+    document.dispatchEvent(new CustomEvent('reading-content', { detail: button }));
     list.hidden = !open;
-    if (open && !list.childElementCount) load(button.dataset.volume, list);
+    if (open && !shown.has(list)) load(button.dataset.volume, list);
   }
 
   // Without scripts the button stays hidden and the link into the volume is all there is.
