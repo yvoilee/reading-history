@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
-import { readdir, readFile } from 'node:fs/promises';
+import { spawnSync } from 'node:child_process';
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 
 // Checks that hold for the Zizhi Tongjian alone. Every book is covered by tests/site.test.mjs.
 const book = new URL('../docs/tongjian/', import.meta.url);
@@ -68,5 +72,20 @@ test('no page of the Zizhi Tongjian keeps the link markup of its source', async 
   assert.ok(files.length > 50);
   for (const name of files) {
     assert.doesNotMatch(await readFile(new URL(name, root), 'utf8'), /\[\[/, `${name} keeps no [[`);
+  }
+});
+
+test('the converter takes the era from a year heading that carries the reign before it', async () => {
+  // 世祖光武皇帝下中元元年: the era 中元 begins with 中, which is also one of the markers between the reign and the era.
+  const dir = await mkdtemp(path.join(tmpdir(), 'wikisource-'));
+  try {
+    const wikitext = path.join(dir, 'volume.wiki');
+    await writeFile(wikitext, ['{{header|title = 資治通鑑 卷四十四}}', '==世祖光武皇帝下中元元年（戊午，公元五六年）==', '春，正月，初。', ''].join('\n'));
+    const run = spawnSync('python3', [fileURLToPath(new URL('../scripts/wikisource.py', import.meta.url)), 'skeleton', wikitext, '--volume', '44',
+      '--title', '汉纪三十六', '--kicker', '资治通鉴 · 卷四十四', '--reign', '世祖光武皇帝=guangwu', '--reign', '建武=guangwu', '--reign', '中元=guangwu'], { encoding: 'utf8' });
+    assert.equal(run.status, 0, run.stderr);
+    assert.match(run.stdout, /#### 中元元年（戊午，西元五六年） \{#year-ad-56\}/);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
   }
 });
