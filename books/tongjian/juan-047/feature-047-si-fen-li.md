@@ -22,4 +22,4 @@ feature: true
 
 《后汉书·律历志》记有《太初历》和《四分历》的制定和行用。
 
-[《后汉书·律历志》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷91) · [返回卷四十七专题目录](juan-047.html#guide)
+[《后汉书·律历志》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷92) · [返回卷四十七专题目录](juan-047.html#guide)

@@ -22,4 +22,4 @@ feature: true
 
 《汉书·司马迁传》收有班固对司马迁的评论，《后汉书·班彪列传》记有班固的生平。
 
-[《汉书·司马迁传》](https://zh.wikisource.org/wiki/漢書/卷62) · [《后汉书·班彪列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷40下) · [返回卷四十八专题目录](juan-048.html#guide)
+[《汉书·司马迁传》](https://zh.wikisource.org/wiki/漢書/卷062) · [《后汉书·班彪列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷40下) · [返回卷四十八专题目录](juan-048.html#guide)

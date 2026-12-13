@@ -22,4 +22,4 @@ feature: true
 
 《后汉书·儒林列传》和《后汉书·崔骃列传》记有孔僖、崔骃的生平。
 
-[《后汉书·儒林列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷79下) · [《后汉书·崔骃列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷52) · [返回卷四十六专题目录](juan-046.html#guide)
+[《后汉书·儒林列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷79上) · [《后汉书·崔骃列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷52) · [返回卷四十六专题目录](juan-046.html#guide)

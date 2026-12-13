@@ -22,4 +22,4 @@ feature: true
 
 《汉书·西域传》记有西域都护的设立，《后汉书·西域列传》记有东汉初年西域的形势。
 
-[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷96上) · [《后汉书·西域列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷88) · [返回卷四十三专题目录](juan-043.html#guide)
+[《汉书·西域传》](https://zh.wikisource.org/wiki/漢書/卷096上) · [《后汉书·西域列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷88) · [返回卷四十三专题目录](juan-043.html#guide)

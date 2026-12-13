@@ -22,4 +22,4 @@ feature: true
 
 《后汉书·章帝纪》记有章帝东巡和祭祀孔子的经过。
 
-[《后汉书·章帝纪》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷3) · [《后汉书·儒林列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷79下) · [《周礼·春官宗伯》](https://zh.wikisource.org/wiki/周禮/春官宗伯) · [返回卷四十七专题目录](juan-047.html#guide)
+[《后汉书·章帝纪》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷3) · [《后汉书·儒林列传》](https://zh.wikisource.org/wiki/後漢書_%28維基文庫點校本%29/卷79上) · [《周礼·春官宗伯》](https://zh.wikisource.org/wiki/周禮/春官宗伯) · [返回卷四十七专题目录](juan-047.html#guide)
