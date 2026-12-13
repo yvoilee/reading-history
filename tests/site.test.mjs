@@ -123,7 +123,7 @@ test('a volume opens its own chapters in the menu, no other page does, and the h
     const chapter = await page(book, volume.file);
     const menu = chapter.match(new RegExp(`<nav aria-label="${book.title}目录">([\\s\\S]*?)</nav>`))?.[1];
     assert.ok(menu, `${volume.title} has the menu of its book`);
-    const years = [...menu.matchAll(new RegExp(`href="${volume.file}\\.html#(year-\\d+)"`, 'g'))];
+    const years = [...menu.matchAll(new RegExp(`href="${volume.file}\\.html#(year-(?:ad-)?\\d+)"`, 'g'))];
     assert.equal(years.length, (chapter.match(/<h4\b/g) || []).length, `${volume.title} lists every year`);
     for (const [, id] of years) assert.ok(chapter.includes(`id="${id}"`), `${volume.title} links to missing #${id}`);
     const others = (await readFile(new URL(`${book.id}/index.html`, root), 'utf8')).match(/<nav aria-label="[^"]+目录">([\s\S]*?)<\/nav>/)?.[1];

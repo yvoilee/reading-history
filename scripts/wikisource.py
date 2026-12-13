@@ -39,20 +39,23 @@ def unmark(text):
 
 
 def year_heading(label, note):
-    """顯王元年 + 癸丑，西元前三六八年 -> a heading anchored to the BC year;
-    建武元年 + 乙酉，公元二五年 -> a heading anchored to the year 25."""
+    """顯王元年 + 癸丑，西元前三六八年 -> a heading anchored to the BC year, #year-368;
+    建武元年 + 乙酉，公元二五年 -> a heading anchored to the year 25, #year-ad-25."""
     # 一九零年 writes the zero as 零 and 公元三○年 as a circle; the anchor of 190 and 30 must not read year-19.
     note = note.replace('○', '〇')
     year = re.search(r'前([〇零一二三四五六七八九十\d]+)年?', note)
+    era = ''
     if not year:
         year = re.search(r'公元([〇零一二三四五六七八九十\d]+)年?', note)
+        # 卷三十五 has both 公元前二年 and 公元二年: the two years need two anchors.
+        era = 'ad-'
     if not year:
         raise SystemExit(f'No 西元前 or 西元 year in heading: {label}')
     # The raw volumes write 公元前199年; it becomes 西元前, not 公元西元前.
     note = re.sub(r'(?<!西元)前', '西元前', unmark(note).replace('公元', '西元')).translate(NUMERALS)
     if not note.endswith('年'):
         note += '年'
-    return f'#### {label}（{note}） {{#year-{year_number(year.group(1))}}}'
+    return f'#### {label}（{note}） {{#year-{era}{year_number(year.group(1))}}}'
 
 
 def year_number(numeral):
