@@ -124,6 +124,9 @@ p:has(+ .translation) { margin-bottom: 0; }
   article:has(.translation) { margin-inline-end: .5rem; }
   .layout .side { position: static; max-height: none; padding: .5rem 0; }
   /* With scripts, the menu floats instead: it slides out from the left edge over the text. */
+  /* The tab that opens it is about 2rem wide and stays on the edge while the page scrolls,
+     so the page keeps a left margin that holds the tab and a gap; no line runs underneath it. */
+  .floating-nav body { padding-inline-start: 2.75rem; }
   .floating-nav .side {
     /* align-self comes from the wide layout; left at start, the fixed box would grow with its content
        instead of filling the screen, and the lower volumes would be out of reach. */
