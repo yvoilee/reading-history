@@ -1,5 +1,5 @@
 ---
-title: 颜异为什么因「腹诽」被处死？
+title: 颜异为什么因「腹誹」被处死？
 kicker: 汉纪十二 · 专题解读
 feature: true
 ---
