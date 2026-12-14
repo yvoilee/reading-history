@@ -20,4 +20,4 @@ feature: true
 
 回到开头那句话，「封堅烏程侯」是朝廷对孙坚平定长沙、零陵、桂阳三郡的奖赏。这是两书都记下的。
 
-[《三国志·吴书·孙破虏讨逆传》](https://zh.wikisource.org/wiki/三國志/卷46) · [返回卷五十八专题目录](juan-058.html#guide)
+[《三国志·吴书·孙破虏讨逆传》](https://zh.wikisource.org/wiki/三國志_%28維基文庫點校本%29/卷46) · [返回卷五十八专题目录](juan-058.html#guide)
