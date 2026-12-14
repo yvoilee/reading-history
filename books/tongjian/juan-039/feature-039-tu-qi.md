@@ -1,5 +1,5 @@
 ---
-title: 「突骑」是什么？
+title: 「突騎」是什么？
 kicker: 汉纪三十一 · 专题解读
 feature: true
 ---

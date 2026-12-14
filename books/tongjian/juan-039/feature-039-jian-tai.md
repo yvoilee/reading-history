@@ -1,5 +1,5 @@
 ---
-title: 「渐台」在哪里？
+title: 「漸台」在哪里？
 kicker: 汉纪三十一 · 专题解读
 feature: true
 ---
