@@ -1,5 +1,5 @@
 ---
-title: 孔融为什么「一门争死」？
+title: 孔融为什么「一門爭死」？
 kicker: 汉纪四十八 · 专题解读
 feature: true
 ---

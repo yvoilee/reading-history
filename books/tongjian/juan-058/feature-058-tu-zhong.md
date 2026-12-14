@@ -1,5 +1,5 @@
 ---
-title: 张角为什么能「徒众数十万」？
+title: 张角为什么能「徒眾數十萬」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

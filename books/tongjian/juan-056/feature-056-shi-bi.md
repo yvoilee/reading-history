@@ -1,5 +1,5 @@
 ---
-title: 史弼为什么「独无所上」？
+title: 史弼为什么「獨無所上」？
 kicker: 汉纪四十八 · 专题解读
 feature: true
 ---

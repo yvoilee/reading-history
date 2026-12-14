@@ -1,5 +1,5 @@
 ---
-title: 皇甫嵩为什么「闭营休士」？
+title: 皇甫嵩为什么「閉營休士」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

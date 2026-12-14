@@ -1,5 +1,5 @@
 ---
-title: 朱儁为什么「旬月尽定」交趾？
+title: 朱儁为什么「旬月盡定」交趾？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

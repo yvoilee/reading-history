@@ -1,5 +1,5 @@
 ---
-title: 赵苞为什么「欧血而死」？
+title: 赵苞为什么「歐血而死」？
 kicker: 汉纪四十九 · 专题解读
 feature: true
 ---

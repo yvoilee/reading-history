@@ -1,5 +1,5 @@
 ---
-title: 张钧为什么请求「斩十常侍」？
+title: 张钧为什么请求「斬十常侍」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

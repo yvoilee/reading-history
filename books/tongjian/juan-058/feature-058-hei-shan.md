@@ -1,5 +1,5 @@
 ---
-title: 张燕为什么「号黑山贼」？
+title: 张燕为什么「號黑山賊」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

@@ -1,5 +1,5 @@
 ---
-title: 傅燮为什么「临陈战殁」？
+title: 傅燮为什么「臨陳戰歿」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

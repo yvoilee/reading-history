@@ -1,5 +1,5 @@
 ---
-title: 陈球为什么「弦大木为弓」？
+title: 陈球为什么「弦大木為弓」？
 kicker: 汉纪四十七 · 专题解读
 feature: true
 ---

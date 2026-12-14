@@ -1,5 +1,5 @@
 ---
-title: 盖勋为什么「坚坐不动」？
+title: 盖勋为什么「堅坐不動」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

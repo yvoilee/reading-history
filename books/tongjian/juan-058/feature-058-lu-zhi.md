@@ -1,5 +1,5 @@
 ---
-title: 卢植为什么被「槛车征」？
+title: 卢植为什么被「檻車徵」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

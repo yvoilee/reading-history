@@ -1,5 +1,5 @@
 ---
-title: 阳球为什么「五毒备极」？
+title: 阳球为什么「五毒備極」？
 kicker: 汉纪四十九 · 专题解读
 feature: true
 ---

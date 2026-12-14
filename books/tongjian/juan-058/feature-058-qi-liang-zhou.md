@@ -1,5 +1,5 @@
 ---
-title: 崔烈为什么主张「弃凉州」？
+title: 崔烈为什么主张「棄涼州」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

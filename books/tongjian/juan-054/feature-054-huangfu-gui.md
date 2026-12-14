@@ -1,5 +1,5 @@
 ---
-title: 皇甫规为什么「自讼」？
+title: 皇甫规为什么「自訟」？
 kicker: 汉纪四十六 · 专题解读
 feature: true
 ---

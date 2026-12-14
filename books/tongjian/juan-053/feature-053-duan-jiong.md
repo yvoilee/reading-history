@@ -1,5 +1,5 @@
 ---
-title: 段熲为什么「诈齎玺书」？
+title: 段熲为什么「詐齎璽書」？
 kicker: 汉纪四十五 · 专题解读
 feature: true
 ---

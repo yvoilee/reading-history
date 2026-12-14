@@ -1,5 +1,5 @@
 ---
-title: 梁冀为什么「威行内外」？
+title: 梁冀为什么「威行內外」？
 kicker: 汉纪四十六 · 专题解读
 feature: true
 ---

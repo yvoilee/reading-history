@@ -1,5 +1,5 @@
 ---
-title: 张俭为什么「破览冢宅」？
+title: 张俭为什么「破覽塚宅」？
 kicker: 汉纪四十七 · 专题解读
 feature: true
 ---

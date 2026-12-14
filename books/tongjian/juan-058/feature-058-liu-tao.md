@@ -1,5 +1,5 @@
 ---
-title: 刘陶为什么「闭气而死」？
+title: 刘陶为什么「閉氣而死」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

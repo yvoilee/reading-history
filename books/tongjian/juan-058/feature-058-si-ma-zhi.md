@@ -1,5 +1,5 @@
 ---
-title: 司马直为什么「吞药自杀」？
+title: 司马直为什么「吞藥自殺」？
 kicker: 汉纪五十 · 专题解读
 feature: true
 ---

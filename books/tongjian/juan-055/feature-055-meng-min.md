@@ -1,5 +1,5 @@
 ---
-title: 孟敏为什么「堕甑不顾」？
+title: 孟敏为什么「墮甑不顧」？
 kicker: 汉纪四十七 · 专题解读
 feature: true
 ---
