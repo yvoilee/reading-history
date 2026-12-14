@@ -138,6 +138,17 @@ test('every link into a volume page by anchor finds its id in that page', async 
   }
 });
 
+test('no page keeps the markup of a broken link', async () => {
+  // A link whose closing parenthesis is mistyped is not a link after the build: it stays as visible text,
+  // so the checks that read href attributes never see it.
+  for (const book of books) {
+    const names = (await readdir(new URL(`${book.id}/`, root))).filter(name => name.endsWith('.html'));
+    for (const name of names) {
+      assert.doesNotMatch(await page(book, name.slice(0, -5)), /\]\((?:\.\.\/)*[\w-]+\.html/, `${book.id}/${name} shows the markup of a broken link`);
+    }
+  }
+});
+
 test('no page repeats an id', async () => {
   // Two years of one volume once shared #year-2, one before and one after the era; the menu then could not tell them apart.
   for (const book of books) {
