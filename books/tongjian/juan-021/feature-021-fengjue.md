@@ -16,4 +16,4 @@ feature: true
 
 回到开头那句话，「使黃河如帶，泰山若厲」是高祖对功臣的许诺，它的落空有两个原因：子孙犯罪，法网严密。四个侯是哪几家，《通鉴》没有列举。
 
-[《汉书·景武昭宣元成功臣表》](https://zh.wikisource.org/wiki/漢書/卷017) · [《史记·高祖功臣侯者年表》](https://zh.wikisource.org/wiki/史記/卷018) · [返回卷二十一专题目录](juan-021.html#guide)
+[《汉书·高惠高后文功臣表》](https://zh.wikisource.org/wiki/漢書/卷016) · [《史记·高祖功臣侯者年表》](https://zh.wikisource.org/wiki/史記/卷018) · [返回卷二十一专题目录](juan-021.html#guide)
