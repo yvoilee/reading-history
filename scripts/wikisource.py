@@ -120,7 +120,8 @@ def skeleton(wikitext, args):
 
     for line in body.split('\n'):
         line = line.strip()
-        if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line):
+        # A line that holds only a <BR> tag, as the raw volumes 52 to 55 put between paragraphs, is not text.
+        if not line or re.fullmatch(r'=[^=].*[^=]=', line) or re.fullmatch(r'-{4,}', line) or re.fullmatch(r'<br\s*/?>', line, flags=re.I):
             continue
         # __TOC__ and the page label that some volumes carry, as [[資治通鑑]] 第032卷, are not text.
         if re.fullmatch(r'__[A-Z]+_+|\[\[[Cc]ategory:[^\]]*\]\]|\[\[[^\]]+\]\]\s*第[〇零一二三四五六七八九\d]+卷|資治通鑑\s*第[〇零一二三四五六七八九\d]+卷', line):

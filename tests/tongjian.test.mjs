@@ -75,6 +75,24 @@ test('no page of the Zizhi Tongjian keeps the link markup of its source', async 
   }
 });
 
+test('the converter leaves out the line breaks that the raw volumes put between paragraphs', async () => {
+  // Volumes 52 to 55 separate their paragraphs with a line that holds only <BR>; it is markup, not text.
+  const dir = await mkdtemp(path.join(tmpdir(), 'wikisource-'));
+  try {
+    const wikitext = ['{{header|title = 資治通鑑 卷五十二}}', '===孝順皇帝下陽嘉三年（甲戌，公元一三四年）===', '<BR>', '夏，四月，車師後部司馬掩擊北匈奴。', '<BR>', '<br />', '五月，戊戌，詔以春夏連旱，赦天下。', ''].join('\n');
+    const file = path.join(dir, 'volume.wiki');
+    await writeFile(file, wikitext);
+    const run = spawnSync('python3', [fileURLToPath(new URL('../scripts/wikisource.py', import.meta.url)), 'skeleton', file, '--volume', '52',
+      '--title', '汉纪四十四', '--kicker', '资治通鉴 · 卷五十二', '--reign', '孝順皇帝=shundi', '--reign', '陽嘉=shundi'], { encoding: 'utf8' });
+    assert.equal(run.status, 0, run.stderr);
+    assert.match(run.stderr, /2 paragraphs, 0 collation notes/);
+    assert.doesNotMatch(run.stdout, /<BR>|<br/i);
+    assert.match(run.stdout, /五月，戊戌，詔以春夏連旱，赦天下。\n\n<details class="translation">/);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test('the converter takes the era from a year heading that carries the reign before it', async () => {
   // 世祖光武皇帝下中元元年: the era 中元 begins with 中, which is also one of the markers between the reign and the era.
   const dir = await mkdtemp(path.join(tmpdir(), 'wikisource-'));
