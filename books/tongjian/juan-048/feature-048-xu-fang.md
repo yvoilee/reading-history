@@ -1,5 +1,5 @@
 ---
-title: 徐防为什么主张「专精务本」？
+title: 徐防为什么主张「專精務本」？
 kicker: 汉纪四十 · 专题解读
 feature: true
 ---
