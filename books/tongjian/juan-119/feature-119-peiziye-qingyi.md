@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：裴子野的评论写于哪一年。《通鉴》和《宋书》武帝纪都没有记。
 
-[《宋书·本纪第三》武帝纪下](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷003) · [返回卷一百一十九专题目录](juan-119.html#guide)
+[《宋书·本纪第三》武帝纪下](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷3) · [返回卷一百一十九专题目录](juan-119.html#guide)

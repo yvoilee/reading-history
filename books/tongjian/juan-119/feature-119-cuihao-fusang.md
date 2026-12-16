@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：被拘捕的沈范等人此后的结局。《通鉴》和《魏书》崔浩传都没有记。
 
-[《魏书·列传第二十三》崔浩传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷035) · [返回卷一百一十九专题目录](juan-119.html#guide)
+[《魏书·列传第二十三》崔浩传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷35) · [返回卷一百一十九专题目录](juan-119.html#guide)
