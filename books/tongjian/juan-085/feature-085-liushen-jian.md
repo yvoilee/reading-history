@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：七郡之中是哪七郡。《通鉴》只记了「合七郡之眾凡萬餘人」一句。
 
-[《晋书·列传第三十》张辅传](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷060) · [返回卷八十五专题目录](juan-085.html#guide)
+[《晋书·列传第五十九》刘沈传](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷089) · [返回卷八十五专题目录](juan-085.html#guide)
