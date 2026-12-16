@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：魏主答应奚斤时是否规定了期限。《通鉴》和《魏书》奚斤传都没有记。
 
-[《魏书·列传第十七》奚斤传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷029) · [返回卷一百二十专题目录](juan-120.html#guide)
+[《魏书·列传第十七》奚斤传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷29) · [返回卷一百二十专题目录](juan-120.html#guide)

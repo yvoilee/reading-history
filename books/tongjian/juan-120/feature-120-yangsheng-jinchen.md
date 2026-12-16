@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：杨盛不改义熙年号的事宋朝是否知道。《通鉴》和《宋书》氐胡传都没有记。
 
-[《宋书·列传第五十八》氐胡传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷098) · [返回卷一百二十专题目录](juan-120.html#guide)
+[《宋书·列传第五十八》氐胡传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷98) · [返回卷一百二十专题目录](juan-120.html#guide)
