@@ -75,6 +75,21 @@ test('no page of the Zizhi Tongjian keeps the link markup of its source', async 
   }
 });
 
+test('every collation note of a volume is defined once and referred to once', async () => {
+  // A note is referred to in the text as [^v80-39] and defined at the end of the volume as [^v80-39]: …
+  const root = new URL('../books/tongjian/', import.meta.url);
+  const files = (await readdir(root, { recursive: true })).filter(name => /^juan-\d+\/juan-\d+\.md$/.test(name));
+  assert.ok(files.length > 50);
+  for (const name of files) {
+    const source = await readFile(new URL(name, root), 'utf8');
+    const definitions = [...source.matchAll(/^\[\^(v\d+-\d+)\]:/gm)].map(match => match[1]);
+    const text = source.replace(/^\[\^v\d+-\d+\]:.*$/gm, '');
+    const references = [...text.matchAll(/\[\^(v\d+-\d+)\](?!:)/g)].map(match => match[1]);
+    const count = list => list.reduce((counts, id) => ({ ...counts, [id]: (counts[id] ?? 0) + 1 }), {});
+    assert.deepEqual(count(definitions), count(references), `${name} defines each of its notes once and refers to each once`);
+  }
+});
+
 test('the converter leaves out the line breaks that the raw volumes put between paragraphs', async () => {
   // Volumes 52 to 55 separate their paragraphs with a line that holds only <BR>; it is markup, not text.
   const dir = await mkdtemp(path.join(tmpdir(), 'wikisource-'));
