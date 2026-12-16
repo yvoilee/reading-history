@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：苻登说这句话时，他的部下有没有人反对。《通鉴》只记苻登的话，没有记其他人的意见。
 
-[《晋书·载记第二十五》苻丕、苻登载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷115) · [《晋书·载记第十七》姚兴载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷117) · [返回卷一百零八专题目录](juan-108.html#guide)
+[《晋书·载记第十五》苻丕、苻登载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷115) · [《晋书·载记第十七》姚兴载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷117) · [返回卷一百零八专题目录](juan-108.html#guide)
