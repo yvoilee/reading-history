@@ -122,3 +122,16 @@ test('the converter takes the era from a year heading that carries the reign bef
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+test('every volume of the Zizhi Tongjian opens with an introduction and carries a blurb in the catalogue', async () => {
+  // The introduction is the paragraph dated in bold that stands between the front matter and the links to the sections.
+  const catalogue = JSON.parse(await readFile(new URL('../books/catalogue.json', import.meta.url), 'utf8'));
+  const volumes = catalogue.flatMap(section => section.books).find(book => book.id === 'tongjian').volumes;
+  assert.ok(volumes.length > 50);
+  for (const volume of volumes) {
+    const source = await readFile(new URL(`../books/tongjian/${volume.file}/${volume.file}.md`, import.meta.url), 'utf8');
+    const introduction = source.match(/^---\n[\s\S]*?\n---\n\n(\*\*公元[^\n]+)\n/m);
+    assert.ok(introduction && introduction[1].includes('卷首') && introduction[1].includes('卷末'), `${volume.title} opens with an introduction`);
+    assert.ok(volume.blurb && volume.blurb.trim().length > 0, `${volume.title} carries a blurb`);
+  }
+});
