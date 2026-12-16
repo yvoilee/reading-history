@@ -544,7 +544,7 @@ kicker: 资治通鉴 · 卷一百一十四
 <details class="translation">
 <summary aria-label="本段译文">译</summary>
 
-尚书评论建义的功劳，上奏封刘裕为豫章郡公，刘毅为南平郡公，何无忌为安成郡公，其余的封赏各有等差。
+尚书评论建义的功劳，上奏封刘裕为豫章郡公，刘毅为南平郡公，何无忌为安城郡公，其余的封赏各有等差。
 
 </details>
 
@@ -708,7 +708,7 @@ kicker: 资治通鉴 · 卷一百一十四
 <details class="translation">
 <summary aria-label="本段译文">译</summary>
 
-五月，丙戌日，后燕尚书郎苻进谋反，被处死。苻进是苻定的儿子。
+五月，壬戌日，后燕尚书郎苻进谋反，被处死。苻进是苻定的儿子。
 
 </details>
 
