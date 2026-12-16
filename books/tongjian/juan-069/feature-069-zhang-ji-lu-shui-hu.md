@@ -1,5 +1,5 @@
 ---
-title: 张既为什么大破麴演、卢水胡？
+title: 张既为什么大破卢水胡？
 kicker: 魏纪一 · 专题解读
 feature: true
 ---
