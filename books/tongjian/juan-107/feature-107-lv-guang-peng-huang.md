@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：康宁的下落。《通鉴》在这一卷里记了彭晃、王穆的败亡，没有记康宁的结局。
 
-[《晋书·载记第二十二》吕光载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷122) · [返回卷一百零七专题目录](juan-107.html#guide)
+[《晋书·载记第二十二》吕光载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷122) · [《晋书·列传第六十四》隐逸传郭瑀传](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷094) · [返回卷一百零七专题目录](juan-107.html#guide)
