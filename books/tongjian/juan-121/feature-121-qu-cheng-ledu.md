@@ -12,4 +12,4 @@ feature: true
 
 第二年二月，出连辅政等人还没有到达西平，沮渠蒙逊攻下西平，俘获麴承，见本卷下一年。麴承劝阻的效果只维持了几个月。
 
-[《晋书·载记第九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《宋书·列传第五十八》氐胡传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷98) · [《通鉴》卷一百二十一，元嘉五年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷121) · [返回卷一百二十一专题目录](juan-121.html#guide)
+[《晋书·载记第二十九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《宋书·列传第五十八》氐胡传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷98) · [《通鉴》卷一百二十一，元嘉五年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷121) · [返回卷一百二十一专题目录](juan-121.html#guide)
