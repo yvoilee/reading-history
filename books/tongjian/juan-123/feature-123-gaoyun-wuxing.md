@@ -12,4 +12,4 @@ feature: true
 
 《魏书·列传第三十六》高允传记这段辩论，文字与《通鉴》略有出入。
 
-[《魏书·列传第三十六》高允传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷48) · [《北史·列传第十九》高允传](https://zh.wikisource.org/wiki/北史_%28維基文庫點校本%29/卷031) · [《通鉴》卷一百二十三，元嘉十七年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷123) · [返回卷一百二十三专题目录](juan-123.html#guide)
+[《魏书·列传第三十六》高允传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷48) · [《北史·列传第十九》高允传](https://zh.wikisource.org/wiki/北史_%28維基文庫點校本%29/卷031) · [《通鉴》卷一百二十三，元嘉十六年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷123) · [返回卷一百二十三专题目录](juan-123.html#guide)
