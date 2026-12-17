@@ -12,4 +12,4 @@ feature: true
 
 材料回答不了的是：敬儿在沙桥观望了多久，本篇所引的《南齐书》传文和《通鉴》这一段没有写到。
 
-[《南齐书·列传第四十》](https://zh.wikisource.org/wiki/南齊書_%28維基文庫點校本%29/卷49) · [胡三省音注本卷一百三十四](https://zh.wikisource.org/wiki/資治通鑒_%28胡三省音注%29/卷134) · [返回卷一百三十四专题目录](juan-134.html#guide)
+[《南齐书·列传第六》](https://zh.wikisource.org/wiki/南齊書_%28維基文庫點校本%29/卷25) · [胡三省音注本卷一百三十四](https://zh.wikisource.org/wiki/資治通鑒_%28胡三省音注%29/卷134) · [返回卷一百三十四专题目录](juan-134.html#guide)
