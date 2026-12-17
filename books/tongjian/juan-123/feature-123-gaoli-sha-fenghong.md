@@ -12,4 +12,4 @@ feature: true
 
 《魏书·列传第八十五》冯跋、冯弘传记冯弘逃到高丽的事，说「高麗乃殺之於北豐，子孫同時死者十餘人」，与《通鉴》相同。
 
-[《魏书·列传第八十五》冯跋、冯弘传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷97) · [《晋书·载记第五》冯跋载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷125) · [《通鉴》卷一百二十三，元嘉十五年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷123) · [返回卷一百二十三专题目录](juan-123.html#guide)
+[《魏书·列传第八十五》冯跋、冯弘传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷97) · [《晋书·载记第二十五》冯跋载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷125) · [《通鉴》卷一百二十三，元嘉十五年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷123) · [返回卷一百二十三专题目录](juan-123.html#guide)
