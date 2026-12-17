@@ -135,3 +135,16 @@ test('every volume of the Zizhi Tongjian opens with an introduction and carries 
     assert.ok(volume.blurb && volume.blurb.trim().length > 0, `${volume.title} carries a blurb`);
   }
 });
+
+test('the volumes of the Zizhi Tongjian sit in the catalogue under the plain name of their annals', async () => {
+  // The contents page and the menu list the volumes under one heading for each part, in the order the parts first appear.
+  // A part that carries the number of one volume of the annals, such as 宋纪七, would break that annals into several headings.
+  const catalogue = JSON.parse(await readFile(new URL('../books/catalogue.json', import.meta.url), 'utf8'));
+  const volumes = catalogue.flatMap(section => section.books).find(book => book.id === 'tongjian').volumes;
+  for (const volume of volumes) {
+    assert.match(volume.title, new RegExp(`^卷[一二三四五六七八九十百零]+ · ${volume.part}[一二三四五六七八九十]+$`),
+      `${volume.title} sits under the plain name of its annals`);
+  }
+  const parts = volumes.map(volume => volume.part).filter((part, i, all) => all[i - 1] !== part);
+  assert.equal(new Set(parts).size, parts.length, 'each annals forms one unbroken run of volumes');
+});
