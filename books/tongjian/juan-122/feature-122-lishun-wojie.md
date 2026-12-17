@@ -12,4 +12,4 @@ feature: true
 
 《魏书·列传第二十四》李顺传记这件事，文字与《通鉴》略有出入，说「將握節而出」。
 
-[《魏书·列传第二十四》李顺传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷36) · [《晋书·载记第九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《通鉴》卷一百二十二，元嘉九年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书·列传第二十四》李顺传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷36) · [《晋书·载记第二十九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《通鉴》卷一百二十二，元嘉九年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)

@@ -10,4 +10,4 @@ feature: true
 
 北燕王冯弘不听，杀了刘滋。此后魏国屡次攻伐北燕，北燕王想向东投靠高丽，见本卷下一年。
 
-[《魏书·列传第八十五》冯跋、冯弘传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷97) · [《晋书·载记第五》冯跋载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷125) · [《通鉴》卷一百二十二，元嘉十一年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书·列传第八十五》冯跋、冯弘传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷97) · [《晋书·载记第二十五》冯跋载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷125) · [《通鉴》卷一百二十二，元嘉十一年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)

@@ -10,4 +10,4 @@ feature: true
 
 第二年，沮渠蒙逊去世，沮渠牧犍继立，见本卷下一年。李顺因此受到拓跋焘的宠信，政事无论大小都与他一同商议。
 
-[《魏书·列传第二十四》李顺传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷36) · [《晋书·载记第九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《通鉴》卷一百二十二，元嘉九年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书·列传第二十四》李顺传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷36) · [《晋书·载记第二十九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《通鉴》卷一百二十二，元嘉九年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)

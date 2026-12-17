@@ -10,4 +10,4 @@ feature: true
 
 李顺是赵郡人，崔浩推荐他，他此后又两次出使北凉，见本卷元嘉九年、十年。《魏书·列传第二十四》李顺传记他出使的经过，文字与《通鉴》互有详略。
 
-[《魏书·列传第二十四》李顺传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷36) · [《晋书·载记第九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《通鉴》卷一百二十二，元嘉八年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书·列传第二十四》李顺传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷36) · [《晋书·载记第二十九》沮渠蒙逊载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷129) · [《通鉴》卷一百二十二，元嘉八年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)

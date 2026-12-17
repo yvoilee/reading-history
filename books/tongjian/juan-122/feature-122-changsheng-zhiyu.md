@@ -12,4 +12,4 @@ feature: true
 
 《魏书·列传第二十三》崔浩传记这句话作「常勝之家，始皆自謂踰人遠矣，至於歸終，乃不能及」，《通鉴》少「遠矣」二字。
 
-[《魏书·列传第二十三》崔浩传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷35) · [《宋书·列传第六》到彦之传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷46) · [《通鉴》卷一百二十二，元嘉八年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书·列传第二十三》崔浩传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷35) · [《宋书·列传第六》到彦之传（维基文库所载的这一卷标〈阙〉，没有正文）](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷46) · [《通鉴》卷一百二十二，元嘉八年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)

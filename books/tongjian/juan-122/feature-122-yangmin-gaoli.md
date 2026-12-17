@@ -10,4 +10,4 @@ feature: true
 
 北燕王没有听从，秘密派尚书阳伊到高丽请求迎接。第二年北燕被魏国灭亡，北燕王投奔高丽后被杀，见卷一百二十三。
 
-[《魏书·列传第八十五》冯跋、冯弘传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷97) · [《晋书·载记第五》冯跋载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷125) · [《通鉴》卷一百二十二，元嘉十二年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书·列传第八十五》冯跋、冯弘传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷97) · [《晋书·载记第二十五》冯跋载记](https://zh.wikisource.org/wiki/晉書_%28維基文庫點校本%29/卷125) · [《通鉴》卷一百二十二，元嘉十二年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)

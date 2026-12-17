@@ -12,4 +12,4 @@ feature: true
 
 《魏书·刑罚志》记北魏律令的沿革，可以参看。
 
-[《魏书·志第十七》刑罚志](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷111) · [《魏书·列传第二十三》崔浩传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷35) · [《通鉴》卷一百二十二，元嘉八年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
+[《魏书》刑罚志](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷111) · [《魏书·列传第二十三》崔浩传](https://zh.wikisource.org/wiki/魏書_%28維基文庫點校本%29/卷35) · [《通鉴》卷一百二十二，元嘉八年](https://zh.wikisource.org/wiki/資治通鑑_%28維基文庫點校本%29/卷122) · [返回卷一百二十二专题目录](juan-122.html#guide)
