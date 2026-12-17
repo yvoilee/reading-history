@@ -913,7 +913,7 @@ kicker: 资治通鉴 · 卷一百二十一
 <details class="translation">
 <summary aria-label="本段译文">译</summary>
 
-冬季，十月，任命竟陵王刘义宣为南徐州刺史，戍守石头。
+冬季，十月，任命竟陵王刘义宣为南徐州刺史，仍然戍守石头。
 
 </details>
 
