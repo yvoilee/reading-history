@@ -10,4 +10,4 @@ feature: true
 
 材料回答不了的是：沈庆之的建议是谁起草的。《通鉴》只记「沈慶之建議」，没有记起草的人。
 
-[《宋书·列传第三十三》颜竣传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷75) · [返回卷一百二十八专题目录](juan-128.html#guide)
+[《宋书·列传第三十五》颜竣传](https://zh.wikisource.org/wiki/宋書_%28維基文庫點校本%29/卷75) · [返回卷一百二十八专题目录](juan-128.html#guide)
