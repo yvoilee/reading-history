@@ -344,7 +344,7 @@ kicker: 资治通鉴 · 卷一百二十一
 <details class="translation">
 <summary aria-label="本段译文">译</summary>
 
-夏季，酒泉公乞伏隽从平凉逃奔魏国。
+夏季，夏国的酒泉公俊从平凉逃奔魏国。
 
 </details>
 
